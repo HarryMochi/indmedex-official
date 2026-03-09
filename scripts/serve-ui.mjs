@@ -563,6 +563,7 @@ async function handleRequest(req, res) {
 }
 
 export async function handler(req, res) {
+  res.setHeader("x-indmedex-handler", "ui-server");
   try {
     await handleRequest(req, res);
   } catch (error) {
