@@ -542,7 +542,7 @@ async function handleRequest(req, res) {
     return;
   }
 
-  const routePath = requestUrl.pathname === "/" ? "/index.html" : requestUrl.pathname;
+  const routePath = requestUrl.pathname === "/" ? "index.html" : requestUrl.pathname.replace(/^\/+/, "");
   const fullPath = safeJoin(root, routePath);
 
   if (!fullPath) {
@@ -551,17 +551,15 @@ async function handleRequest(req, res) {
     return;
   }
 
-  fs.readFile(fullPath, (error, content) => {
-    if (error) {
-      res.statusCode = 404;
-      res.end("Not found");
-      return;
-    }
-
+  try {
+    const content = await fs.promises.readFile(fullPath);
     const ext = path.extname(fullPath).toLowerCase();
     res.setHeader("Content-Type", mimeTypes[ext] ?? "application/octet-stream");
     res.end(content);
-  });
+  } catch {
+    res.statusCode = 404;
+    res.end("Not found");
+  }
 }
 
 export async function handler(req, res) {
