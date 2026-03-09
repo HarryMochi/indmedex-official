@@ -1,6 +1,7 @@
 import http from "node:http";
 import fs from "node:fs";
 import path from "node:path";
+import { pathToFileURL } from "node:url";
 import { createClient } from "@supabase/supabase-js";
 
 function loadDotEnv(filePath = ".env") {
@@ -533,7 +534,8 @@ async function handleApiRequest(req, res, requestUrl) {
 }
 
 async function handleRequest(req, res) {
-  const requestUrl = new URL(req.url ?? "/", `http://localhost:${port}`);
+  const host = req.headers.host ?? `localhost:${port}`;
+  const requestUrl = new URL(req.url ?? "/", `http://${host}`);
 
   if (requestUrl.pathname.startsWith("/api/")) {
     await handleApiRequest(req, res, requestUrl);
@@ -562,18 +564,37 @@ async function handleRequest(req, res) {
   });
 }
 
-const server = http.createServer((req, res) => {
-  handleRequest(req, res).catch((error) => {
+export async function handler(req, res) {
+  try {
+    await handleRequest(req, res);
+  } catch (error) {
     sendJson(res, 500, {
       error: `Server error: ${String(error?.message ?? error)}`
     });
-  });
-});
-
-server.listen(port, () => {
-  if (supabase) {
-    console.log(`UI server running at http://localhost:${port} (Supabase connected)`);
-  } else {
-    console.log(`UI server running at http://localhost:${port} (local JSON fallback)`);
   }
-});
+}
+
+export function createUiServer() {
+  return http.createServer((req, res) => {
+    handler(req, res);
+  });
+}
+
+function isDirectExecution() {
+  if (!process.argv[1]) {
+    return false;
+  }
+
+  return import.meta.url === pathToFileURL(process.argv[1]).href;
+}
+
+if (isDirectExecution()) {
+  const server = createUiServer();
+  server.listen(port, () => {
+    if (supabase) {
+      console.log(`UI server running at http://localhost:${port} (Supabase connected)`);
+    } else {
+      console.log(`UI server running at http://localhost:${port} (local JSON fallback)`);
+    }
+  });
+}
