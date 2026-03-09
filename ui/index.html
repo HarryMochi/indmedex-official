@@ -1,0 +1,155 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>IndMedEx Storefront</title>
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <header class="utility-bar">
+    <div class="shell utility-inner">
+      <a href="./signup.html" data-auth="signup">Create account</a>
+      <a href="./login.html" data-auth="login">Login</a>
+      <a href="./forgot-password.html">Forgot Password</a>
+      <a href="./account.html" data-auth="account">My account</a>
+      <a href="#" data-auth="logout" hidden>Logout</a>
+    </div>
+  </header>
+
+  <header class="brand-bar">
+    <div class="shell brand-inner">
+      <div class="logo-wrap">
+        <h1 class="logo">Ind<span>Med</span>Ex</h1>
+      </div>
+
+      <label class="search-box" for="searchInput">
+        <input id="searchInput" type="search" placeholder="Keywords" autocomplete="off" />
+        <span class="search-icon" aria-hidden="true">&#128269;</span>
+      </label>
+    </div>
+  </header>
+
+  <nav class="main-nav">
+    <div class="shell nav-inner">
+      <div class="nav-left">
+        <a href="#">Home</a>
+        <a href="#" id="categoriesTabLink" aria-haspopup="true" aria-expanded="false">Categories</a>
+        <a href="#">About us</a>
+        <a href="#">Contact us</a>
+        <a href="#">FAQ</a>
+        <a href="#">TransferWise Info</a>
+      </div>
+      <div class="nav-right">
+        <a href="./signup.html" data-auth="signup">Create account</a>
+        <a href="./login.html" data-auth="login">Login</a>
+        <a href="./account.html" data-auth="account" hidden>My account</a>
+        <a href="#" data-auth="logout" hidden>Logout</a>
+      </div>
+    </div>
+  </nav>
+
+  <section id="categoriesDropdown" class="categories-dropdown" hidden>
+    <div class="shell">
+      <div class="categories-dropdown-card">
+        <h3>All Categories</h3>
+        <div id="navCategoriesList" class="nav-categories-list"></div>
+      </div>
+    </div>
+  </section>
+
+  <main class="shell storefront">
+    <aside class="category-panel">
+      <div class="panel-header">
+        <h2>All category</h2>
+      </div>
+
+      <div class="panel-tools">
+        <label>
+          Sort
+          <select id="sortSelect">
+            <option value="name-asc">Name A-Z</option>
+            <option value="name-desc">Name Z-A</option>
+            <option value="price-asc">Price Low-High</option>
+            <option value="price-desc">Price High-Low</option>
+          </select>
+        </label>
+
+        <label>
+          Price
+          <select id="priceBandSelect">
+            <option value="all">All prices</option>
+            <option value="under10">Under $10</option>
+            <option value="10to30">$10 - $30</option>
+            <option value="above30">Above $30</option>
+            <option value="unknown">Unknown price</option>
+          </select>
+        </label>
+
+        <button id="clearFiltersBtn" class="secondary-btn" type="button">Reset filters</button>
+      </div>
+
+      <div id="categoryFilters" class="category-list"></div>
+    </aside>
+
+    <section class="catalog-panel">
+      <div class="catalog-head">
+        <h2 id="resultsTitle">Products</h2>
+        <div class="catalog-actions">
+          <p id="resultMeta" class="result-meta"></p>
+          <button id="cartToggleBtn" class="cart-btn" type="button">
+            Cart <span id="cartCount" class="cart-count">0</span>
+          </button>
+        </div>
+      </div>
+
+      <div id="productGrid" class="product-grid"></div>
+
+      <div class="pager-row">
+        <button id="prevPageBtn" class="secondary-btn" type="button">Previous</button>
+        <span id="pageStatus"></span>
+        <button id="nextPageBtn" class="secondary-btn" type="button">Next</button>
+      </div>
+    </section>
+  </main>
+
+  <div id="cartBackdrop" class="cart-backdrop" aria-hidden="true"></div>
+
+  <aside id="cartDrawer" class="cart-drawer" aria-hidden="true">
+    <div class="drawer-head">
+      <h2>Cart</h2>
+      <button id="closeCartBtn" class="secondary-btn" type="button">Close</button>
+    </div>
+    <div id="cartItems" class="cart-items"></div>
+    <div class="drawer-foot">
+      <p>Total: <strong id="cartTotal">$0.00</strong></p>
+      <button id="cartCheckoutBtn" class="primary-btn" type="button">Proceed to checkout</button>
+    </div>
+  </aside>
+
+  <dialog id="productDialog" class="product-dialog">
+    <article id="dialogContent"></article>
+    <form method="dialog">
+      <button class="secondary-btn" type="submit">Close</button>
+    </form>
+  </dialog>
+
+  <template id="productCardTemplate">
+    <article class="product-card">
+      <h3 class="product-name"></h3>
+      <p class="product-category"></p>
+      <div class="product-row">
+        <p class="product-price"></p>
+        <p class="product-pack"></p>
+      </div>
+      <div class="product-actions">
+        <button class="secondary-btn details-btn" type="button">Details</button>
+        <button class="primary-btn add-btn" type="button">Add</button>
+      </div>
+    </article>
+  </template>
+
+  <script type="module" src="./auth-nav.js"></script>
+  <script type="module" src="./app.js"></script>
+</body>
+</html>

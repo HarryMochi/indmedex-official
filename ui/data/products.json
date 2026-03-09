@@ -1,0 +1,4527 @@
+{
+  "generatedAt": "2026-03-08T17:49:54.424Z",
+  "sourcePath": "C:/Users/minhd/Downloads/1772991430534.xls",
+  "total": 452,
+  "products": [
+    {
+      "id": "med-0001",
+      "name": "Febentel (Fenbendazole)-150mg/10 tabs",
+      "category": "Cancer Treatment",
+      "price": 2.7,
+      "currency": "USD",
+      "inStock": true,
+      "shortDescription": "Pharmacy product. Check dosage and doctor guidance before use.",
+      "slug": "febentel-fenbendazole-150mg10-tabs"
+    },
+    {
+      "id": "med-0002",
+      "name": "Febentel (Fenbendazole)-222mg/10 tabs",
+      "category": "Cancer Treatment",
+      "price": 3.5,
+      "currency": "USD",
+      "inStock": true,
+      "shortDescription": "Pharmacy product. Check dosage and doctor guidance before use.",
+      "slug": "febentel-fenbendazole-222mg10-tabs"
+    },
+    {
+      "id": "med-0003",
+      "name": "Febentel (Fenbendazole)-444mg/10 tabs",
+      "category": "Cancer Treatment",
+      "price": 4.35,
+      "currency": "USD",
+      "inStock": true,
+      "shortDescription": "Pharmacy product. Check dosage and doctor guidance before use.",
+      "slug": "febentel-fenbendazole-444mg10-tabs"
+    },
+    {
+      "id": "med-0004",
+      "name": "Febentel (Fenbendazole)-500mg/10 tabs",
+      "category": "Cancer Treatment",
+      "price": 4.5,
+      "currency": "USD",
+      "inStock": true,
+      "shortDescription": "Pharmacy product. Check dosage and doctor guidance before use.",
+      "slug": "febentel-fenbendazole-500mg10-tabs"
+    },
+    {
+      "id": "med-0005",
+      "name": "Febentel (Fenbendazole)-1000mg/10 tabs",
+      "category": "Cancer Treatment",
+      "price": 5.5,
+      "currency": "USD",
+      "inStock": true,
+      "shortDescription": "Pharmacy product. Check dosage and doctor guidance before use.",
+      "slug": "febentel-fenbendazole-1000mg10-tabs"
+    },
+    {
+      "id": "med-0006",
+      "name": "Mounjaro (Tirzepatide)-15mg/2.4ml/4doses",
+      "category": "Fat Loss",
+      "price": 400,
+      "currency": "USD",
+      "inStock": true,
+      "shortDescription": "Pharmacy product. Check dosage and doctor guidance before use.",
+      "slug": "mounjaro-tirzepatide-15mg24ml4doses"
+    },
+    {
+      "id": "med-0007",
+      "name": "Mounjaro(Tirzepatide)-10mg/2.4ml/4doses",
+      "category": "Fat Loss",
+      "price": 340,
+      "currency": "USD",
+      "inStock": true,
+      "shortDescription": "Pharmacy product. Check dosage and doctor guidance before use.",
+      "slug": "mounjarotirzepatide-10mg24ml4doses"
+    },
+    {
+      "id": "med-0008",
+      "name": "Mounjaro (Tirzepatide)-7.5mg/2.4ml/4doses",
+      "category": "Fat Loss",
+      "price": 315,
+      "currency": "USD",
+      "inStock": true,
+      "shortDescription": "Pharmacy product. Check dosage and doctor guidance before use.",
+      "slug": "mounjaro-tirzepatide-75mg24ml4doses"
+    },
+    {
+      "id": "med-0009",
+      "name": "Mounjaro (Tirzepatide)-5mg/2.4ml/4doses",
+      "category": "Fat Loss",
+      "price": 275,
+      "currency": "USD",
+      "inStock": true,
+      "shortDescription": "Pharmacy product. Check dosage and doctor guidance before use.",
+      "slug": "mounjaro-tirzepatide-5mg24ml4doses"
+    },
+    {
+      "id": "med-0010",
+      "name": "Mounjaro (Tirzepatide)-2.5mg/2.4ml/4doses",
+      "category": "Fat Loss",
+      "price": 235,
+      "currency": "USD",
+      "inStock": true,
+      "shortDescription": "Pharmacy product. Check dosage and doctor guidance before use.",
+      "slug": "mounjaro-tirzepatide-25mg24ml4doses"
+    },
+    {
+      "id": "med-0011",
+      "name": "Wegovy (Semaglutide)-.5mg/1.5ml pen",
+      "category": "Fat Loss",
+      "price": 300,
+      "currency": "USD",
+      "inStock": true,
+      "shortDescription": "Pharmacy product. Check dosage and doctor guidance before use.",
+      "slug": "wegovy-semaglutide-5mg15ml-pen"
+    },
+    {
+      "id": "med-0012",
+      "name": "Wegovy (Semaglutide)-1.7mg/3ml",
+      "category": "Fat Loss",
+      "price": 355,
+      "currency": "USD",
+      "inStock": true,
+      "shortDescription": "Pharmacy product. Check dosage and doctor guidance before use.",
+      "slug": "wegovy-semaglutide-17mg3ml"
+    },
+    {
+      "id": "med-0013",
+      "name": "Wegovy (Semaglutide)-2.4mg/3ml pen",
+      "category": "Fat Loss",
+      "price": 399,
+      "currency": "USD",
+      "inStock": true,
+      "shortDescription": "Pharmacy product. Check dosage and doctor guidance before use.",
+      "slug": "wegovy-semaglutide-24mg3ml-pen"
+    },
+    {
+      "id": "med-0014",
+      "name": "Wegovy (Semaglutide)-1mg/3ml",
+      "category": "Fat Loss",
+      "price": 330,
+      "currency": "USD",
+      "inStock": true,
+      "shortDescription": "Pharmacy product. Check dosage and doctor guidance before use.",
+      "slug": "wegovy-semaglutide-1mg3ml"
+    },
+    {
+      "id": "med-0015",
+      "name": "Wegovy (Semaglutide)-.25mg/1.5ml pen",
+      "category": "Fat Loss",
+      "price": 275,
+      "currency": "USD",
+      "inStock": true,
+      "shortDescription": "Pharmacy product. Check dosage and doctor guidance before use.",
+      "slug": "wegovy-semaglutide-25mg15ml-pen"
+    },
+    {
+      "id": "med-0016",
+      "name": "Pioz (Pioglitazone)-30mg/10 tabs",
+      "category": "General",
+      "price": 7,
+      "currency": "USD",
+      "inStock": true,
+      "shortDescription": "Pharmacy product. Check dosage and doctor guidance before use.",
+      "slug": "pioz-pioglitazone-30mg10-tabs"
+    },
+    {
+      "id": "med-0017",
+      "name": "Pioz (Pioglitazone)-15mg/10 tabs",
+      "category": "General",
+      "price": 5,
+      "currency": "USD",
+      "inStock": true,
+      "shortDescription": "Pharmacy product. Check dosage and doctor guidance before use.",
+      "slug": "pioz-pioglitazone-15mg10-tabs"
+    },
+    {
+      "id": "med-0018",
+      "name": "Mounjaro-5mg vial",
+      "category": "Fat Loss",
+      "price": 90,
+      "currency": "USD",
+      "inStock": true,
+      "shortDescription": "Pharmacy product. Check dosage and doctor guidance before use.",
+      "slug": "mounjaro-5mg-vial"
+    },
+    {
+      "id": "med-0019",
+      "name": "Rifagut (Rifaximin)-550mg/10 tabs",
+      "category": "Antibiotics",
+      "price": 16.5,
+      "currency": "USD",
+      "inStock": true,
+      "shortDescription": "Pharmacy product. Check dosage and doctor guidance before use.",
+      "slug": "rifagut-rifaximin-550mg10-tabs"
+    },
+    {
+      "id": "med-0020",
+      "name": "Thymosin A1-10mg vial",
+      "category": "Injectables",
+      "price": 85,
+      "currency": "USD",
+      "inStock": true,
+      "shortDescription": "Pharmacy product. Check dosage and doctor guidance before use.",
+      "slug": "thymosin-a1-10mg-vial"
+    },
+    {
+      "id": "med-0021",
+      "name": "TB-500-2mg vial",
+      "category": "Injectables",
+      "price": 30,
+      "currency": "USD",
+      "inStock": true,
+      "shortDescription": "Pharmacy product. Check dosage and doctor guidance before use.",
+      "slug": "tb-500-2mg-vial"
+    },
+    {
+      "id": "med-0022",
+      "name": "Semax-5mg vial",
+      "category": "Injectables",
+      "price": 22,
+      "currency": "USD",
+      "inStock": true,
+      "shortDescription": "Pharmacy product. Check dosage and doctor guidance before use.",
+      "slug": "semax-5mg-vial"
+    },
+    {
+      "id": "med-0023",
+      "name": "Semaglutide GLP-1-5mg vial",
+      "category": "Injectables",
+      "price": 110,
+      "currency": "USD",
+      "inStock": true,
+      "shortDescription": "Pharmacy product. Check dosage and doctor guidance before use.",
+      "slug": "semaglutide-glp-1-5mg-vial"
+    },
+    {
+      "id": "med-0024",
+      "name": "Selank-5mg vial",
+      "category": "Injectables",
+      "price": 25,
+      "currency": "USD",
+      "inStock": true,
+      "shortDescription": "Pharmacy product. Check dosage and doctor guidance before use.",
+      "slug": "selank-5mg-vial"
+    },
+    {
+      "id": "med-0025",
+      "name": "PT-141 (Bremelanotide)-10mg vial",
+      "category": "Injectables",
+      "price": 40,
+      "currency": "USD",
+      "inStock": true,
+      "shortDescription": "Pharmacy product. Check dosage and doctor guidance before use.",
+      "slug": "pt-141-bremelanotide-10mg-vial"
+    },
+    {
+      "id": "med-0026",
+      "name": "PNC-27-5mg vial",
+      "category": "Injectables",
+      "price": 66,
+      "currency": "USD",
+      "inStock": true,
+      "shortDescription": "Pharmacy product. Check dosage and doctor guidance before use.",
+      "slug": "pnc-27-5mg-vial"
+    },
+    {
+      "id": "med-0027",
+      "name": "PEG MGF-2mg vial",
+      "category": "Injectables",
+      "price": 40,
+      "currency": "USD",
+      "inStock": true,
+      "shortDescription": "Pharmacy product. Check dosage and doctor guidance before use.",
+      "slug": "peg-mgf-2mg-vial"
+    },
+    {
+      "id": "med-0028",
+      "name": "MOD GRF 1-29-2mg vial",
+      "category": "Injectables",
+      "price": 28,
+      "currency": "USD",
+      "inStock": true,
+      "shortDescription": "Pharmacy product. Check dosage and doctor guidance before use.",
+      "slug": "mod-grf-1-29-2mg-vial"
+    },
+    {
+      "id": "med-0029",
+      "name": "Melanotan II-10mg vial",
+      "category": "Injectables",
+      "price": 40,
+      "currency": "USD",
+      "inStock": true,
+      "shortDescription": "Pharmacy product. Check dosage and doctor guidance before use.",
+      "slug": "melanotan-ii-10mg-vial"
+    },
+    {
+      "id": "med-0030",
+      "name": "Ipamorelin-2mg vial",
+      "category": "Injectables",
+      "price": 25,
+      "currency": "USD",
+      "inStock": true,
+      "shortDescription": "Pharmacy product. Check dosage and doctor guidance before use.",
+      "slug": "ipamorelin-2mg-vial"
+    },
+    {
+      "id": "med-0031",
+      "name": "HGH Frag 176-191-5mg vial",
+      "category": "Injectables",
+      "price": 44,
+      "currency": "USD",
+      "inStock": true,
+      "shortDescription": "Pharmacy product. Check dosage and doctor guidance before use.",
+      "slug": "hgh-frag-176-191-5mg-vial"
+    },
+    {
+      "id": "med-0032",
+      "name": "Hexarelin-2mg vial",
+      "category": "Injectables",
+      "price": 40,
+      "currency": "USD",
+      "inStock": true,
+      "shortDescription": "Pharmacy product. Check dosage and doctor guidance before use.",
+      "slug": "hexarelin-2mg-vial"
+    },
+    {
+      "id": "med-0033",
+      "name": "HCG-5000iu vial",
+      "category": "Injectables",
+      "price": 44,
+      "currency": "USD",
+      "inStock": true,
+      "shortDescription": "Pharmacy product. Check dosage and doctor guidance before use.",
+      "slug": "hcg-5000iu-vial"
+    },
+    {
+      "id": "med-0034",
+      "name": "GHRP-6-10mg vial",
+      "category": "Injectables",
+      "price": 44,
+      "currency": "USD",
+      "inStock": true,
+      "shortDescription": "Pharmacy product. Check dosage and doctor guidance before use.",
+      "slug": "ghrp-6-10mg-vial"
+    },
+    {
+      "id": "med-0035",
+      "name": "GHRP-2-10mg vial",
+      "category": "Injectables",
+      "price": 44,
+      "currency": "USD",
+      "inStock": true,
+      "shortDescription": "Pharmacy product. Check dosage and doctor guidance before use.",
+      "slug": "ghrp-2-10mg-vial"
+    },
+    {
+      "id": "med-0036",
+      "name": "Follistatin-1mg vial",
+      "category": "Injectables",
+      "price": 40,
+      "currency": "USD",
+      "inStock": true,
+      "shortDescription": "Pharmacy product. Check dosage and doctor guidance before use.",
+      "slug": "follistatin-1mg-vial"
+    },
+    {
+      "id": "med-0037",
+      "name": "DeusTropin (HGH)-120iu kit",
+      "category": "Injectables",
+      "price": 220,
+      "currency": "USD",
+      "inStock": true,
+      "shortDescription": "Pharmacy product. Check dosage and doctor guidance before use.",
+      "slug": "deustropin-hgh-120iu-kit"
+    },
+    {
+      "id": "med-0038",
+      "name": "CJC-1295 DAC-2mg vial",
+      "category": "Injectables",
+      "price": 40,
+      "currency": "USD",
+      "inStock": true,
+      "shortDescription": "Pharmacy product. Check dosage and doctor guidance before use.",
+      "slug": "cjc-1295-dac-2mg-vial"
+    },
+    {
+      "id": "med-0039",
+      "name": "BPC-157-5mg vial",
+      "category": "Injectables",
+      "price": 40,
+      "currency": "USD",
+      "inStock": true,
+      "shortDescription": "Pharmacy product. Check dosage and doctor guidance before use.",
+      "slug": "bpc-157-5mg-vial"
+    },
+    {
+      "id": "med-0040",
+      "name": "ENCLOMIMED 25 (Enclomiphene citrate)-25MG/50TABS",
+      "category": "Orals",
+      "price": 87,
+      "currency": "USD",
+      "inStock": true,
+      "shortDescription": "Pharmacy product. Check dosage and doctor guidance before use.",
+      "slug": "enclomimed-25-enclomiphene-citrate-25mg50tabs"
+    },
+    {
+      "id": "med-0041",
+      "name": "ONDAHEAL MD (ONDANSETRON)-4MG/10 TABS",
+      "category": "General",
+      "price": 2.99,
+      "currency": "USD",
+      "inStock": true,
+      "shortDescription": "Pharmacy product. Check dosage and doctor guidance before use.",
+      "slug": "ondaheal-md-ondansetron-4mg10-tabs"
+    },
+    {
+      "id": "med-0042",
+      "name": "EMESET (ONDANSETRON)-2MG/4ML",
+      "category": "General",
+      "price": 2.99,
+      "currency": "USD",
+      "inStock": true,
+      "shortDescription": "Pharmacy product. Check dosage and doctor guidance before use.",
+      "slug": "emeset-ondansetron-2mg4ml"
+    },
+    {
+      "id": "med-0043",
+      "name": "AMOTIC MD (ONDANSETRON)-4MG/10 TABS",
+      "category": "General",
+      "price": 2.99,
+      "currency": "USD",
+      "inStock": true,
+      "shortDescription": "Pharmacy product. Check dosage and doctor guidance before use.",
+      "slug": "amotic-md-ondansetron-4mg10-tabs"
+    },
+    {
+      "id": "med-0044",
+      "name": "LICAB TABLET (lithium carbonate)-300MG/10 tabs",
+      "category": "General",
+      "price": 6.99,
+      "currency": "USD",
+      "inStock": true,
+      "shortDescription": "Pharmacy product. Check dosage and doctor guidance before use.",
+      "slug": "licab-tablet-lithium-carbonate-300mg10-tabs"
+    },
+    {
+      "id": "med-0045",
+      "name": "PLETOZ (CILOSTAZOL)-50MG/10 tabs",
+      "category": "General",
+      "price": 7,
+      "currency": "USD",
+      "inStock": true,
+      "shortDescription": "Pharmacy product. Check dosage and doctor guidance before use.",
+      "slug": "pletoz-cilostazol-50mg10-tabs"
+    },
+    {
+      "id": "med-0046",
+      "name": "YK-11-5mg/50 tabs",
+      "category": "Orals",
+      "price": 60,
+      "currency": "USD",
+      "inStock": true,
+      "shortDescription": "Pharmacy product. Check dosage and doctor guidance before use.",
+      "slug": "yk-11-5mg50-tabs"
+    },
+    {
+      "id": "med-0047",
+      "name": "SR9009 (Stenabolic)-10mg/50 tabs",
+      "category": "Orals",
+      "price": 45,
+      "currency": "USD",
+      "inStock": true,
+      "shortDescription": "Pharmacy product. Check dosage and doctor guidance before use.",
+      "slug": "sr9009-stenabolic-10mg50-tabs"
+    },
+    {
+      "id": "med-0048",
+      "name": "S4 (Anadrine)-25mg/50 tabs",
+      "category": "Orals",
+      "price": 50,
+      "currency": "USD",
+      "inStock": true,
+      "shortDescription": "Pharmacy product. Check dosage and doctor guidance before use.",
+      "slug": "s4-anadrine-25mg50-tabs"
+    },
+    {
+      "id": "med-0049",
+      "name": "S23-10mg/50 tabs",
+      "category": "Orals",
+      "price": 45,
+      "currency": "USD",
+      "inStock": true,
+      "shortDescription": "Pharmacy product. Check dosage and doctor guidance before use.",
+      "slug": "s23-10mg50-tabs"
+    },
+    {
+      "id": "med-0050",
+      "name": "RAD140 (Testolone)-10mg/50 tabs",
+      "category": "Orals",
+      "price": 55,
+      "currency": "USD",
+      "inStock": true,
+      "shortDescription": "Pharmacy product. Check dosage and doctor guidance before use.",
+      "slug": "rad140-testolone-10mg50-tabs"
+    },
+    {
+      "id": "med-0051",
+      "name": "MK677 (Ibutamoren)-10mg/50 tabs",
+      "category": "Orals",
+      "price": 45,
+      "currency": "USD",
+      "inStock": true,
+      "shortDescription": "Pharmacy product. Check dosage and doctor guidance before use.",
+      "slug": "mk677-ibutamoren-10mg50-tabs"
+    },
+    {
+      "id": "med-0052",
+      "name": "MK2866 (Ostarine)-10mg/50 tabs",
+      "category": "Orals",
+      "price": 45,
+      "currency": "USD",
+      "inStock": true,
+      "shortDescription": "Pharmacy product. Check dosage and doctor guidance before use.",
+      "slug": "mk2866-ostarine-10mg50-tabs"
+    },
+    {
+      "id": "med-0053",
+      "name": "LGD-4033 (Ligandrol)-10mg/50 tabs",
+      "category": "Orals",
+      "price": 60,
+      "currency": "USD",
+      "inStock": true,
+      "shortDescription": "Pharmacy product. Check dosage and doctor guidance before use.",
+      "slug": "lgd-4033-ligandrol-10mg50-tabs"
+    },
+    {
+      "id": "med-0054",
+      "name": "Cardarine (GW501516)-10mg/50 tabs",
+      "category": "SARMs",
+      "price": 50,
+      "currency": "USD",
+      "inStock": true,
+      "shortDescription": "Pharmacy product. Check dosage and doctor guidance before use.",
+      "slug": "cardarine-gw501516-10mg50-tabs"
+    },
+    {
+      "id": "med-0055",
+      "name": "WINIMED 10 (Stanozolol)-10mg/50 tabs",
+      "category": "Orals",
+      "price": 25,
+      "currency": "USD",
+      "inStock": true,
+      "shortDescription": "Pharmacy product. Check dosage and doctor guidance before use.",
+      "slug": "winimed-10-stanozolol-10mg50-tabs"
+    },
+    {
+      "id": "med-0056",
+      "name": "VIAMED 20 (Sildenfail citrate)-20mg/50 tabs",
+      "category": "Orals",
+      "price": 25,
+      "currency": "USD",
+      "inStock": true,
+      "shortDescription": "Pharmacy product. Check dosage and doctor guidance before use.",
+      "slug": "viamed-20-sildenfail-citrate-20mg50-tabs"
+    },
+    {
+      "id": "med-0057",
+      "name": "TURIMED 10 (Chlorodehydromethyltestosterone)-10mg/50 tabs",
+      "category": "Orals",
+      "price": 40,
+      "currency": "USD",
+      "inStock": true,
+      "shortDescription": "Pharmacy product. Check dosage and doctor guidance before use.",
+      "slug": "turimed-10-chlorodehydromethyltestosterone-10mg50-tabs"
+    },
+    {
+      "id": "med-0058",
+      "name": "THYROMED 50 (Levothyroxine Sodium (T4)-50mcg/50 tabs",
+      "category": "Orals",
+      "price": 20,
+      "currency": "USD",
+      "inStock": true,
+      "shortDescription": "Pharmacy product. Check dosage and doctor guidance before use.",
+      "slug": "thyromed-50-levothyroxine-sodium-t4-50mcg50-tabs"
+    },
+    {
+      "id": "med-0059",
+      "name": "SUPERMED 10 (Methyldrostanolone)-10mg/50 tabs",
+      "category": "Orals",
+      "price": 45,
+      "currency": "USD",
+      "inStock": true,
+      "shortDescription": "Pharmacy product. Check dosage and doctor guidance before use.",
+      "slug": "supermed-10-methyldrostanolone-10mg50-tabs"
+    },
+    {
+      "id": "med-0060",
+      "name": "PROVIMED 25 (Mesterolone)-25mg/50 tabs",
+      "category": "Orals",
+      "price": 45,
+      "currency": "USD",
+      "inStock": true,
+      "shortDescription": "Pharmacy product. Check dosage and doctor guidance before use.",
+      "slug": "provimed-25-mesterolone-25mg50-tabs"
+    },
+    {
+      "id": "med-0061",
+      "name": "PRIMOMED 25 (Methenolone acetate)-25mg/50 tabs",
+      "category": "Orals",
+      "price": 90,
+      "currency": "USD",
+      "inStock": true,
+      "shortDescription": "Pharmacy product. Check dosage and doctor guidance before use.",
+      "slug": "primomed-25-methenolone-acetate-25mg50-tabs"
+    },
+    {
+      "id": "med-0062",
+      "name": "NOLVAMED 20 (Tamoxifen citrate)-20mg/50 tabs",
+      "category": "Orals",
+      "price": 30,
+      "currency": "USD",
+      "inStock": true,
+      "shortDescription": "Pharmacy product. Check dosage and doctor guidance before use.",
+      "slug": "nolvamed-20-tamoxifen-citrate-20mg50-tabs"
+    },
+    {
+      "id": "med-0063",
+      "name": "HALOMED 5 (Fluoxymesterone)-5mg/50 tabs",
+      "category": "Orals",
+      "price": 55,
+      "currency": "USD",
+      "inStock": true,
+      "shortDescription": "Pharmacy product. Check dosage and doctor guidance before use.",
+      "slug": "halomed-5-fluoxymesterone-5mg50-tabs"
+    },
+    {
+      "id": "med-0064",
+      "name": "FEMAMED 2.5 (Letrozole)-2.5mg/50 tabs",
+      "category": "Orals",
+      "price": 45,
+      "currency": "USD",
+      "inStock": true,
+      "shortDescription": "Pharmacy product. Check dosage and doctor guidance before use.",
+      "slug": "femamed-25-letrozole-25mg50-tabs"
+    },
+    {
+      "id": "med-0065",
+      "name": "EVIMED 60 (Raloxifene HCL)-60mg/50 tabs",
+      "category": "Orals",
+      "price": 45,
+      "currency": "USD",
+      "inStock": true,
+      "shortDescription": "Pharmacy product. Check dosage and doctor guidance before use.",
+      "slug": "evimed-60-raloxifene-hcl-60mg50-tabs"
+    },
+    {
+      "id": "med-0066",
+      "name": "DIANAMED 10 (Methandienone)-10mg/50 tabs",
+      "category": "Orals",
+      "price": 35,
+      "currency": "USD",
+      "inStock": true,
+      "shortDescription": "Pharmacy product. Check dosage and doctor guidance before use.",
+      "slug": "dianamed-10-methandienone-10mg50-tabs"
+    },
+    {
+      "id": "med-0067",
+      "name": "CYTOMED 25 (Liothyronine Sodium (T3))-25mcg/50 tabs",
+      "category": "Injectables",
+      "price": 25,
+      "currency": "USD",
+      "inStock": true,
+      "shortDescription": "Pharmacy product. Check dosage and doctor guidance before use.",
+      "slug": "cytomed-25-liothyronine-sodium-t3-25mcg50-tabs"
+    },
+    {
+      "id": "med-0068",
+      "name": "CLOMIMED 50 (Clomiphene citrate)-50mg/50 tabs",
+      "category": "Orals",
+      "price": 35,
+      "currency": "USD",
+      "inStock": true,
+      "shortDescription": "Pharmacy product. Check dosage and doctor guidance before use.",
+      "slug": "clomimed-50-clomiphene-citrate-50mg50-tabs"
+    },
+    {
+      "id": "med-0069",
+      "name": "CLENOMED 40 (Clenbuterol)-40mcg/50 tabs",
+      "category": "Orals",
+      "price": 15,
+      "currency": "USD",
+      "inStock": true,
+      "shortDescription": "Pharmacy product. Check dosage and doctor guidance before use.",
+      "slug": "clenomed-40-clenbuterol-40mcg50-tabs"
+    },
+    {
+      "id": "med-0070",
+      "name": "CIAMED 5 (Tadalafil)-5mg/50 tabs",
+      "category": "Orals",
+      "price": 30,
+      "currency": "USD",
+      "inStock": true,
+      "shortDescription": "Pharmacy product. Check dosage and doctor guidance before use.",
+      "slug": "ciamed-5-tadalafil-5mg50-tabs"
+    },
+    {
+      "id": "med-0071",
+      "name": "AROMAMED 25 (Exemestane)-25mg/25 tabs",
+      "category": "Orals",
+      "price": 35,
+      "currency": "USD",
+      "inStock": true,
+      "shortDescription": "Pharmacy product. Check dosage and doctor guidance before use.",
+      "slug": "aromamed-25-exemestane-25mg25-tabs"
+    },
+    {
+      "id": "med-0072",
+      "name": "ARIMIMED 1 (Anastrozole)-1mg/50 tabs",
+      "category": "Orals",
+      "price": 35,
+      "currency": "USD",
+      "inStock": true,
+      "shortDescription": "Pharmacy product. Check dosage and doctor guidance before use.",
+      "slug": "arimimed-1-anastrozole-1mg50-tabs"
+    },
+    {
+      "id": "med-0073",
+      "name": "ANAVAMED 10 (Oxandrolone)-10mg/50 tabs",
+      "category": "Orals",
+      "price": 30,
+      "currency": "USD",
+      "inStock": true,
+      "shortDescription": "Pharmacy product. Check dosage and doctor guidance before use.",
+      "slug": "anavamed-10-oxandrolone-10mg50-tabs"
+    },
+    {
+      "id": "med-0074",
+      "name": "ANADROMED 50 (Oxymetholone)-50mg/50 tabs",
+      "category": "Orals",
+      "price": 40,
+      "currency": "USD",
+      "inStock": true,
+      "shortDescription": "Pharmacy product. Check dosage and doctor guidance before use.",
+      "slug": "anadromed-50-oxymetholone-50mg50-tabs"
+    },
+    {
+      "id": "med-0075",
+      "name": "WINIMED SUSPENSION 50 (Stanozolol Water Suspension)-10 amps/1ml",
+      "category": "Injectables",
+      "price": 35,
+      "currency": "USD",
+      "inStock": true,
+      "shortDescription": "Pharmacy product. Check dosage and doctor guidance before use.",
+      "slug": "winimed-suspension-50-stanozolol-water-suspension-10-amps1ml"
+    },
+    {
+      "id": "med-0076",
+      "name": "WATERMED (Bacteriostatic water)-10 amps/1ml",
+      "category": "Injectables",
+      "price": 12,
+      "currency": "USD",
+      "inStock": true,
+      "shortDescription": "Pharmacy product. Check dosage and doctor guidance before use.",
+      "slug": "watermed-bacteriostatic-water-10-amps1ml"
+    },
+    {
+      "id": "med-0077",
+      "name": "TRENBOMED E 200 (Trenbolone Enanthate)-10 amps/1ml",
+      "category": "Injectables",
+      "price": 55,
+      "currency": "USD",
+      "inStock": true,
+      "shortDescription": "Pharmacy product. Check dosage and doctor guidance before use.",
+      "slug": "trenbomed-e-200-trenbolone-enanthate-10-amps1ml"
+    },
+    {
+      "id": "med-0078",
+      "name": "TRENBOMED A 100 (Trenbolone Acetate)-10 amps/1ml",
+      "category": "Injectables",
+      "price": 40,
+      "currency": "USD",
+      "inStock": true,
+      "shortDescription": "Pharmacy product. Check dosage and doctor guidance before use.",
+      "slug": "trenbomed-a-100-trenbolone-acetate-10-amps1ml"
+    },
+    {
+      "id": "med-0079",
+      "name": "TESTOMED P 100 (Testosterone Propionate)-10 amps/1ml",
+      "category": "Injectables",
+      "price": 30,
+      "currency": "USD",
+      "inStock": true,
+      "shortDescription": "Pharmacy product. Check dosage and doctor guidance before use.",
+      "slug": "testomed-p-100-testosterone-propionate-10-amps1ml"
+    },
+    {
+      "id": "med-0080",
+      "name": "TESTOMED C 250 (Testosterone Cypionate)-10 amps/1ml",
+      "category": "Injectables",
+      "price": 35,
+      "currency": "USD",
+      "inStock": true,
+      "shortDescription": "Pharmacy product. Check dosage and doctor guidance before use.",
+      "slug": "testomed-c-250-testosterone-cypionate-10-amps1ml"
+    },
+    {
+      "id": "med-0081",
+      "name": "TESTOMED 100 (Testosterone Base)-10 amps/1ml",
+      "category": "Injectables",
+      "price": 30,
+      "currency": "USD",
+      "inStock": true,
+      "shortDescription": "Pharmacy product. Check dosage and doctor guidance before use.",
+      "slug": "testomed-100-testosterone-base-10-amps1ml"
+    },
+    {
+      "id": "med-0082",
+      "name": "SUSTAMED 250 (Sustanon)-10 amps/1ml",
+      "category": "Injectables",
+      "price": 45,
+      "currency": "USD",
+      "inStock": true,
+      "shortDescription": "Pharmacy product. Check dosage and doctor guidance before use.",
+      "slug": "sustamed-250-sustanon-10-amps1ml"
+    },
+    {
+      "id": "med-0083",
+      "name": "PARAMED 76.5 (Trenbolone Hexahydrobenzylcarbonate)-10 amps/1ml",
+      "category": "Injectables",
+      "price": 60,
+      "currency": "USD",
+      "inStock": true,
+      "shortDescription": "Pharmacy product. Check dosage and doctor guidance before use.",
+      "slug": "paramed-765-trenbolone-hexahydrobenzylcarbonate-10-amps1ml"
+    },
+    {
+      "id": "med-0084",
+      "name": "EQUIMED 250 (Boldenone undecylenate)-10 amps/1ml",
+      "category": "Injectables",
+      "price": 45,
+      "currency": "USD",
+      "inStock": true,
+      "shortDescription": "Pharmacy product. Check dosage and doctor guidance before use.",
+      "slug": "equimed-250-boldenone-undecylenate-10-amps1ml"
+    },
+    {
+      "id": "med-0085",
+      "name": "DIANAMED 100 (Methandienone)-10 amps/1ml",
+      "category": "Injectables",
+      "price": 40,
+      "currency": "USD",
+      "inStock": true,
+      "shortDescription": "Pharmacy product. Check dosage and doctor guidance before use.",
+      "slug": "dianamed-100-methandienone-10-amps1ml"
+    },
+    {
+      "id": "med-0086",
+      "name": "DECAMED PP 100 (Nandrolone Phenylpropionate)-10 amps/1ml",
+      "category": "Injectables",
+      "price": 35,
+      "currency": "USD",
+      "inStock": true,
+      "shortDescription": "Pharmacy product. Check dosage and doctor guidance before use.",
+      "slug": "decamed-pp-100-nandrolone-phenylpropionate-10-amps1ml"
+    },
+    {
+      "id": "med-0087",
+      "name": "3-TRENBOMED 150 (Trenbolone Blend)-10 amps/1ml",
+      "category": "Injectables",
+      "price": 60,
+      "currency": "USD",
+      "inStock": true,
+      "shortDescription": "Pharmacy product. Check dosage and doctor guidance before use.",
+      "slug": "3-trenbomed-150-trenbolone-blend-10-amps1ml"
+    },
+    {
+      "id": "med-0088",
+      "name": "Estrabet-0.06% 80g gel",
+      "category": "Female Hormones",
+      "price": 25,
+      "currency": "USD",
+      "inStock": true,
+      "shortDescription": "Pharmacy product. Check dosage and doctor guidance before use.",
+      "slug": "estrabet-006-80g-gel"
+    },
+    {
+      "id": "med-0089",
+      "name": "Monogee Injection (Ceftriaxone)-1gram",
+      "category": "General",
+      "price": 3.99,
+      "currency": "USD",
+      "inStock": true,
+      "shortDescription": "Pharmacy product. Check dosage and doctor guidance before use.",
+      "slug": "monogee-injection-ceftriaxone-1gram"
+    },
+    {
+      "id": "med-0090",
+      "name": "Canrise (Vitamin D3 Injection)-600,000iu/6 amps",
+      "category": "General",
+      "price": 16.5,
+      "currency": "USD",
+      "inStock": true,
+      "shortDescription": "Pharmacy product. Check dosage and doctor guidance before use.",
+      "slug": "canrise-vitamin-d3-injection-600000iu6-amps"
+    },
+    {
+      "id": "med-0091",
+      "name": "Flagyl (Metronidazole)-200mg/15 tablets",
+      "category": "Antibiotics",
+      "price": 1.5,
+      "currency": "USD",
+      "inStock": true,
+      "shortDescription": "Pharmacy product. Check dosage and doctor guidance before use.",
+      "slug": "flagyl-metronidazole-200mg15-tablets"
+    },
+    {
+      "id": "med-0092",
+      "name": "Trinex (Tizanidine)-2mg/10 tablets",
+      "category": "General",
+      "price": 1.2,
+      "currency": "USD",
+      "inStock": true,
+      "shortDescription": "Pharmacy product. Check dosage and doctor guidance before use.",
+      "slug": "trinex-tizanidine-2mg10-tablets"
+    },
+    {
+      "id": "med-0093",
+      "name": "Eutrig-HP (HCG)-5000iu",
+      "category": "HCG/HMG",
+      "price": 12,
+      "currency": "USD",
+      "inStock": true,
+      "shortDescription": "Pharmacy product. Check dosage and doctor guidance before use.",
+      "slug": "eutrig-hp-hcg-5000iu"
+    },
+    {
+      "id": "med-0094",
+      "name": "Eutrig-HP (HCG)-2000iu",
+      "category": "HCG/HMG",
+      "price": 10,
+      "currency": "USD",
+      "inStock": true,
+      "shortDescription": "Pharmacy product. Check dosage and doctor guidance before use.",
+      "slug": "eutrig-hp-hcg-2000iu"
+    },
+    {
+      "id": "med-0095",
+      "name": "Eutrig-HP (HCG)-10000iu",
+      "category": "HCG/HMG",
+      "price": 25,
+      "currency": "USD",
+      "inStock": true,
+      "shortDescription": "Pharmacy product. Check dosage and doctor guidance before use.",
+      "slug": "eutrig-hp-hcg-10000iu"
+    },
+    {
+      "id": "med-0096",
+      "name": "MeDerma Scar Gel-20gram gel",
+      "category": "General",
+      "price": 20,
+      "currency": "USD",
+      "inStock": true,
+      "shortDescription": "Pharmacy product. Check dosage and doctor guidance before use.",
+      "slug": "mederma-scar-gel-20gram-gel"
+    },
+    {
+      "id": "med-0097",
+      "name": "MeDerma Scar Gel-10gram gel",
+      "category": "General",
+      "price": 15,
+      "currency": "USD",
+      "inStock": true,
+      "shortDescription": "Pharmacy product. Check dosage and doctor guidance before use.",
+      "slug": "mederma-scar-gel-10gram-gel"
+    },
+    {
+      "id": "med-0098",
+      "name": "Doxcef (Cefpodoxime)-200mg/10 tablets",
+      "category": "Antibiotics",
+      "price": 5,
+      "currency": "USD",
+      "inStock": true,
+      "shortDescription": "Pharmacy product. Check dosage and doctor guidance before use.",
+      "slug": "doxcef-cefpodoxime-200mg10-tablets"
+    },
+    {
+      "id": "med-0099",
+      "name": "Olmezest Beta (Metoprolol+Olmesartan)-50mg/10 tablets",
+      "category": "Heart Health",
+      "price": 7.5,
+      "currency": "USD",
+      "inStock": true,
+      "shortDescription": "Pharmacy product. Check dosage and doctor guidance before use.",
+      "slug": "olmezest-beta-metoprolololmesartan-50mg10-tablets"
+    },
+    {
+      "id": "med-0100",
+      "name": "Betaloc (Metoprolol)-50mg/30 tablets",
+      "category": "Heart Health",
+      "price": 7.5,
+      "currency": "USD",
+      "inStock": true,
+      "shortDescription": "Pharmacy product. Check dosage and doctor guidance before use.",
+      "slug": "betaloc-metoprolol-50mg30-tablets"
+    },
+    {
+      "id": "med-0101",
+      "name": "Betaloc (Metoprolol)-100mg/10 tablets",
+      "category": "Heart Health",
+      "price": 5,
+      "currency": "USD",
+      "inStock": true,
+      "shortDescription": "Pharmacy product. Check dosage and doctor guidance before use.",
+      "slug": "betaloc-metoprolol-100mg10-tablets"
+    },
+    {
+      "id": "med-0102",
+      "name": "Ketorol (Ketorolac)-20mg/30gm tube",
+      "category": "Pain Relief",
+      "price": 5.99,
+      "currency": "USD",
+      "inStock": true,
+      "shortDescription": "Pharmacy product. Check dosage and doctor guidance before use.",
+      "slug": "ketorol-ketorolac-20mg30gm-tube"
+    },
+    {
+      "id": "med-0103",
+      "name": "Ketorol DT (Ketorolac)-10mg/15 tablets",
+      "category": "Pain Relief",
+      "price": 5.99,
+      "currency": "USD",
+      "inStock": true,
+      "shortDescription": "Pharmacy product. Check dosage and doctor guidance before use.",
+      "slug": "ketorol-dt-ketorolac-10mg15-tablets"
+    },
+    {
+      "id": "med-0104",
+      "name": "Selgin (Selegiline)-5mg/10 tablets",
+      "category": "General",
+      "price": 3,
+      "currency": "USD",
+      "inStock": true,
+      "shortDescription": "Pharmacy product. Check dosage and doctor guidance before use.",
+      "slug": "selgin-selegiline-5mg10-tablets"
+    },
+    {
+      "id": "med-0105",
+      "name": "Sifasi (HCG)-10000iu",
+      "category": "HCG/HMG",
+      "price": 25,
+      "currency": "USD",
+      "inStock": true,
+      "shortDescription": "Pharmacy product. Check dosage and doctor guidance before use.",
+      "slug": "sifasi-hcg-10000iu"
+    },
+    {
+      "id": "med-0106",
+      "name": "Sifasi Aqua (HCG)-5000iu",
+      "category": "HCG/HMG",
+      "price": 12,
+      "currency": "USD",
+      "inStock": true,
+      "shortDescription": "Pharmacy product. Check dosage and doctor guidance before use.",
+      "slug": "sifasi-aqua-hcg-5000iu"
+    },
+    {
+      "id": "med-0107",
+      "name": "Sifasi (HCG)-2000iu",
+      "category": "HCG/HMG",
+      "price": 10,
+      "currency": "USD",
+      "inStock": true,
+      "shortDescription": "Pharmacy product. Check dosage and doctor guidance before use.",
+      "slug": "sifasi-hcg-2000iu"
+    },
+    {
+      "id": "med-0108",
+      "name": "Megte (Megestrol)-40mg/10 tablets",
+      "category": "General",
+      "price": 9,
+      "currency": "USD",
+      "inStock": true,
+      "shortDescription": "Pharmacy product. Check dosage and doctor guidance before use.",
+      "slug": "megte-megestrol-40mg10-tablets"
+    },
+    {
+      "id": "med-0109",
+      "name": "Fluvoxin (Fluvoxamine)-100mg/10 tablets",
+      "category": "Anxiety/Sedatives",
+      "price": 9,
+      "currency": "USD",
+      "inStock": true,
+      "shortDescription": "Pharmacy product. Check dosage and doctor guidance before use.",
+      "slug": "fluvoxin-fluvoxamine-100mg10-tablets"
+    },
+    {
+      "id": "med-0110",
+      "name": "Fluvoxin (Fluvoxamine)-50mg/10 tablets",
+      "category": "Anxiety/Sedatives",
+      "price": 6.5,
+      "currency": "USD",
+      "inStock": true,
+      "shortDescription": "Pharmacy product. Check dosage and doctor guidance before use.",
+      "slug": "fluvoxin-fluvoxamine-50mg10-tablets"
+    },
+    {
+      "id": "med-0111",
+      "name": "Liothyronine Sodium (T3)-25mcg/100 tablets",
+      "category": "General",
+      "price": 25,
+      "currency": "USD",
+      "inStock": true,
+      "shortDescription": "Pharmacy product. Check dosage and doctor guidance before use.",
+      "slug": "liothyronine-sodium-t3-25mcg100-tablets"
+    },
+    {
+      "id": "med-0112",
+      "name": "Stanorix ( Injectable Stanozolol)-100mg/ml 10 amps",
+      "category": "Male Hormones",
+      "price": 30,
+      "currency": "USD",
+      "inStock": true,
+      "shortDescription": "Pharmacy product. Check dosage and doctor guidance before use.",
+      "slug": "stanorix-injectable-stanozolol-100mgml-10-amps"
+    },
+    {
+      "id": "med-0113",
+      "name": "Stano-50 (Injectable Stanozolol)-50mg/ml 10 amps",
+      "category": "Male Hormones",
+      "price": 30,
+      "currency": "USD",
+      "inStock": true,
+      "shortDescription": "Pharmacy product. Check dosage and doctor guidance before use.",
+      "slug": "stano-50-injectable-stanozolol-50mgml-10-amps"
+    },
+    {
+      "id": "med-0114",
+      "name": "Winstrol (Stanozolol)-10mg/100 tabs",
+      "category": "Male Hormones",
+      "price": 30,
+      "currency": "USD",
+      "inStock": true,
+      "shortDescription": "Pharmacy product. Check dosage and doctor guidance before use.",
+      "slug": "winstrol-stanozolol-10mg100-tabs"
+    },
+    {
+      "id": "med-0115",
+      "name": "Eliwel (Amitriptyline)-10mg/10 tablets",
+      "category": "Anxiety/Sedatives",
+      "price": 1.2,
+      "currency": "USD",
+      "inStock": true,
+      "shortDescription": "Pharmacy product. Check dosage and doctor guidance before use.",
+      "slug": "eliwel-amitriptyline-10mg10-tablets"
+    },
+    {
+      "id": "med-0116",
+      "name": "Mirago (Mirabegron)-50mg/10 tablets",
+      "category": "General",
+      "price": 12,
+      "currency": "USD",
+      "inStock": true,
+      "shortDescription": "Pharmacy product. Check dosage and doctor guidance before use.",
+      "slug": "mirago-mirabegron-50mg10-tablets"
+    },
+    {
+      "id": "med-0117",
+      "name": "Mirago (Mirabegron)-25mg/10 tablets",
+      "category": "General",
+      "price": 8.5,
+      "currency": "USD",
+      "inStock": true,
+      "shortDescription": "Pharmacy product. Check dosage and doctor guidance before use.",
+      "slug": "mirago-mirabegron-25mg10-tablets"
+    },
+    {
+      "id": "med-0118",
+      "name": "Zop (Zopiclone)-7.5mg/10 tablets",
+      "category": "Anxiety/Sedatives",
+      "price": 4.5,
+      "currency": "USD",
+      "inStock": true,
+      "shortDescription": "Pharmacy product. Check dosage and doctor guidance before use.",
+      "slug": "zop-zopiclone-75mg10-tablets"
+    },
+    {
+      "id": "med-0119",
+      "name": "Lupride Depot (Leuprolide Acetate)-3.75mg injection/1 inj",
+      "category": "General",
+      "price": 75,
+      "currency": "USD",
+      "inStock": true,
+      "shortDescription": "Pharmacy product. Check dosage and doctor guidance before use.",
+      "slug": "lupride-depot-leuprolide-acetate-375mg-injection1-inj"
+    },
+    {
+      "id": "med-0120",
+      "name": "Trancodol DT (Haloperidol)-10mg/10 tabs",
+      "category": "Anxiety/Sedatives",
+      "price": 4,
+      "currency": "USD",
+      "inStock": true,
+      "shortDescription": "Pharmacy product. Check dosage and doctor guidance before use.",
+      "slug": "trancodol-dt-haloperidol-10mg10-tabs"
+    },
+    {
+      "id": "med-0121",
+      "name": "Xarelto (Rivaroxaban)-20mg/14 tablets",
+      "category": "General",
+      "price": 30,
+      "currency": "USD",
+      "inStock": true,
+      "shortDescription": "Pharmacy product. Check dosage and doctor guidance before use.",
+      "slug": "xarelto-rivaroxaban-20mg14-tablets"
+    },
+    {
+      "id": "med-0122",
+      "name": "Tretiva (Isotretinoin, Accutane)-40mg/10 capsules",
+      "category": "Skin Care",
+      "price": 14.5,
+      "currency": "USD",
+      "inStock": true,
+      "shortDescription": "Pharmacy product. Check dosage and doctor guidance before use.",
+      "slug": "tretiva-isotretinoin-accutane-40mg10-capsules"
+    },
+    {
+      "id": "med-0123",
+      "name": "Tretiva (Isotretinoin, Accutane)-30mg/10 capsules",
+      "category": "Skin Care",
+      "price": 12.95,
+      "currency": "USD",
+      "inStock": true,
+      "shortDescription": "Pharmacy product. Check dosage and doctor guidance before use.",
+      "slug": "tretiva-isotretinoin-accutane-30mg10-capsules"
+    },
+    {
+      "id": "med-0124",
+      "name": "Tretiva (Isotretinoin, Accutane)-20mg/10 capsules",
+      "category": "Skin Care",
+      "price": 10.25,
+      "currency": "USD",
+      "inStock": true,
+      "shortDescription": "Pharmacy product. Check dosage and doctor guidance before use.",
+      "slug": "tretiva-isotretinoin-accutane-20mg10-capsules"
+    },
+    {
+      "id": "med-0125",
+      "name": "Tretiva (Isotretinoin, Accutane)-10mg/10 capsules",
+      "category": "Skin Care",
+      "price": 7.2,
+      "currency": "USD",
+      "inStock": true,
+      "shortDescription": "Pharmacy product. Check dosage and doctor guidance before use.",
+      "slug": "tretiva-isotretinoin-accutane-10mg10-capsules"
+    },
+    {
+      "id": "med-0126",
+      "name": "Isotroin (Isotretinoin, Accutane)-20mg/15 capsules",
+      "category": "Skin Care",
+      "price": 16.5,
+      "currency": "USD",
+      "inStock": true,
+      "shortDescription": "Pharmacy product. Check dosage and doctor guidance before use.",
+      "slug": "isotroin-isotretinoin-accutane-20mg15-capsules"
+    },
+    {
+      "id": "med-0127",
+      "name": "Morr 12.5% (Minoxidil)-12.5% 60ML",
+      "category": "Hair Loss",
+      "price": 35,
+      "currency": "USD",
+      "inStock": true,
+      "shortDescription": "Pharmacy product. Check dosage and doctor guidance before use.",
+      "slug": "morr-125-minoxidil-125-60ml"
+    },
+    {
+      "id": "med-0128",
+      "name": "Minoxytop 5% Solution-60ml/5%",
+      "category": "Hair Loss",
+      "price": 8,
+      "currency": "USD",
+      "inStock": true,
+      "shortDescription": "Pharmacy product. Check dosage and doctor guidance before use.",
+      "slug": "minoxytop-5-solution-60ml5"
+    },
+    {
+      "id": "med-0129",
+      "name": "Sumitop (Sumatriptan)-25mg/10 tablets",
+      "category": "General",
+      "price": 5.5,
+      "currency": "USD",
+      "inStock": true,
+      "shortDescription": "Pharmacy product. Check dosage and doctor guidance before use.",
+      "slug": "sumitop-sumatriptan-25mg10-tablets"
+    },
+    {
+      "id": "med-0130",
+      "name": "Sumitop (Sumatriptan)-100mg/10 tablets",
+      "category": "General",
+      "price": 10,
+      "currency": "USD",
+      "inStock": true,
+      "shortDescription": "Pharmacy product. Check dosage and doctor guidance before use.",
+      "slug": "sumitop-sumatriptan-100mg10-tablets"
+    },
+    {
+      "id": "med-0131",
+      "name": "Suminat (Sumatriptan)-100mg/1 tablet",
+      "category": "General",
+      "price": 6.2,
+      "currency": "USD",
+      "inStock": true,
+      "shortDescription": "Pharmacy product. Check dosage and doctor guidance before use.",
+      "slug": "suminat-sumatriptan-100mg1-tablet"
+    },
+    {
+      "id": "med-0132",
+      "name": "Mirnite (Mirtazapine)-7.5mg/10 tablets",
+      "category": "Anxiety/Sedatives",
+      "price": 3,
+      "currency": "USD",
+      "inStock": true,
+      "shortDescription": "Pharmacy product. Check dosage and doctor guidance before use.",
+      "slug": "mirnite-mirtazapine-75mg10-tablets"
+    },
+    {
+      "id": "med-0133",
+      "name": "Mirnite (Mirtazapine)-30mg/10 tablets",
+      "category": "Anxiety/Sedatives",
+      "price": 9.75,
+      "currency": "USD",
+      "inStock": true,
+      "shortDescription": "Pharmacy product. Check dosage and doctor guidance before use.",
+      "slug": "mirnite-mirtazapine-30mg10-tablets"
+    },
+    {
+      "id": "med-0134",
+      "name": "Mirnite (Mirtazapine)-15mg/10 tablets",
+      "category": "Anxiety/Sedatives",
+      "price": 5.5,
+      "currency": "USD",
+      "inStock": true,
+      "shortDescription": "Pharmacy product. Check dosage and doctor guidance before use.",
+      "slug": "mirnite-mirtazapine-15mg10-tablets"
+    },
+    {
+      "id": "med-0135",
+      "name": "Raloxiheal (Raloxifene)-60mg/10 tablets",
+      "category": "General",
+      "price": 5.8,
+      "currency": "USD",
+      "inStock": true,
+      "shortDescription": "Pharmacy product. Check dosage and doctor guidance before use.",
+      "slug": "raloxiheal-raloxifene-60mg10-tablets"
+    },
+    {
+      "id": "med-0136",
+      "name": "Cyclomune (Cyclosporine)-0.5% eye drop 3ml",
+      "category": "General",
+      "price": 12.5,
+      "currency": "USD",
+      "inStock": true,
+      "shortDescription": "Pharmacy product. Check dosage and doctor guidance before use.",
+      "slug": "cyclomune-cyclosporine-05-eye-drop-3ml"
+    },
+    {
+      "id": "med-0137",
+      "name": "Aldol (Albendazole)-400mg/1 single tablet",
+      "category": "General",
+      "price": 0.96,
+      "currency": "USD",
+      "inStock": true,
+      "shortDescription": "Pharmacy product. Check dosage and doctor guidance before use.",
+      "slug": "aldol-albendazole-400mg1-single-tablet"
+    },
+    {
+      "id": "med-0138",
+      "name": "Endogest (Progesterone)-100mg/10 tablets",
+      "category": "Female Hormones",
+      "price": 6.5,
+      "currency": "USD",
+      "inStock": true,
+      "shortDescription": "Pharmacy product. Check dosage and doctor guidance before use.",
+      "slug": "endogest-progesterone-100mg10-tablets"
+    },
+    {
+      "id": "med-0139",
+      "name": "Flonida Cream (Fluoroacil)-5% 10g",
+      "category": "General",
+      "price": 10,
+      "currency": "USD",
+      "inStock": true,
+      "shortDescription": "Pharmacy product. Check dosage and doctor guidance before use.",
+      "slug": "flonida-cream-fluoroacil-5-10g"
+    },
+    {
+      "id": "med-0140",
+      "name": "Buspin (Buspirone)-5mg/10 tablets",
+      "category": "General",
+      "price": 1.3,
+      "currency": "USD",
+      "inStock": true,
+      "shortDescription": "Pharmacy product. Check dosage and doctor guidance before use.",
+      "slug": "buspin-buspirone-5mg10-tablets"
+    },
+    {
+      "id": "med-0141",
+      "name": "Buspin (Buspirone)-10mg/10 tabs",
+      "category": "Anxiety/Sedatives",
+      "price": 2.2,
+      "currency": "USD",
+      "inStock": true,
+      "shortDescription": "Pharmacy product. Check dosage and doctor guidance before use.",
+      "slug": "buspin-buspirone-10mg10-tabs"
+    },
+    {
+      "id": "med-0142",
+      "name": "Kenacort (Triamcinolone)-4mg/15 tablets",
+      "category": "General",
+      "price": 6.2,
+      "currency": "USD",
+      "inStock": true,
+      "shortDescription": "Pharmacy product. Check dosage and doctor guidance before use.",
+      "slug": "kenacort-triamcinolone-4mg15-tablets"
+    },
+    {
+      "id": "med-0143",
+      "name": "Kenacort Injection (Triamcinolone)-10mg vial",
+      "category": "General",
+      "price": 3.2,
+      "currency": "USD",
+      "inStock": true,
+      "shortDescription": "Pharmacy product. Check dosage and doctor guidance before use.",
+      "slug": "kenacort-injection-triamcinolone-10mg-vial"
+    },
+    {
+      "id": "med-0144",
+      "name": "Kenacort Injection (Triamcinolone)-40mg vial",
+      "category": "General",
+      "price": 6.25,
+      "currency": "USD",
+      "inStock": true,
+      "shortDescription": "Pharmacy product. Check dosage and doctor guidance before use.",
+      "slug": "kenacort-injection-triamcinolone-40mg-vial"
+    },
+    {
+      "id": "med-0145",
+      "name": "Relipoietin (Erythropoietin)-2000iu/1 vial",
+      "category": "General",
+      "price": 20,
+      "currency": "USD",
+      "inStock": true,
+      "shortDescription": "Pharmacy product. Check dosage and doctor guidance before use.",
+      "slug": "relipoietin-erythropoietin-2000iu1-vial"
+    },
+    {
+      "id": "med-0146",
+      "name": "Relipoietin (Erythropoietin)-4000iu/1 vial",
+      "category": "General",
+      "price": 30,
+      "currency": "USD",
+      "inStock": true,
+      "shortDescription": "Pharmacy product. Check dosage and doctor guidance before use.",
+      "slug": "relipoietin-erythropoietin-4000iu1-vial"
+    },
+    {
+      "id": "med-0147",
+      "name": "Vintor (Erythropoietin)-2000iu/1 vial",
+      "category": "General",
+      "price": 20,
+      "currency": "USD",
+      "inStock": true,
+      "shortDescription": "Pharmacy product. Check dosage and doctor guidance before use.",
+      "slug": "vintor-erythropoietin-2000iu1-vial"
+    },
+    {
+      "id": "med-0148",
+      "name": "Vintor (Erythropoietin)-4000iu/1 vial",
+      "category": "General",
+      "price": 30,
+      "currency": "USD",
+      "inStock": true,
+      "shortDescription": "Pharmacy product. Check dosage and doctor guidance before use.",
+      "slug": "vintor-erythropoietin-4000iu1-vial"
+    },
+    {
+      "id": "med-0149",
+      "name": "Epiduo (Adapalene+Benzoyl Peroxide)-0.1%/2.5%",
+      "category": "Skin Care",
+      "price": 20,
+      "currency": "USD",
+      "inStock": true,
+      "shortDescription": "Pharmacy product. Check dosage and doctor guidance before use.",
+      "slug": "epiduo-adapalenebenzoyl-peroxide-0125"
+    },
+    {
+      "id": "med-0150",
+      "name": "Fabispray (Nitric oxide)-25ml",
+      "category": "General",
+      "price": 25,
+      "currency": "USD",
+      "inStock": true,
+      "shortDescription": "Pharmacy product. Check dosage and doctor guidance before use.",
+      "slug": "fabispray-nitric-oxide-25ml"
+    },
+    {
+      "id": "med-0151",
+      "name": "Yasmin (Drospirenone+Estradiol)-3mg/.03mg 21 tablets",
+      "category": "Female Hormones",
+      "price": 15,
+      "currency": "USD",
+      "inStock": true,
+      "shortDescription": "Pharmacy product. Check dosage and doctor guidance before use.",
+      "slug": "yasmin-drospirenoneestradiol-3mg03mg-21-tablets"
+    },
+    {
+      "id": "med-0152",
+      "name": "Cutisoft Cream (Hydrocortisone)-1% 15gm cream",
+      "category": "General",
+      "price": 6,
+      "currency": "USD",
+      "inStock": true,
+      "shortDescription": "Pharmacy product. Check dosage and doctor guidance before use.",
+      "slug": "cutisoft-cream-hydrocortisone-1-15gm-cream"
+    },
+    {
+      "id": "med-0153",
+      "name": "Betnovate Cream (Betamethasone)-20g cream",
+      "category": "General",
+      "price": 5,
+      "currency": "USD",
+      "inStock": true,
+      "shortDescription": "Pharmacy product. Check dosage and doctor guidance before use.",
+      "slug": "betnovate-cream-betamethasone-20g-cream"
+    },
+    {
+      "id": "med-0154",
+      "name": "Tenovate (Clobetasol)-30gm ointment",
+      "category": "General",
+      "price": 6,
+      "currency": "USD",
+      "inStock": true,
+      "shortDescription": "Pharmacy product. Check dosage and doctor guidance before use.",
+      "slug": "tenovate-clobetasol-30gm-ointment"
+    },
+    {
+      "id": "med-0155",
+      "name": "Headon INJ (HGH)-4iu",
+      "category": "HGH",
+      "price": 20,
+      "currency": "USD",
+      "inStock": true,
+      "shortDescription": "Pharmacy product. Check dosage and doctor guidance before use.",
+      "slug": "headon-inj-hgh-4iu"
+    },
+    {
+      "id": "med-0156",
+      "name": "Penisole-10 capsules",
+      "category": "General",
+      "price": 4,
+      "currency": "USD",
+      "inStock": true,
+      "shortDescription": "Pharmacy product. Check dosage and doctor guidance before use.",
+      "slug": "penisole-10-capsules"
+    },
+    {
+      "id": "med-0157",
+      "name": "Tynept (Tianeptine)-12.5mg/10 tablets",
+      "category": "Anxiety/Sedatives",
+      "price": 5.5,
+      "currency": "USD",
+      "inStock": true,
+      "shortDescription": "Pharmacy product. Check dosage and doctor guidance before use.",
+      "slug": "tynept-tianeptine-125mg10-tablets"
+    },
+    {
+      "id": "med-0158",
+      "name": "Menabol (Stanozolol)-2mg/20 tablets",
+      "category": "Male Hormones",
+      "price": 7,
+      "currency": "USD",
+      "inStock": true,
+      "shortDescription": "Pharmacy product. Check dosage and doctor guidance before use.",
+      "slug": "menabol-stanozolol-2mg20-tablets"
+    },
+    {
+      "id": "med-0159",
+      "name": "Alpostin Injection (Alprostadil)-500mcg/1ml",
+      "category": "General",
+      "price": 135,
+      "currency": "USD",
+      "inStock": true,
+      "shortDescription": "Pharmacy product. Check dosage and doctor guidance before use.",
+      "slug": "alpostin-injection-alprostadil-500mcg1ml"
+    },
+    {
+      "id": "med-0160",
+      "name": "Lantus Solostar Cartridge-100iu/3ml cartridge",
+      "category": "Insulin",
+      "price": 20,
+      "currency": "USD",
+      "inStock": true,
+      "shortDescription": "Pharmacy product. Check dosage and doctor guidance before use.",
+      "slug": "lantus-solostar-cartridge-100iu3ml-cartridge"
+    },
+    {
+      "id": "med-0161",
+      "name": "Lantus Solostar Vial-100iu vial",
+      "category": "Insulin",
+      "price": 49.85,
+      "currency": "USD",
+      "inStock": true,
+      "shortDescription": "Pharmacy product. Check dosage and doctor guidance before use.",
+      "slug": "lantus-solostar-vial-100iu-vial"
+    },
+    {
+      "id": "med-0162",
+      "name": "Lantus Solostar Pen-U100/3ml filled 1xpen",
+      "category": "Insulin",
+      "price": 25,
+      "currency": "USD",
+      "inStock": true,
+      "shortDescription": "Pharmacy product. Check dosage and doctor guidance before use.",
+      "slug": "lantus-solostar-pen-u1003ml-filled-1xpen"
+    },
+    {
+      "id": "med-0163",
+      "name": "Ovunal SC (HCG)-5000iu/1 vial",
+      "category": "HCG/HMG",
+      "price": 10,
+      "currency": "USD",
+      "inStock": true,
+      "shortDescription": "Pharmacy product. Check dosage and doctor guidance before use.",
+      "slug": "ovunal-sc-hcg-5000iu1-vial"
+    },
+    {
+      "id": "med-0164",
+      "name": "Kamagra Oral Jelly (Sildenafil)-100mg/7 satchels",
+      "category": "Sexual Health",
+      "price": 8,
+      "currency": "USD",
+      "inStock": true,
+      "shortDescription": "Pharmacy product. Check dosage and doctor guidance before use.",
+      "slug": "kamagra-oral-jelly-sildenafil-100mg7-satchels"
+    },
+    {
+      "id": "med-0165",
+      "name": "Glycomet IP (Metformin)-500mg/10 tablets",
+      "category": "General",
+      "price": 1.4,
+      "currency": "USD",
+      "inStock": true,
+      "shortDescription": "Pharmacy product. Check dosage and doctor guidance before use.",
+      "slug": "glycomet-ip-metformin-500mg10-tablets"
+    },
+    {
+      "id": "med-0166",
+      "name": "Glycomet IP (Metformin)-250mg/10 tablets",
+      "category": "General",
+      "price": 0.95,
+      "currency": "USD",
+      "inStock": true,
+      "shortDescription": "Pharmacy product. Check dosage and doctor guidance before use.",
+      "slug": "glycomet-ip-metformin-250mg10-tablets"
+    },
+    {
+      "id": "med-0167",
+      "name": "Glycomet SR (Metformin)-1g/15 tablets",
+      "category": "General",
+      "price": 2.45,
+      "currency": "USD",
+      "inStock": true,
+      "shortDescription": "Pharmacy product. Check dosage and doctor guidance before use.",
+      "slug": "glycomet-sr-metformin-1g15-tablets"
+    },
+    {
+      "id": "med-0168",
+      "name": "Glycomet SR (Metformin)-850mg/10 tablets",
+      "category": "General",
+      "price": 2.5,
+      "currency": "USD",
+      "inStock": true,
+      "shortDescription": "Pharmacy product. Check dosage and doctor guidance before use.",
+      "slug": "glycomet-sr-metformin-850mg10-tablets"
+    },
+    {
+      "id": "med-0169",
+      "name": "Geolysis Injection (Deoxycholic Acid)-10mg/5ml/3 vials",
+      "category": "Fat Loss",
+      "price": 250,
+      "currency": "USD",
+      "inStock": true,
+      "shortDescription": "Pharmacy product. Check dosage and doctor guidance before use.",
+      "slug": "geolysis-injection-deoxycholic-acid-10mg5ml3-vials"
+    },
+    {
+      "id": "med-0170",
+      "name": "Luramax (Lurasidone)-80mg/10 tablets",
+      "category": "Anxiety/Sedatives",
+      "price": 10,
+      "currency": "USD",
+      "inStock": true,
+      "shortDescription": "Pharmacy product. Check dosage and doctor guidance before use.",
+      "slug": "luramax-lurasidone-80mg10-tablets"
+    },
+    {
+      "id": "med-0171",
+      "name": "Luramax (Lurasidone)-40mg/10 tablets",
+      "category": "Anxiety/Sedatives",
+      "price": 5.75,
+      "currency": "USD",
+      "inStock": true,
+      "shortDescription": "Pharmacy product. Check dosage and doctor guidance before use.",
+      "slug": "luramax-lurasidone-40mg10-tablets"
+    },
+    {
+      "id": "med-0172",
+      "name": "Etogesic MR (Etodolac + Thiocolchicoside)-400mg/4mg 10 tablets",
+      "category": "Pain Relief",
+      "price": 8.4,
+      "currency": "USD",
+      "inStock": true,
+      "shortDescription": "Pharmacy product. Check dosage and doctor guidance before use.",
+      "slug": "etogesic-mr-etodolac-thiocolchicoside-400mg4mg-10-tablets"
+    },
+    {
+      "id": "med-0173",
+      "name": "Testoheal (Testosterone Gel)-5gm tube",
+      "category": "Male Hormones",
+      "price": 3,
+      "currency": "USD",
+      "inStock": true,
+      "shortDescription": "Pharmacy product. Check dosage and doctor guidance before use.",
+      "slug": "testoheal-testosterone-gel-5gm-tube"
+    },
+    {
+      "id": "med-0174",
+      "name": "Provironum (Mesterolone)-25mg/10 tablets",
+      "category": "Male Hormones",
+      "price": 17.1,
+      "currency": "USD",
+      "inStock": true,
+      "shortDescription": "Pharmacy product. Check dosage and doctor guidance before use.",
+      "slug": "provironum-mesterolone-25mg10-tablets"
+    },
+    {
+      "id": "med-0175",
+      "name": "Ecosprin AV (Aspirin + Atorvastatin)-75mg/15 tablets",
+      "category": "Pain Relief",
+      "price": 2,
+      "currency": "USD",
+      "inStock": true,
+      "shortDescription": "Pharmacy product. Check dosage and doctor guidance before use.",
+      "slug": "ecosprin-av-aspirin-atorvastatin-75mg15-tablets"
+    },
+    {
+      "id": "med-0176",
+      "name": "Naprosyn (Naproxen)-500mg/10 tablets",
+      "category": "Pain Relief",
+      "price": 2.5,
+      "currency": "USD",
+      "inStock": true,
+      "shortDescription": "Pharmacy product. Check dosage and doctor guidance before use.",
+      "slug": "naprosyn-naproxen-500mg10-tablets"
+    },
+    {
+      "id": "med-0177",
+      "name": "Glutacan injection (Glutathione &amp; Vitamin C injection)-600mg",
+      "category": "Skin Care",
+      "price": 20,
+      "currency": "USD",
+      "inStock": true,
+      "shortDescription": "Pharmacy product. Check dosage and doctor guidance before use.",
+      "slug": "glutacan-injection-glutathione-amp-vitamin-c-injection-600mg"
+    },
+    {
+      "id": "med-0178",
+      "name": "Enclomisign (Enclomiphene)-50mg/4 tabs",
+      "category": "AI/SERMS",
+      "price": 1.5,
+      "currency": "USD",
+      "inStock": true,
+      "shortDescription": "Pharmacy product. Check dosage and doctor guidance before use.",
+      "slug": "enclomisign-enclomiphene-50mg4-tabs"
+    },
+    {
+      "id": "med-0179",
+      "name": "Sustamix (Sustanon)-250mg/1ml amp",
+      "category": "Male Hormones",
+      "price": 3,
+      "currency": "USD",
+      "inStock": true,
+      "shortDescription": "Pharmacy product. Check dosage and doctor guidance before use.",
+      "slug": "sustamix-sustanon-250mg1ml-amp"
+    },
+    {
+      "id": "med-0180",
+      "name": "Testacyp (Testosterone Cypionate)-250mg/1ml amp",
+      "category": "Male Hormones",
+      "price": 3.5,
+      "currency": "USD",
+      "inStock": true,
+      "shortDescription": "Pharmacy product. Check dosage and doctor guidance before use.",
+      "slug": "testacyp-testosterone-cypionate-250mg1ml-amp"
+    },
+    {
+      "id": "med-0181",
+      "name": "Sustaviron (Sustanon)-250mg/1 amp",
+      "category": "Male Hormones",
+      "price": 4,
+      "currency": "USD",
+      "inStock": true,
+      "shortDescription": "Pharmacy product. Check dosage and doctor guidance before use.",
+      "slug": "sustaviron-sustanon-250mg1-amp"
+    },
+    {
+      "id": "med-0182",
+      "name": "Encorate 500-500mg/10 tablets",
+      "category": "Anxiety/Sedatives",
+      "price": 3,
+      "currency": "USD",
+      "inStock": true,
+      "shortDescription": "Pharmacy product. Check dosage and doctor guidance before use.",
+      "slug": "encorate-500-500mg10-tablets"
+    },
+    {
+      "id": "med-0183",
+      "name": "Encorate 200-200mg/10 tablets",
+      "category": "Anxiety/Sedatives",
+      "price": 1.65,
+      "currency": "USD",
+      "inStock": true,
+      "shortDescription": "Pharmacy product. Check dosage and doctor guidance before use.",
+      "slug": "encorate-200-200mg10-tablets"
+    },
+    {
+      "id": "med-0184",
+      "name": "Vilano (Vilazodone)-40mg/10 tablets",
+      "category": "Anxiety/Sedatives",
+      "price": 10,
+      "currency": "USD",
+      "inStock": true,
+      "shortDescription": "Pharmacy product. Check dosage and doctor guidance before use.",
+      "slug": "vilano-vilazodone-40mg10-tablets"
+    },
+    {
+      "id": "med-0185",
+      "name": "Vilano (Vilazodone)-20mg/10 tablets",
+      "category": "Anxiety/Sedatives",
+      "price": 5.25,
+      "currency": "USD",
+      "inStock": true,
+      "shortDescription": "Pharmacy product. Check dosage and doctor guidance before use.",
+      "slug": "vilano-vilazodone-20mg10-tablets"
+    },
+    {
+      "id": "med-0186",
+      "name": "Clenbut (Clenbuterol HCL)-60mcg/50 tabs",
+      "category": "Fat Loss",
+      "price": 18,
+      "currency": "USD",
+      "inStock": true,
+      "shortDescription": "Pharmacy product. Check dosage and doctor guidance before use.",
+      "slug": "clenbut-clenbuterol-hcl-60mcg50-tabs"
+    },
+    {
+      "id": "med-0187",
+      "name": "RTRIT-SP 100(Artesunate+Sulphadoxine+Pyrimethamine)-Combkit",
+      "category": "General",
+      "price": 3.2,
+      "currency": "USD",
+      "inStock": true,
+      "shortDescription": "Pharmacy product. Check dosage and doctor guidance before use.",
+      "slug": "rtrit-sp-100artesunatesulphadoxinepyrimethamine-combkit"
+    },
+    {
+      "id": "med-0188",
+      "name": "Phenergan (Promethazine)-25mg/10 tablets",
+      "category": "General",
+      "price": 1.95,
+      "currency": "USD",
+      "inStock": true,
+      "shortDescription": "Pharmacy product. Check dosage and doctor guidance before use.",
+      "slug": "phenergan-promethazine-25mg10-tablets"
+    },
+    {
+      "id": "med-0189",
+      "name": "Sorbitrate (Nitroglycerin)-6.4mg/30 tablets",
+      "category": "Heart Health",
+      "price": 7,
+      "currency": "USD",
+      "inStock": true,
+      "shortDescription": "Pharmacy product. Check dosage and doctor guidance before use.",
+      "slug": "sorbitrate-nitroglycerin-64mg30-tablets"
+    },
+    {
+      "id": "med-0190",
+      "name": "Sorbitrate (Nitrogylcerin)-2.6mg/30 tablets",
+      "category": "Heart Health",
+      "price": 6,
+      "currency": "USD",
+      "inStock": true,
+      "shortDescription": "Pharmacy product. Check dosage and doctor guidance before use.",
+      "slug": "sorbitrate-nitrogylcerin-26mg30-tablets"
+    },
+    {
+      "id": "med-0191",
+      "name": "Artvigil (Armodafinil)-250mg/10 tabs",
+      "category": "Afinil",
+      "price": 10,
+      "currency": "USD",
+      "inStock": true,
+      "shortDescription": "Pharmacy product. Check dosage and doctor guidance before use.",
+      "slug": "artvigil-armodafinil-250mg10-tabs"
+    },
+    {
+      "id": "med-0192",
+      "name": "Hucog (HCG)-5000iu/1 vial",
+      "category": "HCG/HMG",
+      "price": 9.99,
+      "currency": "USD",
+      "inStock": true,
+      "shortDescription": "Pharmacy product. Check dosage and doctor guidance before use.",
+      "slug": "hucog-hcg-5000iu1-vial"
+    },
+    {
+      "id": "med-0193",
+      "name": "ZyHCG-5000iu/1 vial",
+      "category": "HCG/HMG",
+      "price": 9.99,
+      "currency": "USD",
+      "inStock": true,
+      "shortDescription": "Pharmacy product. Check dosage and doctor guidance before use.",
+      "slug": "zyhcg-5000iu1-vial"
+    },
+    {
+      "id": "med-0194",
+      "name": "Benoquin (Monobenzone)-20% 30gr",
+      "category": "Skin Care",
+      "price": 15,
+      "currency": "USD",
+      "inStock": true,
+      "shortDescription": "Pharmacy product. Check dosage and doctor guidance before use.",
+      "slug": "benoquin-monobenzone-20-30gr"
+    },
+    {
+      "id": "med-0195",
+      "name": "Nootropil (Piracetam)-800mg/30 tabs",
+      "category": "General",
+      "price": 20,
+      "currency": "USD",
+      "inStock": true,
+      "shortDescription": "Pharmacy product. Check dosage and doctor guidance before use.",
+      "slug": "nootropil-piracetam-800mg30-tabs"
+    },
+    {
+      "id": "med-0196",
+      "name": "Cerebrolysin Injection-10ml 1x amp",
+      "category": "General",
+      "price": 20,
+      "currency": "USD",
+      "inStock": true,
+      "shortDescription": "Pharmacy product. Check dosage and doctor guidance before use.",
+      "slug": "cerebrolysin-injection-10ml-1x-amp"
+    },
+    {
+      "id": "med-0197",
+      "name": "Diva (Urofollitropin /rFSH)-75iu 1 vial",
+      "category": "General",
+      "price": 25,
+      "currency": "USD",
+      "inStock": true,
+      "shortDescription": "Pharmacy product. Check dosage and doctor guidance before use.",
+      "slug": "diva-urofollitropin-rfsh-75iu-1-vial"
+    },
+    {
+      "id": "med-0198",
+      "name": "Estrabet (Estradiol Hemihydrate)-2mg/28 tablets",
+      "category": "Female Hormones",
+      "price": 12,
+      "currency": "USD",
+      "inStock": true,
+      "shortDescription": "Pharmacy product. Check dosage and doctor guidance before use.",
+      "slug": "estrabet-estradiol-hemihydrate-2mg28-tablets"
+    },
+    {
+      "id": "med-0199",
+      "name": "Susten Gel (Progesterone)-8% Gel Satchel",
+      "category": "Female Hormones",
+      "price": 3,
+      "currency": "USD",
+      "inStock": true,
+      "shortDescription": "Pharmacy product. Check dosage and doctor guidance before use.",
+      "slug": "susten-gel-progesterone-8-gel-satchel"
+    },
+    {
+      "id": "med-0200",
+      "name": "Diane 35 (Cyproterone + Ethinyl Estradiol)-2mg/0.035mg - 21 tbs",
+      "category": "Female Hormones",
+      "price": 10,
+      "currency": "USD",
+      "inStock": true,
+      "shortDescription": "Pharmacy product. Check dosage and doctor guidance before use.",
+      "slug": "diane-35-cyproterone-ethinyl-estradiol-2mg0035mg-21-tbs"
+    },
+    {
+      "id": "med-0201",
+      "name": "Aldactone (Spironolactone)-50mg/15 tablets",
+      "category": "Heart Health",
+      "price": 2.75,
+      "currency": "USD",
+      "inStock": true,
+      "shortDescription": "Pharmacy product. Check dosage and doctor guidance before use.",
+      "slug": "aldactone-spironolactone-50mg15-tablets"
+    },
+    {
+      "id": "med-0202",
+      "name": "Aldactone (Spironolactone)-25mg/15 tablets",
+      "category": "Heart Health",
+      "price": 2.25,
+      "currency": "USD",
+      "inStock": true,
+      "shortDescription": "Pharmacy product. Check dosage and doctor guidance before use.",
+      "slug": "aldactone-spironolactone-25mg15-tablets"
+    },
+    {
+      "id": "med-0203",
+      "name": "Aldactone (Spironolactone)-100mg/15 tablets",
+      "category": "Heart Health",
+      "price": 7,
+      "currency": "USD",
+      "inStock": true,
+      "shortDescription": "Pharmacy product. Check dosage and doctor guidance before use.",
+      "slug": "aldactone-spironolactone-100mg15-tablets"
+    },
+    {
+      "id": "med-0204",
+      "name": "Castramid (Bicalutamide)-50mg/10 tabs",
+      "category": "General",
+      "price": 11,
+      "currency": "USD",
+      "inStock": true,
+      "shortDescription": "Pharmacy product. Check dosage and doctor guidance before use.",
+      "slug": "castramid-bicalutamide-50mg10-tabs"
+    },
+    {
+      "id": "med-0205",
+      "name": "Sevista (Ormeloxifene)-60mg/15 tablets",
+      "category": "Female Hormones",
+      "price": 12.5,
+      "currency": "USD",
+      "inStock": true,
+      "shortDescription": "Pharmacy product. Check dosage and doctor guidance before use.",
+      "slug": "sevista-ormeloxifene-60mg15-tablets"
+    },
+    {
+      "id": "med-0206",
+      "name": "Pentorse (Pentosan Polysulfate Sodium Injection)-5pk 250mg/6ml",
+      "category": "General",
+      "price": 180,
+      "currency": "USD",
+      "inStock": true,
+      "shortDescription": "Pharmacy product. Check dosage and doctor guidance before use.",
+      "slug": "pentorse-pentosan-polysulfate-sodium-injection-5pk-250mg6ml"
+    },
+    {
+      "id": "med-0207",
+      "name": "Pentorse (Pentosan Polysulfate Sodium Injection)-250mg/ml/50ml",
+      "category": "General",
+      "price": 260,
+      "currency": "USD",
+      "inStock": true,
+      "shortDescription": "Pharmacy product. Check dosage and doctor guidance before use.",
+      "slug": "pentorse-pentosan-polysulfate-sodium-injection-250mgml50ml"
+    },
+    {
+      "id": "med-0208",
+      "name": "Pentorse 100 (Pentosan Polysulfate Sodium Injection)-100mg/ml/10ml",
+      "category": "General",
+      "price": 75,
+      "currency": "USD",
+      "inStock": true,
+      "shortDescription": "Pharmacy product. Check dosage and doctor guidance before use.",
+      "slug": "pentorse-100-pentosan-polysulfate-sodium-injection-100mgml10ml"
+    },
+    {
+      "id": "med-0209",
+      "name": "Pentorse 100 (Pentosan Polysulfate Sodium Injection)-100mg/ml/2ml",
+      "category": "General",
+      "price": 25,
+      "currency": "USD",
+      "inStock": true,
+      "shortDescription": "Pharmacy product. Check dosage and doctor guidance before use.",
+      "slug": "pentorse-100-pentosan-polysulfate-sodium-injection-100mgml2ml"
+    },
+    {
+      "id": "med-0210",
+      "name": "Qutipin SR (Quetiapine)-50mg/10 tablets",
+      "category": "Anxiety/Sedatives",
+      "price": 2,
+      "currency": "USD",
+      "inStock": true,
+      "shortDescription": "Pharmacy product. Check dosage and doctor guidance before use.",
+      "slug": "qutipin-sr-quetiapine-50mg10-tablets"
+    },
+    {
+      "id": "med-0211",
+      "name": "Qutipin(Quetiapine)-200mg/10 tablets",
+      "category": "Anxiety/Sedatives",
+      "price": 4.3,
+      "currency": "USD",
+      "inStock": true,
+      "shortDescription": "Pharmacy product. Check dosage and doctor guidance before use.",
+      "slug": "qutipinquetiapine-200mg10-tablets"
+    },
+    {
+      "id": "med-0212",
+      "name": "Qutipin (Quetiapine)-100mg/10 tablets",
+      "category": "Anxiety/Sedatives",
+      "price": 2.4,
+      "currency": "USD",
+      "inStock": true,
+      "shortDescription": "Pharmacy product. Check dosage and doctor guidance before use.",
+      "slug": "qutipin-quetiapine-100mg10-tablets"
+    },
+    {
+      "id": "med-0213",
+      "name": "Novorapid (Insulin) 100iu-100iu/10ml vial",
+      "category": "Insulin",
+      "price": 33,
+      "currency": "USD",
+      "inStock": true,
+      "shortDescription": "Pharmacy product. Check dosage and doctor guidance before use.",
+      "slug": "novorapid-insulin-100iu-100iu10ml-vial"
+    },
+    {
+      "id": "med-0214",
+      "name": "Asthalin (Salbutamol)-100mcg/200 MDI",
+      "category": "General",
+      "price": 4,
+      "currency": "USD",
+      "inStock": true,
+      "shortDescription": "Pharmacy product. Check dosage and doctor guidance before use.",
+      "slug": "asthalin-salbutamol-100mcg200-mdi"
+    },
+    {
+      "id": "med-0215",
+      "name": "Comfora Capsules (Pentosan Polysulfate Sodium)-100mg/10 tablets",
+      "category": "General",
+      "price": 20,
+      "currency": "USD",
+      "inStock": true,
+      "shortDescription": "Pharmacy product. Check dosage and doctor guidance before use.",
+      "slug": "comfora-capsules-pentosan-polysulfate-sodium-100mg10-tablets"
+    },
+    {
+      "id": "med-0216",
+      "name": "Havglo (Injectable Glutathione)-600mg vial",
+      "category": "Skin Care",
+      "price": 35,
+      "currency": "USD",
+      "inStock": true,
+      "shortDescription": "Pharmacy product. Check dosage and doctor guidance before use.",
+      "slug": "havglo-injectable-glutathione-600mg-vial"
+    },
+    {
+      "id": "med-0217",
+      "name": "Cystopen (Pentosan Polysulfate Sodium)-100mg/10 capsules",
+      "category": "General",
+      "price": 25,
+      "currency": "USD",
+      "inStock": true,
+      "shortDescription": "Pharmacy product. Check dosage and doctor guidance before use.",
+      "slug": "cystopen-pentosan-polysulfate-sodium-100mg10-capsules"
+    },
+    {
+      "id": "med-0218",
+      "name": "Metadiol (Estradiol Valerate)-2mg/28 tablets",
+      "category": "Female Hormones",
+      "price": 4,
+      "currency": "USD",
+      "inStock": true,
+      "shortDescription": "Pharmacy product. Check dosage and doctor guidance before use.",
+      "slug": "metadiol-estradiol-valerate-2mg28-tablets"
+    },
+    {
+      "id": "med-0219",
+      "name": "Cefix (Cefixime)-200mg/10 tablets",
+      "category": "Antibiotics",
+      "price": 3.5,
+      "currency": "USD",
+      "inStock": true,
+      "shortDescription": "Pharmacy product. Check dosage and doctor guidance before use.",
+      "slug": "cefix-cefixime-200mg10-tablets"
+    },
+    {
+      "id": "med-0220",
+      "name": "Angiotensin H (Lisinopril-HCTZ)-5mg/12.5mg - 10 tablets",
+      "category": "Heart Health",
+      "price": 3.55,
+      "currency": "USD",
+      "inStock": true,
+      "shortDescription": "Pharmacy product. Check dosage and doctor guidance before use.",
+      "slug": "angiotensin-h-lisinopril-hctz-5mg125mg-10-tablets"
+    },
+    {
+      "id": "med-0221",
+      "name": "Molnunat (Molnupiravir)-200mg/40 capsules",
+      "category": "General",
+      "price": 45,
+      "currency": "USD",
+      "inStock": true,
+      "shortDescription": "Pharmacy product. Check dosage and doctor guidance before use.",
+      "slug": "molnunat-molnupiravir-200mg40-capsules"
+    },
+    {
+      "id": "med-0222",
+      "name": "Ezedoc (Ezetimibe)-10mg/10 tabs",
+      "category": "Heart Health",
+      "price": 4.5,
+      "currency": "USD",
+      "inStock": true,
+      "shortDescription": "Pharmacy product. Check dosage and doctor guidance before use.",
+      "slug": "ezedoc-ezetimibe-10mg10-tabs"
+    },
+    {
+      "id": "med-0223",
+      "name": "Ursocol (UDCA)-300mg/15 tabs",
+      "category": "General",
+      "price": 15,
+      "currency": "USD",
+      "inStock": true,
+      "shortDescription": "Pharmacy product. Check dosage and doctor guidance before use.",
+      "slug": "ursocol-udca-300mg15-tabs"
+    },
+    {
+      "id": "med-0224",
+      "name": "Ursocol (UDCA)-150mg/15 tabs",
+      "category": "General",
+      "price": 8,
+      "currency": "USD",
+      "inStock": true,
+      "shortDescription": "Pharmacy product. Check dosage and doctor guidance before use.",
+      "slug": "ursocol-udca-150mg15-tabs"
+    },
+    {
+      "id": "med-0225",
+      "name": "Testoviron Depot (Testosterone Enanthate)-250mg/1ml amp",
+      "category": "Male Hormones",
+      "price": 8,
+      "currency": "USD",
+      "inStock": true,
+      "shortDescription": "Pharmacy product. Check dosage and doctor guidance before use.",
+      "slug": "testoviron-depot-testosterone-enanthate-250mg1ml-amp"
+    },
+    {
+      "id": "med-0226",
+      "name": "Cernos Depot (Testosterone Undecanoate)-1000mg/4ml",
+      "category": "Male Hormones",
+      "price": 20,
+      "currency": "USD",
+      "inStock": true,
+      "shortDescription": "Pharmacy product. Check dosage and doctor guidance before use.",
+      "slug": "cernos-depot-testosterone-undecanoate-1000mg4ml"
+    },
+    {
+      "id": "med-0227",
+      "name": "Deca Instabolin (Nandrolone Decanoate)-50mg/1ml amp",
+      "category": "Male Hormones",
+      "price": 2.4,
+      "currency": "USD",
+      "inStock": true,
+      "shortDescription": "Pharmacy product. Check dosage and doctor guidance before use.",
+      "slug": "deca-instabolin-nandrolone-decanoate-50mg1ml-amp"
+    },
+    {
+      "id": "med-0228",
+      "name": "Deca Intabolin ( Nandrolone Decanoate)-100mg/1ml amp",
+      "category": "Male Hormones",
+      "price": 3,
+      "currency": "USD",
+      "inStock": true,
+      "shortDescription": "Pharmacy product. Check dosage and doctor guidance before use.",
+      "slug": "deca-intabolin-nandrolone-decanoate-100mg1ml-amp"
+    },
+    {
+      "id": "med-0229",
+      "name": "Cetapin XR (Metformin Hydrochloride)-500mg/20 tablets",
+      "category": "General",
+      "price": 2,
+      "currency": "USD",
+      "inStock": true,
+      "shortDescription": "Pharmacy product. Check dosage and doctor guidance before use.",
+      "slug": "cetapin-xr-metformin-hydrochloride-500mg20-tablets"
+    },
+    {
+      "id": "med-0230",
+      "name": "Cetapin XR (Metformin Hydrochloride)-1000mg/15 tablets",
+      "category": "General",
+      "price": 2.4,
+      "currency": "USD",
+      "inStock": true,
+      "shortDescription": "Pharmacy product. Check dosage and doctor guidance before use.",
+      "slug": "cetapin-xr-metformin-hydrochloride-1000mg15-tablets"
+    },
+    {
+      "id": "med-0231",
+      "name": "Rybelsus (Semaglutide)-14mg/10 tablets",
+      "category": "Fat Loss",
+      "price": 70,
+      "currency": "USD",
+      "inStock": true,
+      "shortDescription": "Pharmacy product. Check dosage and doctor guidance before use.",
+      "slug": "rybelsus-semaglutide-14mg10-tablets"
+    },
+    {
+      "id": "med-0232",
+      "name": "Rybelsus (Semaglutide)-7mg/10 tablets",
+      "category": "Fat Loss",
+      "price": 65,
+      "currency": "USD",
+      "inStock": true,
+      "shortDescription": "Pharmacy product. Check dosage and doctor guidance before use.",
+      "slug": "rybelsus-semaglutide-7mg10-tablets"
+    },
+    {
+      "id": "med-0233",
+      "name": "Rybelsus (Semaglutide)-3mg/10 tablets",
+      "category": "Fat Loss",
+      "price": 60,
+      "currency": "USD",
+      "inStock": true,
+      "shortDescription": "Pharmacy product. Check dosage and doctor guidance before use.",
+      "slug": "rybelsus-semaglutide-3mg10-tablets"
+    },
+    {
+      "id": "med-0234",
+      "name": "Bactrim DS-160mg/800mg",
+      "category": "Antibiotics",
+      "price": 1.2,
+      "currency": "USD",
+      "inStock": true,
+      "shortDescription": "Pharmacy product. Check dosage and doctor guidance before use.",
+      "slug": "bactrim-ds-160mg800mg"
+    },
+    {
+      "id": "med-0235",
+      "name": "Flucort Skin Cream (Fluocinolone Acetonide)-20gr/.025%",
+      "category": "General",
+      "price": 4,
+      "currency": "USD",
+      "inStock": true,
+      "shortDescription": "Pharmacy product. Check dosage and doctor guidance before use.",
+      "slug": "flucort-skin-cream-fluocinolone-acetonide-20gr025"
+    },
+    {
+      "id": "med-0236",
+      "name": "Tovaxo Eye Drops (Travoprost)-2.5ml/0.004%",
+      "category": "General",
+      "price": 12,
+      "currency": "USD",
+      "inStock": true,
+      "shortDescription": "Pharmacy product. Check dosage and doctor guidance before use.",
+      "slug": "tovaxo-eye-drops-travoprost-25ml0004"
+    },
+    {
+      "id": "med-0237",
+      "name": "Ketoforce (Ketoconazole)-200mg/10 tablets",
+      "category": "General",
+      "price": 1.35,
+      "currency": "USD",
+      "inStock": true,
+      "shortDescription": "Pharmacy product. Check dosage and doctor guidance before use.",
+      "slug": "ketoforce-ketoconazole-200mg10-tablets"
+    },
+    {
+      "id": "med-0238",
+      "name": "Nizral Cream (Ketoconazole)-30gr",
+      "category": "General",
+      "price": 15,
+      "currency": "USD",
+      "inStock": true,
+      "shortDescription": "Pharmacy product. Check dosage and doctor guidance before use.",
+      "slug": "nizral-cream-ketoconazole-30gr"
+    },
+    {
+      "id": "med-0239",
+      "name": "Urimax (Tamsulosin)-.4mg/20 capsules",
+      "category": "General",
+      "price": 6,
+      "currency": "USD",
+      "inStock": true,
+      "shortDescription": "Pharmacy product. Check dosage and doctor guidance before use.",
+      "slug": "urimax-tamsulosin-4mg20-capsules"
+    },
+    {
+      "id": "med-0240",
+      "name": "Urimax (Tamsulosin)-0.2mg/15 capsules",
+      "category": "General",
+      "price": 3,
+      "currency": "USD",
+      "inStock": true,
+      "shortDescription": "Pharmacy product. Check dosage and doctor guidance before use.",
+      "slug": "urimax-tamsulosin-02mg15-capsules"
+    },
+    {
+      "id": "med-0241",
+      "name": "Dexona(Dexamethasone)-.5mg/30 tablets",
+      "category": "Pain Relief",
+      "price": 6,
+      "currency": "USD",
+      "inStock": true,
+      "shortDescription": "Pharmacy product. Check dosage and doctor guidance before use.",
+      "slug": "dexonadexamethasone-5mg30-tablets"
+    },
+    {
+      "id": "med-0242",
+      "name": "Pramipex-.25mg/10 tablets",
+      "category": "AI/SERMS",
+      "price": 3.25,
+      "currency": "USD",
+      "inStock": true,
+      "shortDescription": "Pharmacy product. Check dosage and doctor guidance before use.",
+      "slug": "pramipex-25mg10-tablets"
+    },
+    {
+      "id": "med-0243",
+      "name": "Pramipex-.5mg/10 tablets",
+      "category": "AI/SERMS",
+      "price": 6,
+      "currency": "USD",
+      "inStock": true,
+      "shortDescription": "Pharmacy product. Check dosage and doctor guidance before use.",
+      "slug": "pramipex-5mg10-tablets"
+    },
+    {
+      "id": "med-0244",
+      "name": "Pramipex-1mg/10 tablets",
+      "category": "AI/SERMS",
+      "price": 8,
+      "currency": "USD",
+      "inStock": true,
+      "shortDescription": "Pharmacy product. Check dosage and doctor guidance before use.",
+      "slug": "pramipex-1mg10-tablets"
+    },
+    {
+      "id": "med-0245",
+      "name": "Doxycycline-100mg/10 capsules",
+      "category": "Antibiotics",
+      "price": 1.75,
+      "currency": "USD",
+      "inStock": true,
+      "shortDescription": "Pharmacy product. Check dosage and doctor guidance before use.",
+      "slug": "doxycycline-100mg10-capsules"
+    },
+    {
+      "id": "med-0246",
+      "name": "Itrotab Gold(Itraconazole)-200mg/10 capsules",
+      "category": "General",
+      "price": 6.4,
+      "currency": "USD",
+      "inStock": true,
+      "shortDescription": "Pharmacy product. Check dosage and doctor guidance before use.",
+      "slug": "itrotab-golditraconazole-200mg10-capsules"
+    },
+    {
+      "id": "med-0247",
+      "name": "Ketasma (Ketotifen)-1mg/10 tabs",
+      "category": "General",
+      "price": 2.9,
+      "currency": "USD",
+      "inStock": true,
+      "shortDescription": "Pharmacy product. Check dosage and doctor guidance before use.",
+      "slug": "ketasma-ketotifen-1mg10-tabs"
+    },
+    {
+      "id": "med-0248",
+      "name": "Combimist L Repsules-5 repsules 1 pak",
+      "category": "General",
+      "price": 2,
+      "currency": "USD",
+      "inStock": true,
+      "shortDescription": "Pharmacy product. Check dosage and doctor guidance before use.",
+      "slug": "combimist-l-repsules-5-repsules-1-pak"
+    },
+    {
+      "id": "med-0249",
+      "name": "Combimist L Inhaler (Combivent)-200 dosages",
+      "category": "General",
+      "price": 12,
+      "currency": "USD",
+      "inStock": true,
+      "shortDescription": "Pharmacy product. Check dosage and doctor guidance before use.",
+      "slug": "combimist-l-inhaler-combivent-200-dosages"
+    },
+    {
+      "id": "med-0250",
+      "name": "Etorizox (Etoricoxib)-120mg/10 tabs",
+      "category": "General",
+      "price": 3.81,
+      "currency": "USD",
+      "inStock": true,
+      "shortDescription": "Pharmacy product. Check dosage and doctor guidance before use.",
+      "slug": "etorizox-etoricoxib-120mg10-tabs"
+    },
+    {
+      "id": "med-0251",
+      "name": "Etorizox (Etoricoxib)-90mg/10 tablets",
+      "category": "General",
+      "price": 3.17,
+      "currency": "USD",
+      "inStock": true,
+      "shortDescription": "Pharmacy product. Check dosage and doctor guidance before use.",
+      "slug": "etorizox-etoricoxib-90mg10-tablets"
+    },
+    {
+      "id": "med-0252",
+      "name": "Etorizox (Etoricoxib)-60mg/10 tabs",
+      "category": "General",
+      "price": 2.54,
+      "currency": "USD",
+      "inStock": true,
+      "shortDescription": "Pharmacy product. Check dosage and doctor guidance before use.",
+      "slug": "etorizox-etoricoxib-60mg10-tabs"
+    },
+    {
+      "id": "med-0253",
+      "name": "Esoheal (Esomeprazole)-40mg/15 tablets",
+      "category": "General",
+      "price": 4.4,
+      "currency": "USD",
+      "inStock": true,
+      "shortDescription": "Pharmacy product. Check dosage and doctor guidance before use.",
+      "slug": "esoheal-esomeprazole-40mg15-tablets"
+    },
+    {
+      "id": "med-0254",
+      "name": "Esoheal (Esomeprazole)-20mg/15 tablets",
+      "category": "General",
+      "price": 2.54,
+      "currency": "USD",
+      "inStock": true,
+      "shortDescription": "Pharmacy product. Check dosage and doctor guidance before use.",
+      "slug": "esoheal-esomeprazole-20mg15-tablets"
+    },
+    {
+      "id": "med-0255",
+      "name": "Olox (Ofloxacin)-100mg/10 tablets",
+      "category": "Antibiotics",
+      "price": 2.1,
+      "currency": "USD",
+      "inStock": true,
+      "shortDescription": "Pharmacy product. Check dosage and doctor guidance before use.",
+      "slug": "olox-ofloxacin-100mg10-tablets"
+    },
+    {
+      "id": "med-0256",
+      "name": "Oflox (Ofloxacin)-200mg/10 tablets",
+      "category": "Antibiotics",
+      "price": 2.5,
+      "currency": "USD",
+      "inStock": true,
+      "shortDescription": "Pharmacy product. Check dosage and doctor guidance before use.",
+      "slug": "oflox-ofloxacin-200mg10-tablets"
+    },
+    {
+      "id": "med-0257",
+      "name": "Viropace(Mesterolone)-25mg/10 tablets",
+      "category": "Male Hormones",
+      "price": 10,
+      "currency": "USD",
+      "inStock": true,
+      "shortDescription": "Pharmacy product. Check dosage and doctor guidance before use.",
+      "slug": "viropacemesterolone-25mg10-tablets"
+    },
+    {
+      "id": "med-0258",
+      "name": "Dulata (Cymbalta)-60mg/10 tablets",
+      "category": "Anxiety/Sedatives",
+      "price": 7,
+      "currency": "USD",
+      "inStock": true,
+      "shortDescription": "Pharmacy product. Check dosage and doctor guidance before use.",
+      "slug": "dulata-cymbalta-60mg10-tablets"
+    },
+    {
+      "id": "med-0259",
+      "name": "Dulata(Cymbalta)-40mg/10 tablets",
+      "category": "Anxiety/Sedatives",
+      "price": 6,
+      "currency": "USD",
+      "inStock": true,
+      "shortDescription": "Pharmacy product. Check dosage and doctor guidance before use.",
+      "slug": "dulatacymbalta-40mg10-tablets"
+    },
+    {
+      "id": "med-0260",
+      "name": "Dulata(Cymbalta)-20mg/10 tablets",
+      "category": "Anxiety/Sedatives",
+      "price": 3.4,
+      "currency": "USD",
+      "inStock": true,
+      "shortDescription": "Pharmacy product. Check dosage and doctor guidance before use.",
+      "slug": "dulatacymbalta-20mg10-tablets"
+    },
+    {
+      "id": "med-0261",
+      "name": "Halovate Cream (Halobetasol)-30gr",
+      "category": "Skin Care",
+      "price": 7.7,
+      "currency": "USD",
+      "inStock": true,
+      "shortDescription": "Pharmacy product. Check dosage and doctor guidance before use.",
+      "slug": "halovate-cream-halobetasol-30gr"
+    },
+    {
+      "id": "med-0262",
+      "name": "Dosetil (Desonide)-15gr",
+      "category": "Skin Care",
+      "price": 6.25,
+      "currency": "USD",
+      "inStock": true,
+      "shortDescription": "Pharmacy product. Check dosage and doctor guidance before use.",
+      "slug": "dosetil-desonide-15gr"
+    },
+    {
+      "id": "med-0263",
+      "name": "Adaferin Gel (Differin)-15gm",
+      "category": "Skin Care",
+      "price": 9.35,
+      "currency": "USD",
+      "inStock": true,
+      "shortDescription": "Pharmacy product. Check dosage and doctor guidance before use.",
+      "slug": "adaferin-gel-differin-15gm"
+    },
+    {
+      "id": "med-0264",
+      "name": "Elocon Cream (Mometasone)-10gm",
+      "category": "Skin Care",
+      "price": 8.25,
+      "currency": "USD",
+      "inStock": true,
+      "shortDescription": "Pharmacy product. Check dosage and doctor guidance before use.",
+      "slug": "elocon-cream-mometasone-10gm"
+    },
+    {
+      "id": "med-0265",
+      "name": "Melalite 15 (Hydroquinone)-30gr",
+      "category": "Skin Care",
+      "price": 5,
+      "currency": "USD",
+      "inStock": true,
+      "shortDescription": "Pharmacy product. Check dosage and doctor guidance before use.",
+      "slug": "melalite-15-hydroquinone-30gr"
+    },
+    {
+      "id": "med-0266",
+      "name": "Pexep (Paroxetine)-20mg/10 tablets",
+      "category": "Anxiety/Sedatives",
+      "price": 7.75,
+      "currency": "USD",
+      "inStock": true,
+      "shortDescription": "Pharmacy product. Check dosage and doctor guidance before use.",
+      "slug": "pexep-paroxetine-20mg10-tablets"
+    },
+    {
+      "id": "med-0267",
+      "name": "Agefine Forte-10 tablets",
+      "category": "Skin Care",
+      "price": 16.9,
+      "currency": "USD",
+      "inStock": true,
+      "shortDescription": "Pharmacy product. Check dosage and doctor guidance before use.",
+      "slug": "agefine-forte-10-tablets"
+    },
+    {
+      "id": "med-0268",
+      "name": "Agefine Soap (L-Glutathione)-75gm",
+      "category": "Skin Care",
+      "price": 4.25,
+      "currency": "USD",
+      "inStock": true,
+      "shortDescription": "Pharmacy product. Check dosage and doctor guidance before use.",
+      "slug": "agefine-soap-l-glutathione-75gm"
+    },
+    {
+      "id": "med-0269",
+      "name": "En-Clofert (Clomiphene)-50mg/5 tablets",
+      "category": "AI/SERMS",
+      "price": 5.2,
+      "currency": "USD",
+      "inStock": true,
+      "shortDescription": "Pharmacy product. Check dosage and doctor guidance before use.",
+      "slug": "en-clofert-clomiphene-50mg5-tablets"
+    },
+    {
+      "id": "med-0270",
+      "name": "Acivir DT (Zovirax)-400mg/5 tablets",
+      "category": "General",
+      "price": 3,
+      "currency": "USD",
+      "inStock": true,
+      "shortDescription": "Pharmacy product. Check dosage and doctor guidance before use.",
+      "slug": "acivir-dt-zovirax-400mg5-tablets"
+    },
+    {
+      "id": "med-0271",
+      "name": "Acivir DT (Zovirax)-200mg/10 tablets",
+      "category": "General",
+      "price": 2.9,
+      "currency": "USD",
+      "inStock": true,
+      "shortDescription": "Pharmacy product. Check dosage and doctor guidance before use.",
+      "slug": "acivir-dt-zovirax-200mg10-tablets"
+    },
+    {
+      "id": "med-0272",
+      "name": "Cynohst (B12 Cyanocobalamin)-30ml",
+      "category": "General",
+      "price": 2,
+      "currency": "USD",
+      "inStock": true,
+      "shortDescription": "Pharmacy product. Check dosage and doctor guidance before use.",
+      "slug": "cynohst-b12-cyanocobalamin-30ml"
+    },
+    {
+      "id": "med-0273",
+      "name": "Almox DT (Amoxicillin Dispersible)-125mg/10 tablets",
+      "category": "Antibiotics",
+      "price": 2.7,
+      "currency": "USD",
+      "inStock": true,
+      "shortDescription": "Pharmacy product. Check dosage and doctor guidance before use.",
+      "slug": "almox-dt-amoxicillin-dispersible-125mg10-tablets"
+    },
+    {
+      "id": "med-0274",
+      "name": "Almox (Amoxicillin)-500mg/10 capsules",
+      "category": "Antibiotics",
+      "price": 2.1,
+      "currency": "USD",
+      "inStock": true,
+      "shortDescription": "Pharmacy product. Check dosage and doctor guidance before use.",
+      "slug": "almox-amoxicillin-500mg10-capsules"
+    },
+    {
+      "id": "med-0275",
+      "name": "Almox (Amoxicillin)-250mg/10 capsules",
+      "category": "Antibiotics",
+      "price": 1.8,
+      "currency": "USD",
+      "inStock": true,
+      "shortDescription": "Pharmacy product. Check dosage and doctor guidance before use.",
+      "slug": "almox-amoxicillin-250mg10-capsules"
+    },
+    {
+      "id": "med-0276",
+      "name": "Aciclovir Cream-5% 10gm",
+      "category": "Skin Care",
+      "price": 6,
+      "currency": "USD",
+      "inStock": true,
+      "shortDescription": "Pharmacy product. Check dosage and doctor guidance before use.",
+      "slug": "aciclovir-cream-5-10gm"
+    },
+    {
+      "id": "med-0277",
+      "name": "Vomistop (Domperidone)-10mg/10 tablets",
+      "category": "General",
+      "price": 4.7,
+      "currency": "USD",
+      "inStock": true,
+      "shortDescription": "Pharmacy product. Check dosage and doctor guidance before use.",
+      "slug": "vomistop-domperidone-10mg10-tablets"
+    },
+    {
+      "id": "med-0278",
+      "name": "Ezentia (Ezetimibe)-10mg/10 tablets",
+      "category": "Heart Health",
+      "price": 6,
+      "currency": "USD",
+      "inStock": true,
+      "shortDescription": "Pharmacy product. Check dosage and doctor guidance before use.",
+      "slug": "ezentia-ezetimibe-10mg10-tablets"
+    },
+    {
+      "id": "med-0279",
+      "name": "Skinlite Cream (Hydroquinone+Mometasone+Tretinoin)-25gm",
+      "category": "Skin Care",
+      "price": 10,
+      "currency": "USD",
+      "inStock": true,
+      "shortDescription": "Pharmacy product. Check dosage and doctor guidance before use.",
+      "slug": "skinlite-cream-hydroquinonemometasonetretinoin-25gm"
+    },
+    {
+      "id": "med-0280",
+      "name": "Agefine Cream (L-Glutathione)-20gm",
+      "category": "Skin Care",
+      "price": 9,
+      "currency": "USD",
+      "inStock": true,
+      "shortDescription": "Pharmacy product. Check dosage and doctor guidance before use.",
+      "slug": "agefine-cream-l-glutathione-20gm"
+    },
+    {
+      "id": "med-0281",
+      "name": "Levemir Flexpen-100iu/ml 3ml 1 pen",
+      "category": "Insulin",
+      "price": 35,
+      "currency": "USD",
+      "inStock": true,
+      "shortDescription": "Pharmacy product. Check dosage and doctor guidance before use.",
+      "slug": "levemir-flexpen-100iuml-3ml-1-pen"
+    },
+    {
+      "id": "med-0282",
+      "name": "Demelan Cream-20gm",
+      "category": "Skin Care",
+      "price": 15,
+      "currency": "USD",
+      "inStock": true,
+      "shortDescription": "Pharmacy product. Check dosage and doctor guidance before use.",
+      "slug": "demelan-cream-20gm"
+    },
+    {
+      "id": "med-0283",
+      "name": "Ramistar (Ramipril)-10mg/15 tablets",
+      "category": "Heart Health",
+      "price": 8,
+      "currency": "USD",
+      "inStock": true,
+      "shortDescription": "Pharmacy product. Check dosage and doctor guidance before use.",
+      "slug": "ramistar-ramipril-10mg15-tablets"
+    },
+    {
+      "id": "med-0284",
+      "name": "Jardiance (Empagliflozin)-25mg/10 tablets",
+      "category": "General",
+      "price": 20,
+      "currency": "USD",
+      "inStock": true,
+      "shortDescription": "Pharmacy product. Check dosage and doctor guidance before use.",
+      "slug": "jardiance-empagliflozin-25mg10-tablets"
+    },
+    {
+      "id": "med-0285",
+      "name": "Hair 4U (Minoxidil + Aminexil)-10% spray 60ml",
+      "category": "Hair Loss",
+      "price": 26,
+      "currency": "USD",
+      "inStock": true,
+      "shortDescription": "Pharmacy product. Check dosage and doctor guidance before use.",
+      "slug": "hair-4u-minoxidil-aminexil-10-spray-60ml"
+    },
+    {
+      "id": "med-0286",
+      "name": "Aziderm (Azelaic Acid)-20%/15gram",
+      "category": "Skin Care",
+      "price": 10,
+      "currency": "USD",
+      "inStock": true,
+      "shortDescription": "Pharmacy product. Check dosage and doctor guidance before use.",
+      "slug": "aziderm-azelaic-acid-2015gram"
+    },
+    {
+      "id": "med-0287",
+      "name": "HCQS (Hydroxychloroquine)-400mg/10 tablets",
+      "category": "General",
+      "price": 7,
+      "currency": "USD",
+      "inStock": true,
+      "shortDescription": "Pharmacy product. Check dosage and doctor guidance before use.",
+      "slug": "hcqs-hydroxychloroquine-400mg10-tablets"
+    },
+    {
+      "id": "med-0288",
+      "name": "HCQS (Hydroxychloroquine)-200mg/15 tablets",
+      "category": "General",
+      "price": 6.5,
+      "currency": "USD",
+      "inStock": true,
+      "shortDescription": "Pharmacy product. Check dosage and doctor guidance before use.",
+      "slug": "hcqs-hydroxychloroquine-200mg15-tablets"
+    },
+    {
+      "id": "med-0289",
+      "name": "Lexaheal (Escitalopram)-20mg/10 tablets",
+      "category": "Anxiety/Sedatives",
+      "price": 2.4,
+      "currency": "USD",
+      "inStock": true,
+      "shortDescription": "Pharmacy product. Check dosage and doctor guidance before use.",
+      "slug": "lexaheal-escitalopram-20mg10-tablets"
+    },
+    {
+      "id": "med-0290",
+      "name": "Lexaheal (Escitalopram)-10mg/10 tablets",
+      "category": "Anxiety/Sedatives",
+      "price": 1.2,
+      "currency": "USD",
+      "inStock": true,
+      "shortDescription": "Pharmacy product. Check dosage and doctor guidance before use.",
+      "slug": "lexaheal-escitalopram-10mg10-tablets"
+    },
+    {
+      "id": "med-0291",
+      "name": "S Citadep (Escitalopram)-20mg/10 tablets",
+      "category": "Anxiety/Sedatives",
+      "price": 6.6,
+      "currency": "USD",
+      "inStock": true,
+      "shortDescription": "Pharmacy product. Check dosage and doctor guidance before use.",
+      "slug": "s-citadep-escitalopram-20mg10-tablets"
+    },
+    {
+      "id": "med-0292",
+      "name": "Nexito (Escitalopram)-10mg/10 tablets",
+      "category": "Anxiety/Sedatives",
+      "price": 4.8,
+      "currency": "USD",
+      "inStock": true,
+      "shortDescription": "Pharmacy product. Check dosage and doctor guidance before use.",
+      "slug": "nexito-escitalopram-10mg10-tablets"
+    },
+    {
+      "id": "med-0293",
+      "name": "Nexito (Escitalopram)-5mg/10 tablets",
+      "category": "Anxiety/Sedatives",
+      "price": 2.4,
+      "currency": "USD",
+      "inStock": true,
+      "shortDescription": "Pharmacy product. Check dosage and doctor guidance before use.",
+      "slug": "nexito-escitalopram-5mg10-tablets"
+    },
+    {
+      "id": "med-0294",
+      "name": "Hypnite (Eszopiclone)-3mg/10 tablets",
+      "category": "Anxiety/Sedatives",
+      "price": 3.5,
+      "currency": "USD",
+      "inStock": true,
+      "shortDescription": "Pharmacy product. Check dosage and doctor guidance before use.",
+      "slug": "hypnite-eszopiclone-3mg10-tablets"
+    },
+    {
+      "id": "med-0295",
+      "name": "Hypnite (Eszopiclone)-2mg/10 tablets",
+      "category": "Anxiety/Sedatives",
+      "price": 3,
+      "currency": "USD",
+      "inStock": true,
+      "shortDescription": "Pharmacy product. Check dosage and doctor guidance before use.",
+      "slug": "hypnite-eszopiclone-2mg10-tablets"
+    },
+    {
+      "id": "med-0296",
+      "name": "Hypnite (Eszopiclone)-1mg/10 tablets",
+      "category": "Anxiety/Sedatives",
+      "price": 2.5,
+      "currency": "USD",
+      "inStock": true,
+      "shortDescription": "Pharmacy product. Check dosage and doctor guidance before use.",
+      "slug": "hypnite-eszopiclone-1mg10-tablets"
+    },
+    {
+      "id": "med-0297",
+      "name": "Modaheal-200mg/10 tablets",
+      "category": "Afinil",
+      "price": 7,
+      "currency": "USD",
+      "inStock": true,
+      "shortDescription": "Pharmacy product. Check dosage and doctor guidance before use.",
+      "slug": "modaheal-200mg10-tablets"
+    },
+    {
+      "id": "med-0298",
+      "name": "Loette (Estradiol+Levonorgestrel)-21 tablets",
+      "category": "Female Hormones",
+      "price": 20,
+      "currency": "USD",
+      "inStock": true,
+      "shortDescription": "Pharmacy product. Check dosage and doctor guidance before use.",
+      "slug": "loette-estradiollevonorgestrel-21-tablets"
+    },
+    {
+      "id": "med-0299",
+      "name": "Endogest (Progesterone)-200mg/10 gelcaps",
+      "category": "Female Hormones",
+      "price": 12,
+      "currency": "USD",
+      "inStock": true,
+      "shortDescription": "Pharmacy product. Check dosage and doctor guidance before use.",
+      "slug": "endogest-progesterone-200mg10-gelcaps"
+    },
+    {
+      "id": "med-0300",
+      "name": "Progynova (Estradiol valerate)-2mg/28 tablets",
+      "category": "Female Hormones",
+      "price": 15,
+      "currency": "USD",
+      "inStock": true,
+      "shortDescription": "Pharmacy product. Check dosage and doctor guidance before use.",
+      "slug": "progynova-estradiol-valerate-2mg28-tablets"
+    },
+    {
+      "id": "med-0301",
+      "name": "Premarin (Estradiol)-0.625mg/28 tablets",
+      "category": "Female Hormones",
+      "price": 30,
+      "currency": "USD",
+      "inStock": true,
+      "shortDescription": "Pharmacy product. Check dosage and doctor guidance before use.",
+      "slug": "premarin-estradiol-0625mg28-tablets"
+    },
+    {
+      "id": "med-0302",
+      "name": "Premarin (Estradiol)-0.3mg/28 tablets",
+      "category": "Female Hormones",
+      "price": 25,
+      "currency": "USD",
+      "inStock": true,
+      "shortDescription": "Pharmacy product. Check dosage and doctor guidance before use.",
+      "slug": "premarin-estradiol-03mg28-tablets"
+    },
+    {
+      "id": "med-0303",
+      "name": "i-pill (Levonorgestrel)-1.5mg/1 tablet",
+      "category": "Female Hormones",
+      "price": 5,
+      "currency": "USD",
+      "inStock": true,
+      "shortDescription": "Pharmacy product. Check dosage and doctor guidance before use.",
+      "slug": "i-pill-levonorgestrel-15mg1-tablet"
+    },
+    {
+      "id": "med-0304",
+      "name": "Susten (Progesterone)-200mg/10 tablets",
+      "category": "Female Hormones",
+      "price": 10,
+      "currency": "USD",
+      "inStock": true,
+      "shortDescription": "Pharmacy product. Check dosage and doctor guidance before use.",
+      "slug": "susten-progesterone-200mg10-tablets"
+    },
+    {
+      "id": "med-0305",
+      "name": "Singulair-10mg/7 tablets",
+      "category": "General",
+      "price": 5,
+      "currency": "USD",
+      "inStock": true,
+      "shortDescription": "Pharmacy product. Check dosage and doctor guidance before use.",
+      "slug": "singulair-10mg7-tablets"
+    },
+    {
+      "id": "med-0306",
+      "name": "Singulair Chewable-4mg/7 tabs",
+      "category": "General",
+      "price": 4,
+      "currency": "USD",
+      "inStock": true,
+      "shortDescription": "Pharmacy product. Check dosage and doctor guidance before use.",
+      "slug": "singulair-chewable-4mg7-tabs"
+    },
+    {
+      "id": "med-0307",
+      "name": "Angiotensin (Lisinopril)-5mg/10 tablets",
+      "category": "Heart Health",
+      "price": 1.9,
+      "currency": "USD",
+      "inStock": true,
+      "shortDescription": "Pharmacy product. Check dosage and doctor guidance before use.",
+      "slug": "angiotensin-lisinopril-5mg10-tablets"
+    },
+    {
+      "id": "med-0308",
+      "name": "Angiotensin (Lisinopril)-2.5mg/10 tablets",
+      "category": "Heart Health",
+      "price": 1.05,
+      "currency": "USD",
+      "inStock": true,
+      "shortDescription": "Pharmacy product. Check dosage and doctor guidance before use.",
+      "slug": "angiotensin-lisinopril-25mg10-tablets"
+    },
+    {
+      "id": "med-0309",
+      "name": "Atomoxet-18mg/10 tablets",
+      "category": "General",
+      "price": 3.8,
+      "currency": "USD",
+      "inStock": true,
+      "shortDescription": "Pharmacy product. Check dosage and doctor guidance before use.",
+      "slug": "atomoxet-18mg10-tablets"
+    },
+    {
+      "id": "med-0310",
+      "name": "Atomoxet-40mg/10 tablets",
+      "category": "General",
+      "price": 4,
+      "currency": "USD",
+      "inStock": true,
+      "shortDescription": "Pharmacy product. Check dosage and doctor guidance before use.",
+      "slug": "atomoxet-40mg10-tablets"
+    },
+    {
+      "id": "med-0311",
+      "name": "Atomoxet-25mg/10 tablets",
+      "category": "General",
+      "price": 5.05,
+      "currency": "USD",
+      "inStock": true,
+      "shortDescription": "Pharmacy product. Check dosage and doctor guidance before use.",
+      "slug": "atomoxet-25mg10-tablets"
+    },
+    {
+      "id": "med-0312",
+      "name": "Amlogard (Amlodipine)-10mg/30 tablets",
+      "category": "General",
+      "price": 6,
+      "currency": "USD",
+      "inStock": true,
+      "shortDescription": "Pharmacy product. Check dosage and doctor guidance before use.",
+      "slug": "amlogard-amlodipine-10mg30-tablets"
+    },
+    {
+      "id": "med-0313",
+      "name": "Amlogard (Amlodipine)-2.5mg/30 tablets",
+      "category": "General",
+      "price": 3,
+      "currency": "USD",
+      "inStock": true,
+      "shortDescription": "Pharmacy product. Check dosage and doctor guidance before use.",
+      "slug": "amlogard-amlodipine-25mg30-tablets"
+    },
+    {
+      "id": "med-0314",
+      "name": "Pregarica M (Pregabalin+Mecobalamin)-75mg+750mcg/10 tablets",
+      "category": "Pain Relief",
+      "price": 2.95,
+      "currency": "USD",
+      "inStock": true,
+      "shortDescription": "Pharmacy product. Check dosage and doctor guidance before use.",
+      "slug": "pregarica-m-pregabalinmecobalamin-75mg750mcg10-tablets"
+    },
+    {
+      "id": "med-0315",
+      "name": "Pregarica Triple (Pregabalin+Nortriptyline+Methylcobalamin)-75mg+10mg+750mcg/10 tablets",
+      "category": "Pain Relief",
+      "price": 5.05,
+      "currency": "USD",
+      "inStock": true,
+      "shortDescription": "Pharmacy product. Check dosage and doctor guidance before use.",
+      "slug": "pregarica-triple-pregabalinnortriptylinemethylcobalamin-75mg10mg750mcg10-tablets"
+    },
+    {
+      "id": "med-0316",
+      "name": "Nebicip (Nebivolol)-2.5mg/10 tablets",
+      "category": "General",
+      "price": 2.5,
+      "currency": "USD",
+      "inStock": true,
+      "shortDescription": "Pharmacy product. Check dosage and doctor guidance before use.",
+      "slug": "nebicip-nebivolol-25mg10-tablets"
+    },
+    {
+      "id": "med-0317",
+      "name": "Cosart H(Losartan+Hydrochlorothiazide)-50mg+12.5mg/10 tablets",
+      "category": "General",
+      "price": 2.4,
+      "currency": "USD",
+      "inStock": true,
+      "shortDescription": "Pharmacy product. Check dosage and doctor guidance before use.",
+      "slug": "cosart-hlosartanhydrochlorothiazide-50mg125mg10-tablets"
+    },
+    {
+      "id": "med-0318",
+      "name": "Cosart (Losartan)-25mg/10 tablets",
+      "category": "General",
+      "price": 1.35,
+      "currency": "USD",
+      "inStock": true,
+      "shortDescription": "Pharmacy product. Check dosage and doctor guidance before use.",
+      "slug": "cosart-losartan-25mg10-tablets"
+    },
+    {
+      "id": "med-0319",
+      "name": "Bacloheal (Baclofen)-25mg/10 tablets",
+      "category": "Pain Relief",
+      "price": 4.2,
+      "currency": "USD",
+      "inStock": true,
+      "shortDescription": "Pharmacy product. Check dosage and doctor guidance before use.",
+      "slug": "bacloheal-baclofen-25mg10-tablets"
+    },
+    {
+      "id": "med-0320",
+      "name": "Bacloheal (Baclofen)-10mg/10 tablets",
+      "category": "Pain Relief",
+      "price": 2.12,
+      "currency": "USD",
+      "inStock": true,
+      "shortDescription": "Pharmacy product. Check dosage and doctor guidance before use.",
+      "slug": "bacloheal-baclofen-10mg10-tablets"
+    },
+    {
+      "id": "med-0321",
+      "name": "Orligal (Orlistat)-120mg/21 pills",
+      "category": "Fat Loss",
+      "price": 20,
+      "currency": "USD",
+      "inStock": true,
+      "shortDescription": "Pharmacy product. Check dosage and doctor guidance before use.",
+      "slug": "orligal-orlistat-120mg21-pills"
+    },
+    {
+      "id": "med-0322",
+      "name": "Azeetop (Azithromycin)-1000mg/1 tablet",
+      "category": "Antibiotics",
+      "price": 2.5,
+      "currency": "USD",
+      "inStock": true,
+      "shortDescription": "Pharmacy product. Check dosage and doctor guidance before use.",
+      "slug": "azeetop-azithromycin-1000mg1-tablet"
+    },
+    {
+      "id": "med-0323",
+      "name": "Azeetop (Azithromycin)-500mg/5 tablets",
+      "category": "Antibiotics",
+      "price": 2.85,
+      "currency": "USD",
+      "inStock": true,
+      "shortDescription": "Pharmacy product. Check dosage and doctor guidance before use.",
+      "slug": "azeetop-azithromycin-500mg5-tablets"
+    },
+    {
+      "id": "med-0324",
+      "name": "Azeetop (Azithromycin)-250mg/10 tablets",
+      "category": "General",
+      "price": 2.85,
+      "currency": "USD",
+      "inStock": true,
+      "shortDescription": "Pharmacy product. Check dosage and doctor guidance before use.",
+      "slug": "azeetop-azithromycin-250mg10-tablets"
+    },
+    {
+      "id": "med-0325",
+      "name": "Avana (Avanfil)-100mg/4 tablets",
+      "category": "Sexual Health",
+      "price": 21,
+      "currency": "USD",
+      "inStock": true,
+      "shortDescription": "Pharmacy product. Check dosage and doctor guidance before use.",
+      "slug": "avana-avanfil-100mg4-tablets"
+    },
+    {
+      "id": "med-0326",
+      "name": "Avana (Avanfil)-50mg/4 tablets",
+      "category": "Sexual Health",
+      "price": 11,
+      "currency": "USD",
+      "inStock": true,
+      "shortDescription": "Pharmacy product. Check dosage and doctor guidance before use.",
+      "slug": "avana-avanfil-50mg4-tablets"
+    },
+    {
+      "id": "med-0327",
+      "name": "Relipoietin (Erythropoietin)-4000iu",
+      "category": "General",
+      "price": 25,
+      "currency": "USD",
+      "inStock": true,
+      "shortDescription": "Pharmacy product. Check dosage and doctor guidance before use.",
+      "slug": "relipoietin-erythropoietin-4000iu"
+    },
+    {
+      "id": "med-0328",
+      "name": "Asthalin (Salbutamol)-4mg/45 tablets",
+      "category": "Fat Loss",
+      "price": 0.35,
+      "currency": "USD",
+      "inStock": true,
+      "shortDescription": "Pharmacy product. Check dosage and doctor guidance before use.",
+      "slug": "asthalin-salbutamol-4mg45-tablets"
+    },
+    {
+      "id": "med-0329",
+      "name": "Asthalin (Salbutamol)-2mg/30 tablets",
+      "category": "Fat Loss",
+      "price": 0.25,
+      "currency": "USD",
+      "inStock": true,
+      "shortDescription": "Pharmacy product. Check dosage and doctor guidance before use.",
+      "slug": "asthalin-salbutamol-2mg30-tablets"
+    },
+    {
+      "id": "med-0330",
+      "name": "Aquazide (Hydrochlorothiazide)-12.5mg/10 tablets",
+      "category": "General",
+      "price": 1.5,
+      "currency": "USD",
+      "inStock": true,
+      "shortDescription": "Pharmacy product. Check dosage and doctor guidance before use.",
+      "slug": "aquazide-hydrochlorothiazide-125mg10-tablets"
+    },
+    {
+      "id": "med-0331",
+      "name": "Aquazide (Hydrochlorothiazide)-25mg/10 tablets",
+      "category": "General",
+      "price": 1.5,
+      "currency": "USD",
+      "inStock": true,
+      "shortDescription": "Pharmacy product. Check dosage and doctor guidance before use.",
+      "slug": "aquazide-hydrochlorothiazide-25mg10-tablets"
+    },
+    {
+      "id": "med-0332",
+      "name": "Amlogard (Amlodipine)-5mg/30 tablets",
+      "category": "General",
+      "price": 5,
+      "currency": "USD",
+      "inStock": true,
+      "shortDescription": "Pharmacy product. Check dosage and doctor guidance before use.",
+      "slug": "amlogard-amlodipine-5mg30-tablets"
+    },
+    {
+      "id": "med-0333",
+      "name": "Forcan (Fluconazole)-200mg/4 tablets",
+      "category": "General",
+      "price": 3.25,
+      "currency": "USD",
+      "inStock": true,
+      "shortDescription": "Pharmacy product. Check dosage and doctor guidance before use.",
+      "slug": "forcan-fluconazole-200mg4-tablets"
+    },
+    {
+      "id": "med-0334",
+      "name": "Omnacortil (Prednisolone)-40mg/10 tablets",
+      "category": "General",
+      "price": 2,
+      "currency": "USD",
+      "inStock": true,
+      "shortDescription": "Pharmacy product. Check dosage and doctor guidance before use.",
+      "slug": "omnacortil-prednisolone-40mg10-tablets"
+    },
+    {
+      "id": "med-0335",
+      "name": "Omnacortil (Prednisolone)-30mg/10 tablets",
+      "category": "General",
+      "price": 1.45,
+      "currency": "USD",
+      "inStock": true,
+      "shortDescription": "Pharmacy product. Check dosage and doctor guidance before use.",
+      "slug": "omnacortil-prednisolone-30mg10-tablets"
+    },
+    {
+      "id": "med-0336",
+      "name": "Omnacortil (Prednisolone)-20mg/10 tablets",
+      "category": "General",
+      "price": 1.25,
+      "currency": "USD",
+      "inStock": true,
+      "shortDescription": "Pharmacy product. Check dosage and doctor guidance before use.",
+      "slug": "omnacortil-prednisolone-20mg10-tablets"
+    },
+    {
+      "id": "med-0337",
+      "name": "Omnacortil (Prednisolone)-10mg/10 tablets",
+      "category": "General",
+      "price": 1.1,
+      "currency": "USD",
+      "inStock": true,
+      "shortDescription": "Pharmacy product. Check dosage and doctor guidance before use.",
+      "slug": "omnacortil-prednisolone-10mg10-tablets"
+    },
+    {
+      "id": "med-0338",
+      "name": "Omnacortil (Prednisolone)-5mg/10 tablets",
+      "category": "General",
+      "price": 1,
+      "currency": "USD",
+      "inStock": true,
+      "shortDescription": "Pharmacy product. Check dosage and doctor guidance before use.",
+      "slug": "omnacortil-prednisolone-5mg10-tablets"
+    },
+    {
+      "id": "med-0339",
+      "name": "Fludac (Fluoxetine)-20mg/15 capsules",
+      "category": "Anxiety/Sedatives",
+      "price": 3.5,
+      "currency": "USD",
+      "inStock": true,
+      "shortDescription": "Pharmacy product. Check dosage and doctor guidance before use.",
+      "slug": "fludac-fluoxetine-20mg15-capsules"
+    },
+    {
+      "id": "med-0340",
+      "name": "Pregarica (Pregabalin)-300mg/10 tablets",
+      "category": "Pain Relief",
+      "price": 6.3,
+      "currency": "USD",
+      "inStock": true,
+      "shortDescription": "Pharmacy product. Check dosage and doctor guidance before use.",
+      "slug": "pregarica-pregabalin-300mg10-tablets"
+    },
+    {
+      "id": "med-0341",
+      "name": "Pregarica (Pregabalin)-150mg/10 tablets",
+      "category": "Pain Relief",
+      "price": 4,
+      "currency": "USD",
+      "inStock": true,
+      "shortDescription": "Pharmacy product. Check dosage and doctor guidance before use.",
+      "slug": "pregarica-pregabalin-150mg10-tablets"
+    },
+    {
+      "id": "med-0342",
+      "name": "Pregarica (Pregabalin)-75mg/10 tablets",
+      "category": "Pain Relief",
+      "price": 2.4,
+      "currency": "USD",
+      "inStock": true,
+      "shortDescription": "Pharmacy product. Check dosage and doctor guidance before use.",
+      "slug": "pregarica-pregabalin-75mg10-tablets"
+    },
+    {
+      "id": "med-0343",
+      "name": "Crestor (Rosuvastatin)-40mg/10 tablets",
+      "category": "General",
+      "price": 22,
+      "currency": "USD",
+      "inStock": true,
+      "shortDescription": "Pharmacy product. Check dosage and doctor guidance before use.",
+      "slug": "crestor-rosuvastatin-40mg10-tablets"
+    },
+    {
+      "id": "med-0344",
+      "name": "Crestor (Rosuvastatin)-20mg/10 tablets",
+      "category": "General",
+      "price": 13.5,
+      "currency": "USD",
+      "inStock": true,
+      "shortDescription": "Pharmacy product. Check dosage and doctor guidance before use.",
+      "slug": "crestor-rosuvastatin-20mg10-tablets"
+    },
+    {
+      "id": "med-0345",
+      "name": "Crestor (Rosuvastatin)-10mg/30 tablets",
+      "category": "General",
+      "price": 20,
+      "currency": "USD",
+      "inStock": true,
+      "shortDescription": "Pharmacy product. Check dosage and doctor guidance before use.",
+      "slug": "crestor-rosuvastatin-10mg30-tablets"
+    },
+    {
+      "id": "med-0346",
+      "name": "Naltima (Naltrexone)-50mg/10 tablets",
+      "category": "General",
+      "price": 30,
+      "currency": "USD",
+      "inStock": true,
+      "shortDescription": "Pharmacy product. Check dosage and doctor guidance before use.",
+      "slug": "naltima-naltrexone-50mg10-tablets"
+    },
+    {
+      "id": "med-0347",
+      "name": "Zempred (Methylprednisolone)-4mg/10 tablets",
+      "category": "General",
+      "price": 4,
+      "currency": "USD",
+      "inStock": true,
+      "shortDescription": "Pharmacy product. Check dosage and doctor guidance before use.",
+      "slug": "zempred-methylprednisolone-4mg10-tablets"
+    },
+    {
+      "id": "med-0348",
+      "name": "Atarise (Hydroxyzine Hydrochloride)-25mg/15 tablets",
+      "category": "General",
+      "price": 5.2,
+      "currency": "USD",
+      "inStock": true,
+      "shortDescription": "Pharmacy product. Check dosage and doctor guidance before use.",
+      "slug": "atarise-hydroxyzine-hydrochloride-25mg15-tablets"
+    },
+    {
+      "id": "med-0349",
+      "name": "Glycoheal SR (Metformin)-1000mg/10 tablets",
+      "category": "General",
+      "price": 2.25,
+      "currency": "USD",
+      "inStock": true,
+      "shortDescription": "Pharmacy product. Check dosage and doctor guidance before use.",
+      "slug": "glycoheal-sr-metformin-1000mg10-tablets"
+    },
+    {
+      "id": "med-0350",
+      "name": "Glycoheal IP (Metformin)-850mg/10 tablets",
+      "category": "General",
+      "price": 2,
+      "currency": "USD",
+      "inStock": true,
+      "shortDescription": "Pharmacy product. Check dosage and doctor guidance before use.",
+      "slug": "glycoheal-ip-metformin-850mg10-tablets"
+    },
+    {
+      "id": "med-0351",
+      "name": "Glycoheal SR (Metformin)-500mg/20 tablets",
+      "category": "General",
+      "price": 1.02,
+      "currency": "USD",
+      "inStock": true,
+      "shortDescription": "Pharmacy product. Check dosage and doctor guidance before use.",
+      "slug": "glycoheal-sr-metformin-500mg20-tablets"
+    },
+    {
+      "id": "med-0352",
+      "name": "Gabasign (Gabapentin)-300mg/10 tablets",
+      "category": "Pain Relief",
+      "price": 3.5,
+      "currency": "USD",
+      "inStock": true,
+      "shortDescription": "Pharmacy product. Check dosage and doctor guidance before use.",
+      "slug": "gabasign-gabapentin-300mg10-tablets"
+    },
+    {
+      "id": "med-0353",
+      "name": "Gabasign (Gabapentin)-600mg/10 tablets",
+      "category": "Pain Relief",
+      "price": 6.1,
+      "currency": "USD",
+      "inStock": true,
+      "shortDescription": "Pharmacy product. Check dosage and doctor guidance before use.",
+      "slug": "gabasign-gabapentin-600mg10-tablets"
+    },
+    {
+      "id": "med-0354",
+      "name": "Gabasign (Gabapentin)-800mg/10 tablets",
+      "category": "Pain Relief",
+      "price": 7,
+      "currency": "USD",
+      "inStock": true,
+      "shortDescription": "Pharmacy product. Check dosage and doctor guidance before use.",
+      "slug": "gabasign-gabapentin-800mg10-tablets"
+    },
+    {
+      "id": "med-0355",
+      "name": "Admenta (Memantine)-5mg/10 tablets",
+      "category": "General",
+      "price": 3.85,
+      "currency": "USD",
+      "inStock": true,
+      "shortDescription": "Pharmacy product. Check dosage and doctor guidance before use.",
+      "slug": "admenta-memantine-5mg10-tablets"
+    },
+    {
+      "id": "med-0356",
+      "name": "A-Ret Gel (Tretinoin)-0.1%/20gm",
+      "category": "Skin Care",
+      "price": 5.45,
+      "currency": "USD",
+      "inStock": true,
+      "shortDescription": "Pharmacy product. Check dosage and doctor guidance before use.",
+      "slug": "a-ret-gel-tretinoin-0120gm"
+    },
+    {
+      "id": "med-0357",
+      "name": "A-Ret Gel (Tretinoin)-.05%/20gm gel",
+      "category": "Skin Care",
+      "price": 3.9,
+      "currency": "USD",
+      "inStock": true,
+      "shortDescription": "Pharmacy product. Check dosage and doctor guidance before use.",
+      "slug": "a-ret-gel-tretinoin-0520gm-gel"
+    },
+    {
+      "id": "med-0358",
+      "name": "A-Ret Gel (Tretinoin)-.025%/ 20gm gel",
+      "category": "Skin Care",
+      "price": 3.05,
+      "currency": "USD",
+      "inStock": true,
+      "shortDescription": "Pharmacy product. Check dosage and doctor guidance before use.",
+      "slug": "a-ret-gel-tretinoin-025-20gm-gel"
+    },
+    {
+      "id": "med-0359",
+      "name": "Atomoxet-10mg/10 tablets",
+      "category": "General",
+      "price": 5,
+      "currency": "USD",
+      "inStock": true,
+      "shortDescription": "Pharmacy product. Check dosage and doctor guidance before use.",
+      "slug": "atomoxet-10mg10-tablets"
+    },
+    {
+      "id": "med-0360",
+      "name": "Arkamin (Clonidine)-100mcg/30 tablets",
+      "category": "General",
+      "price": 1.65,
+      "currency": "USD",
+      "inStock": true,
+      "shortDescription": "Pharmacy product. Check dosage and doctor guidance before use.",
+      "slug": "arkamin-clonidine-100mcg30-tablets"
+    },
+    {
+      "id": "med-0361",
+      "name": "Baclof (Baclofen)-25mg/10 tablets",
+      "category": "Pain Relief",
+      "price": 10,
+      "currency": "USD",
+      "inStock": true,
+      "shortDescription": "Pharmacy product. Check dosage and doctor guidance before use.",
+      "slug": "baclof-baclofen-25mg10-tablets"
+    },
+    {
+      "id": "med-0362",
+      "name": "Biciphage SR (Metformin)-1000mg/10 tablets",
+      "category": "General",
+      "price": 1,
+      "currency": "USD",
+      "inStock": true,
+      "shortDescription": "Pharmacy product. Check dosage and doctor guidance before use.",
+      "slug": "biciphage-sr-metformin-1000mg10-tablets"
+    },
+    {
+      "id": "med-0363",
+      "name": "Baclof (Baclofen)-10mg/10 tablets",
+      "category": "Pain Relief",
+      "price": 6,
+      "currency": "USD",
+      "inStock": true,
+      "shortDescription": "Pharmacy product. Check dosage and doctor guidance before use.",
+      "slug": "baclof-baclofen-10mg10-tablets"
+    },
+    {
+      "id": "med-0364",
+      "name": "Cenforce FM (Sildenafil)-100mg/10 tablets",
+      "category": "Sexual Health",
+      "price": 4.85,
+      "currency": "USD",
+      "inStock": true,
+      "shortDescription": "Pharmacy product. Check dosage and doctor guidance before use.",
+      "slug": "cenforce-fm-sildenafil-100mg10-tablets"
+    },
+    {
+      "id": "med-0365",
+      "name": "Ciplox Eye/Ear Drops (Ciprofloxacin)-0.3%/10ml",
+      "category": "General",
+      "price": 0.8,
+      "currency": "USD",
+      "inStock": true,
+      "shortDescription": "Pharmacy product. Check dosage and doctor guidance before use.",
+      "slug": "ciplox-eyeear-drops-ciprofloxacin-0310ml"
+    },
+    {
+      "id": "med-0366",
+      "name": "Cernos Gel(Topical Testosterone)-1 gel packet - 5gm",
+      "category": "Male Hormones",
+      "price": 3.5,
+      "currency": "USD",
+      "inStock": true,
+      "shortDescription": "Pharmacy product. Check dosage and doctor guidance before use.",
+      "slug": "cernos-geltopical-testosterone-1-gel-packet-5gm"
+    },
+    {
+      "id": "med-0367",
+      "name": "Healtroxin (Thyroxine, T4)-100mcg/120 tablets",
+      "category": "Thyroid",
+      "price": 6.35,
+      "currency": "USD",
+      "inStock": true,
+      "shortDescription": "Pharmacy product. Check dosage and doctor guidance before use.",
+      "slug": "healtroxin-thyroxine-t4-100mcg120-tablets"
+    },
+    {
+      "id": "med-0368",
+      "name": "Cosart (Losartan)-50mg/10 tablets",
+      "category": "General",
+      "price": 3.5,
+      "currency": "USD",
+      "inStock": true,
+      "shortDescription": "Pharmacy product. Check dosage and doctor guidance before use.",
+      "slug": "cosart-losartan-50mg10-tablets"
+    },
+    {
+      "id": "med-0369",
+      "name": "Healtroxin (Thyroxine, T4)-50mcg/120 tablets",
+      "category": "Thyroid",
+      "price": 5.29,
+      "currency": "USD",
+      "inStock": true,
+      "shortDescription": "Pharmacy product. Check dosage and doctor guidance before use.",
+      "slug": "healtroxin-thyroxine-t4-50mcg120-tablets"
+    },
+    {
+      "id": "med-0370",
+      "name": "Fliban-100mg/4 tablets",
+      "category": "Sexual Health",
+      "price": 30,
+      "currency": "USD",
+      "inStock": true,
+      "shortDescription": "Pharmacy product. Check dosage and doctor guidance before use.",
+      "slug": "fliban-100mg4-tablets"
+    },
+    {
+      "id": "med-0371",
+      "name": "Healtroxin (Thyroxine, T4)-25mcg/120 tablets",
+      "category": "Thyroid",
+      "price": 4.65,
+      "currency": "USD",
+      "inStock": true,
+      "shortDescription": "Pharmacy product. Check dosage and doctor guidance before use.",
+      "slug": "healtroxin-thyroxine-t4-25mcg120-tablets"
+    },
+    {
+      "id": "med-0372",
+      "name": "Iverheal (Ivermectin)-6mg/10 tablets",
+      "category": "Cancer Treatment",
+      "price": 6,
+      "currency": "USD",
+      "inStock": true,
+      "shortDescription": "Pharmacy product. Check dosage and doctor guidance before use.",
+      "slug": "iverheal-ivermectin-6mg10-tablets"
+    },
+    {
+      "id": "med-0373",
+      "name": "Iverheal (Ivermectin)-3mg/10 tablets",
+      "category": "Cancer Treatment",
+      "price": 3.85,
+      "currency": "USD",
+      "inStock": true,
+      "shortDescription": "Pharmacy product. Check dosage and doctor guidance before use.",
+      "slug": "iverheal-ivermectin-3mg10-tablets"
+    },
+    {
+      "id": "med-0374",
+      "name": "Iverheal (Ivermectin)-12mg/10 tablets",
+      "category": "Cancer Treatment",
+      "price": 8.8,
+      "currency": "USD",
+      "inStock": true,
+      "shortDescription": "Pharmacy product. Check dosage and doctor guidance before use.",
+      "slug": "iverheal-ivermectin-12mg10-tablets"
+    },
+    {
+      "id": "med-0375",
+      "name": "Trazonil (Trazodone)-100mg/10 tablets",
+      "category": "Anxiety/Sedatives",
+      "price": 3.5,
+      "currency": "USD",
+      "inStock": true,
+      "shortDescription": "Pharmacy product. Check dosage and doctor guidance before use.",
+      "slug": "trazonil-trazodone-100mg10-tablets"
+    },
+    {
+      "id": "med-0376",
+      "name": "Lonitab (Minoxidil)-10mg/10 tablets",
+      "category": "Hair Loss",
+      "price": 25,
+      "currency": "USD",
+      "inStock": true,
+      "shortDescription": "Pharmacy product. Check dosage and doctor guidance before use.",
+      "slug": "lonitab-minoxidil-10mg10-tablets"
+    },
+    {
+      "id": "med-0377",
+      "name": "Lonitab (Minoxidil)-5mg/10 tablets",
+      "category": "Hair Loss",
+      "price": 20,
+      "currency": "USD",
+      "inStock": true,
+      "shortDescription": "Pharmacy product. Check dosage and doctor guidance before use.",
+      "slug": "lonitab-minoxidil-5mg10-tablets"
+    },
+    {
+      "id": "med-0378",
+      "name": "Trazonil (Trazodone)-50mg/10 tablets",
+      "category": "Anxiety/Sedatives",
+      "price": 2.5,
+      "currency": "USD",
+      "inStock": true,
+      "shortDescription": "Pharmacy product. Check dosage and doctor guidance before use.",
+      "slug": "trazonil-trazodone-50mg10-tablets"
+    },
+    {
+      "id": "med-0379",
+      "name": "Nebicip (Nebivolol)-5mg/10 tablets",
+      "category": "General",
+      "price": 3.75,
+      "currency": "USD",
+      "inStock": true,
+      "shortDescription": "Pharmacy product. Check dosage and doctor guidance before use.",
+      "slug": "nebicip-nebivolol-5mg10-tablets"
+    },
+    {
+      "id": "med-0380",
+      "name": "Telmaheal (Telmisartan)-80mg/10 tablets",
+      "category": "Heart Health",
+      "price": 5,
+      "currency": "USD",
+      "inStock": true,
+      "shortDescription": "Pharmacy product. Check dosage and doctor guidance before use.",
+      "slug": "telmaheal-telmisartan-80mg10-tablets"
+    },
+    {
+      "id": "med-0381",
+      "name": "Telmaheal (Telmisartan)-40mg/15 tablets",
+      "category": "Heart Health",
+      "price": 4,
+      "currency": "USD",
+      "inStock": true,
+      "shortDescription": "Pharmacy product. Check dosage and doctor guidance before use.",
+      "slug": "telmaheal-telmisartan-40mg15-tablets"
+    },
+    {
+      "id": "med-0382",
+      "name": "Super P-Force(Sildenafil+Dapoxetine)-100mg+60mg/4 tablets",
+      "category": "Sexual Health",
+      "price": 7.25,
+      "currency": "USD",
+      "inStock": true,
+      "shortDescription": "Pharmacy product. Check dosage and doctor guidance before use.",
+      "slug": "super-p-forcesildenafildapoxetine-100mg60mg4-tablets"
+    },
+    {
+      "id": "med-0383",
+      "name": "Super Tadapox (Tadalafil + Dapoxetine)-40+60mg/10 tablets",
+      "category": "Sexual Health",
+      "price": 10.5,
+      "currency": "USD",
+      "inStock": true,
+      "shortDescription": "Pharmacy product. Check dosage and doctor guidance before use.",
+      "slug": "super-tadapox-tadalafil-dapoxetine-4060mg10-tablets"
+    },
+    {
+      "id": "med-0384",
+      "name": "Super Vidalista (Tadalafil+Dapoxetine)-20mg+60mg/10 tablets",
+      "category": "Sexual Health",
+      "price": 10.75,
+      "currency": "USD",
+      "inStock": true,
+      "shortDescription": "Pharmacy product. Check dosage and doctor guidance before use.",
+      "slug": "super-vidalista-tadalafildapoxetine-20mg60mg10-tablets"
+    },
+    {
+      "id": "med-0385",
+      "name": "Duratia (Dapoxetine)-60mg/10 tablets",
+      "category": "Sexual Health",
+      "price": 8.3,
+      "currency": "USD",
+      "inStock": true,
+      "shortDescription": "Pharmacy product. Check dosage and doctor guidance before use.",
+      "slug": "duratia-dapoxetine-60mg10-tablets"
+    },
+    {
+      "id": "med-0386",
+      "name": "Duratia (Dapoxetine)-90mg/10 tablets",
+      "category": "Sexual Health",
+      "price": 12,
+      "currency": "USD",
+      "inStock": true,
+      "shortDescription": "Pharmacy product. Check dosage and doctor guidance before use.",
+      "slug": "duratia-dapoxetine-90mg10-tablets"
+    },
+    {
+      "id": "med-0387",
+      "name": "Duratia (Dapoxetine)-30mg/10 tablets",
+      "category": "Sexual Health",
+      "price": 6.5,
+      "currency": "USD",
+      "inStock": true,
+      "shortDescription": "Pharmacy product. Check dosage and doctor guidance before use.",
+      "slug": "duratia-dapoxetine-30mg10-tablets"
+    },
+    {
+      "id": "med-0388",
+      "name": "Sildalist (Sildenafil + Tadalafil)-100mg+20mg/6 tablets",
+      "category": "Sexual Health",
+      "price": 5.5,
+      "currency": "USD",
+      "inStock": true,
+      "shortDescription": "Pharmacy product. Check dosage and doctor guidance before use.",
+      "slug": "sildalist-sildenafil-tadalafil-100mg20mg6-tablets"
+    },
+    {
+      "id": "med-0389",
+      "name": "Angiotestin (Lisinopril)-20mg/10 tablets",
+      "category": "Heart Health",
+      "price": 6,
+      "currency": "USD",
+      "inStock": true,
+      "shortDescription": "Pharmacy product. Check dosage and doctor guidance before use.",
+      "slug": "angiotestin-lisinopril-20mg10-tablets"
+    },
+    {
+      "id": "med-0390",
+      "name": "Angiotensin (Lisinopril)-10mg/10 tablets",
+      "category": "Heart Health",
+      "price": 3,
+      "currency": "USD",
+      "inStock": true,
+      "shortDescription": "Pharmacy product. Check dosage and doctor guidance before use.",
+      "slug": "angiotensin-lisinopril-10mg10-tablets"
+    },
+    {
+      "id": "med-0391",
+      "name": "Veniz XR (Venlafaxine)-37.5mg/10 capsules",
+      "category": "Anxiety/Sedatives",
+      "price": 1.75,
+      "currency": "USD",
+      "inStock": true,
+      "shortDescription": "Pharmacy product. Check dosage and doctor guidance before use.",
+      "slug": "veniz-xr-venlafaxine-375mg10-capsules"
+    },
+    {
+      "id": "med-0392",
+      "name": "Bupron XL (Bupropion)-300mg/10 tablets",
+      "category": "Anxiety/Sedatives",
+      "price": 9,
+      "currency": "USD",
+      "inStock": true,
+      "shortDescription": "Pharmacy product. Check dosage and doctor guidance before use.",
+      "slug": "bupron-xl-bupropion-300mg10-tablets"
+    },
+    {
+      "id": "med-0393",
+      "name": "Bupron SR (Bupropion)-150mg/10 tablets",
+      "category": "Anxiety/Sedatives",
+      "price": 4.2,
+      "currency": "USD",
+      "inStock": true,
+      "shortDescription": "Pharmacy product. Check dosage and doctor guidance before use.",
+      "slug": "bupron-sr-bupropion-150mg10-tablets"
+    },
+    {
+      "id": "med-0394",
+      "name": "Veniz XR (Venlafaxine)-75mg/10 tablets",
+      "category": "Anxiety/Sedatives",
+      "price": 3.6,
+      "currency": "USD",
+      "inStock": true,
+      "shortDescription": "Pharmacy product. Check dosage and doctor guidance before use.",
+      "slug": "veniz-xr-venlafaxine-75mg10-tablets"
+    },
+    {
+      "id": "med-0395",
+      "name": "Veniz XR (Venlafaxine)-150mg/10 tablets",
+      "category": "Anxiety/Sedatives",
+      "price": 7,
+      "currency": "USD",
+      "inStock": true,
+      "shortDescription": "Pharmacy product. Check dosage and doctor guidance before use.",
+      "slug": "veniz-xr-venlafaxine-150mg10-tablets"
+    },
+    {
+      "id": "med-0396",
+      "name": "Vilitra(Vardenafil)-60mg/10 tablets",
+      "category": "Sexual Health",
+      "price": 9,
+      "currency": "USD",
+      "inStock": true,
+      "shortDescription": "Pharmacy product. Check dosage and doctor guidance before use.",
+      "slug": "vilitravardenafil-60mg10-tablets"
+    },
+    {
+      "id": "med-0397",
+      "name": "Lasix (Frusemide)-40mg/15 tablets",
+      "category": "General",
+      "price": 2,
+      "currency": "USD",
+      "inStock": true,
+      "shortDescription": "Pharmacy product. Check dosage and doctor guidance before use.",
+      "slug": "lasix-frusemide-40mg15-tablets"
+    },
+    {
+      "id": "med-0398",
+      "name": "Vidalista (Tadalafil, Cialis)-10mg/10 tablets",
+      "category": "Sexual Health",
+      "price": 2.5,
+      "currency": "USD",
+      "inStock": true,
+      "shortDescription": "Pharmacy product. Check dosage and doctor guidance before use.",
+      "slug": "vidalista-tadalafil-cialis-10mg10-tablets"
+    },
+    {
+      "id": "med-0399",
+      "name": "Cenforce (Viagra, Sildenafil)-50mg/10 tablets",
+      "category": "Sexual Health",
+      "price": 4,
+      "currency": "USD",
+      "inStock": true,
+      "shortDescription": "Pharmacy product. Check dosage and doctor guidance before use.",
+      "slug": "cenforce-viagra-sildenafil-50mg10-tablets"
+    },
+    {
+      "id": "med-0400",
+      "name": "Cenforce (Viagra, Sildenafil)-25mg/10 tablets",
+      "category": "Sexual Health",
+      "price": 3.5,
+      "currency": "USD",
+      "inStock": true,
+      "shortDescription": "Pharmacy product. Check dosage and doctor guidance before use.",
+      "slug": "cenforce-viagra-sildenafil-25mg10-tablets"
+    },
+    {
+      "id": "med-0401",
+      "name": "Montair(Singulair, Montelukast)-10mg/15 tablets",
+      "category": "General",
+      "price": 10,
+      "currency": "USD",
+      "inStock": true,
+      "shortDescription": "Pharmacy product. Check dosage and doctor guidance before use.",
+      "slug": "montairsingulair-montelukast-10mg15-tablets"
+    },
+    {
+      "id": "med-0402",
+      "name": "Accufine(Isotretinoin)-40mg/10 tablets",
+      "category": "Skin Care",
+      "price": 9,
+      "currency": "USD",
+      "inStock": true,
+      "shortDescription": "Pharmacy product. Check dosage and doctor guidance before use.",
+      "slug": "accufineisotretinoin-40mg10-tablets"
+    },
+    {
+      "id": "med-0403",
+      "name": "Accufine(Isotretinoin)-20mg/10 tablets",
+      "category": "Skin Care",
+      "price": 5.99,
+      "currency": "USD",
+      "inStock": true,
+      "shortDescription": "Pharmacy product. Check dosage and doctor guidance before use.",
+      "slug": "accufineisotretinoin-20mg10-tablets"
+    },
+    {
+      "id": "med-0404",
+      "name": "Accufine(Isotretinoin)-10mg/10 tablets",
+      "category": "Skin Care",
+      "price": 4,
+      "currency": "USD",
+      "inStock": true,
+      "shortDescription": "Pharmacy product. Check dosage and doctor guidance before use.",
+      "slug": "accufineisotretinoin-10mg10-tablets"
+    },
+    {
+      "id": "med-0405",
+      "name": "Accufine(Isotretinoin)-5mg/10 tablets",
+      "category": "Skin Care",
+      "price": 2.5,
+      "currency": "USD",
+      "inStock": true,
+      "shortDescription": "Pharmacy product. Check dosage and doctor guidance before use.",
+      "slug": "accufineisotretinoin-5mg10-tablets"
+    },
+    {
+      "id": "med-0406",
+      "name": "Waklert (Armodafinil)-150mg/10 tablets",
+      "category": "Afinil",
+      "price": 8,
+      "currency": "USD",
+      "inStock": true,
+      "shortDescription": "Pharmacy product. Check dosage and doctor guidance before use.",
+      "slug": "waklert-armodafinil-150mg10-tablets"
+    },
+    {
+      "id": "med-0407",
+      "name": "Artvigil (Armodafinil)-150mg/10 tablets",
+      "category": "Afinil",
+      "price": 7,
+      "currency": "USD",
+      "inStock": true,
+      "shortDescription": "Pharmacy product. Check dosage and doctor guidance before use.",
+      "slug": "artvigil-armodafinil-150mg10-tablets"
+    },
+    {
+      "id": "med-0408",
+      "name": "Modalert-100mg/10 tablets",
+      "category": "Afinil",
+      "price": 9,
+      "currency": "USD",
+      "inStock": true,
+      "shortDescription": "Pharmacy product. Check dosage and doctor guidance before use.",
+      "slug": "modalert-100mg10-tablets"
+    },
+    {
+      "id": "med-0409",
+      "name": "Modalert-200mg/10 tablets",
+      "category": "Afinil",
+      "price": 10,
+      "currency": "USD",
+      "inStock": true,
+      "shortDescription": "Pharmacy product. Check dosage and doctor guidance before use.",
+      "slug": "modalert-200mg10-tablets"
+    },
+    {
+      "id": "med-0410",
+      "name": "Modvigil (Modafinil)-200mg/10 tablets",
+      "category": "Afinil",
+      "price": 6,
+      "currency": "USD",
+      "inStock": true,
+      "shortDescription": "Pharmacy product. Check dosage and doctor guidance before use.",
+      "slug": "modvigil-modafinil-200mg10-tablets"
+    },
+    {
+      "id": "med-0411",
+      "name": "Painosoma (Carisoprodol)-350mg/10 tablets",
+      "category": "Pain Relief",
+      "price": 6,
+      "currency": "USD",
+      "inStock": true,
+      "shortDescription": "Pharmacy product. Check dosage and doctor guidance before use.",
+      "slug": "painosoma-carisoprodol-350mg10-tablets"
+    },
+    {
+      "id": "med-0412",
+      "name": "Botox-100iu",
+      "category": "General",
+      "price": 300,
+      "currency": "USD",
+      "inStock": true,
+      "shortDescription": "Pharmacy product. Check dosage and doctor guidance before use.",
+      "slug": "botox-100iu"
+    },
+    {
+      "id": "med-0413",
+      "name": "Testoheal(Oral Testosterone)-40mg/10 tablets",
+      "category": "Male Hormones",
+      "price": 8,
+      "currency": "USD",
+      "inStock": true,
+      "shortDescription": "Pharmacy product. Check dosage and doctor guidance before use.",
+      "slug": "testohealoral-testosterone-40mg10-tablets"
+    },
+    {
+      "id": "med-0414",
+      "name": "Huminsulin N-100iu",
+      "category": "Insulin",
+      "price": 16,
+      "currency": "USD",
+      "inStock": true,
+      "shortDescription": "Pharmacy product. Check dosage and doctor guidance before use.",
+      "slug": "huminsulin-n-100iu"
+    },
+    {
+      "id": "med-0415",
+      "name": "Huminsulin R-100iu",
+      "category": "Insulin",
+      "price": 16,
+      "currency": "USD",
+      "inStock": true,
+      "shortDescription": "Pharmacy product. Check dosage and doctor guidance before use.",
+      "slug": "huminsulin-r-100iu"
+    },
+    {
+      "id": "med-0416",
+      "name": "Humalog Kwikpen R-100iu/3ML - 1 pen",
+      "category": "Insulin",
+      "price": 25,
+      "currency": "USD",
+      "inStock": true,
+      "shortDescription": "Pharmacy product. Check dosage and doctor guidance before use.",
+      "slug": "humalog-kwikpen-r-100iu3ml-1-pen"
+    },
+    {
+      "id": "med-0417",
+      "name": "Dutanol(Dutasteride, Avodart)-.5mg/10 tablets",
+      "category": "Hair Loss",
+      "price": 2.75,
+      "currency": "USD",
+      "inStock": true,
+      "shortDescription": "Pharmacy product. Check dosage and doctor guidance before use.",
+      "slug": "dutanoldutasteride-avodart-5mg10-tablets"
+    },
+    {
+      "id": "med-0418",
+      "name": "Healpecia (Finasteride)-5mg/10 tablets",
+      "category": "Hair Loss",
+      "price": 2.5,
+      "currency": "USD",
+      "inStock": true,
+      "shortDescription": "Pharmacy product. Check dosage and doctor guidance before use.",
+      "slug": "healpecia-finasteride-5mg10-tablets"
+    },
+    {
+      "id": "med-0419",
+      "name": "Healpecia (Finasteride)-1mg/10 tablets",
+      "category": "Hair Loss",
+      "price": 1.25,
+      "currency": "USD",
+      "inStock": true,
+      "shortDescription": "Pharmacy product. Check dosage and doctor guidance before use.",
+      "slug": "healpecia-finasteride-1mg10-tablets"
+    },
+    {
+      "id": "med-0420",
+      "name": "Clenbut (Clenbuterol HCL)-40mcg/50 tablets",
+      "category": "Fat Loss",
+      "price": 17,
+      "currency": "USD",
+      "inStock": true,
+      "shortDescription": "Pharmacy product. Check dosage and doctor guidance before use.",
+      "slug": "clenbut-clenbuterol-hcl-40mcg50-tablets"
+    },
+    {
+      "id": "med-0421",
+      "name": "Vilitra(Vardenafil)-20mg/10 tablets",
+      "category": "Sexual Health",
+      "price": 4.25,
+      "currency": "USD",
+      "inStock": true,
+      "shortDescription": "Pharmacy product. Check dosage and doctor guidance before use.",
+      "slug": "vilitravardenafil-20mg10-tablets"
+    },
+    {
+      "id": "med-0422",
+      "name": "Vilitra(Vardenafil)-40mg/10 tablets",
+      "category": "Sexual Health",
+      "price": 5.45,
+      "currency": "USD",
+      "inStock": true,
+      "shortDescription": "Pharmacy product. Check dosage and doctor guidance before use.",
+      "slug": "vilitravardenafil-40mg10-tablets"
+    },
+    {
+      "id": "med-0423",
+      "name": "Vidalista BLACK (Tadalafil, Cialis)-80mg/10 tablets",
+      "category": "Sexual Health",
+      "price": 7.5,
+      "currency": "USD",
+      "inStock": true,
+      "shortDescription": "Pharmacy product. Check dosage and doctor guidance before use.",
+      "slug": "vidalista-black-tadalafil-cialis-80mg10-tablets"
+    },
+    {
+      "id": "med-0424",
+      "name": "Vidalista (Tadalafil, Cialis)-60mg/10 tablets",
+      "category": "Sexual Health",
+      "price": 6.2,
+      "currency": "USD",
+      "inStock": true,
+      "shortDescription": "Pharmacy product. Check dosage and doctor guidance before use.",
+      "slug": "vidalista-tadalafil-cialis-60mg10-tablets"
+    },
+    {
+      "id": "med-0425",
+      "name": "Vidalista (Tadalafil, Cialis)-40mg/10 tablets",
+      "category": "Sexual Health",
+      "price": 4.95,
+      "currency": "USD",
+      "inStock": true,
+      "shortDescription": "Pharmacy product. Check dosage and doctor guidance before use.",
+      "slug": "vidalista-tadalafil-cialis-40mg10-tablets"
+    },
+    {
+      "id": "med-0426",
+      "name": "Vidalista (Tadalafil, Cialis)-20mg/10 tablets",
+      "category": "Sexual Health",
+      "price": 4.25,
+      "currency": "USD",
+      "inStock": true,
+      "shortDescription": "Pharmacy product. Check dosage and doctor guidance before use.",
+      "slug": "vidalista-tadalafil-cialis-20mg10-tablets"
+    },
+    {
+      "id": "med-0427",
+      "name": "Vidalista (Tadalafil, Cialis)-5mg/10 tablets",
+      "category": "Sexual Health",
+      "price": 1.95,
+      "currency": "USD",
+      "inStock": true,
+      "shortDescription": "Pharmacy product. Check dosage and doctor guidance before use.",
+      "slug": "vidalista-tadalafil-cialis-5mg10-tablets"
+    },
+    {
+      "id": "med-0428",
+      "name": "Vidalista (Tadalafil, Cialis)-2.5mg/10 tablets",
+      "category": "Sexual Health",
+      "price": 1.65,
+      "currency": "USD",
+      "inStock": true,
+      "shortDescription": "Pharmacy product. Check dosage and doctor guidance before use.",
+      "slug": "vidalista-tadalafil-cialis-25mg10-tablets"
+    },
+    {
+      "id": "med-0429",
+      "name": "Cenforce D (Viagra/Sildenafil+Dapoxetine)-100mg+60mg/10 tablets",
+      "category": "Sexual Health",
+      "price": 8.4,
+      "currency": "USD",
+      "inStock": true,
+      "shortDescription": "Pharmacy product. Check dosage and doctor guidance before use.",
+      "slug": "cenforce-d-viagrasildenafildapoxetine-100mg60mg10-tablets"
+    },
+    {
+      "id": "med-0430",
+      "name": "Cenforce (Viagra, Sildenafil)-200mg/10 tablets",
+      "category": "Sexual Health",
+      "price": 5.25,
+      "currency": "USD",
+      "inStock": true,
+      "shortDescription": "Pharmacy product. Check dosage and doctor guidance before use.",
+      "slug": "cenforce-viagra-sildenafil-200mg10-tablets"
+    },
+    {
+      "id": "med-0431",
+      "name": "Cenforce (Viagra, Sildenafil)-150mg/10 tablets",
+      "category": "Sexual Health",
+      "price": 5.1,
+      "currency": "USD",
+      "inStock": true,
+      "shortDescription": "Pharmacy product. Check dosage and doctor guidance before use.",
+      "slug": "cenforce-viagra-sildenafil-150mg10-tablets"
+    },
+    {
+      "id": "med-0432",
+      "name": "Cenforce Soft (Chewable Viagra/Sildenafil)-100mg/10 tablets",
+      "category": "Sexual Health",
+      "price": 4,
+      "currency": "USD",
+      "inStock": true,
+      "shortDescription": "Pharmacy product. Check dosage and doctor guidance before use.",
+      "slug": "cenforce-soft-chewable-viagrasildenafil-100mg10-tablets"
+    },
+    {
+      "id": "med-0433",
+      "name": "Cenforce (Viagra, Sildenafil)-100mg/10 tablets",
+      "category": "Sexual Health",
+      "price": 4.45,
+      "currency": "USD",
+      "inStock": true,
+      "shortDescription": "Pharmacy product. Check dosage and doctor guidance before use.",
+      "slug": "cenforce-viagra-sildenafil-100mg10-tablets"
+    },
+    {
+      "id": "med-0434",
+      "name": "Fempro(Letrozole)-2.5mg/10 tablets",
+      "category": "AI/SERMS",
+      "price": 3.5,
+      "currency": "USD",
+      "inStock": true,
+      "shortDescription": "Pharmacy product. Check dosage and doctor guidance before use.",
+      "slug": "femproletrozole-25mg10-tablets"
+    },
+    {
+      "id": "med-0435",
+      "name": "Raloxo(Raloxifene)-60mg/10 tabs",
+      "category": "AI/SERMS",
+      "price": 5.8,
+      "currency": "USD",
+      "inStock": true,
+      "shortDescription": "Pharmacy product. Check dosage and doctor guidance before use.",
+      "slug": "raloxoraloxifene-60mg10-tabs"
+    },
+    {
+      "id": "med-0436",
+      "name": "Femistra(Arimidex)-1mg/10 tb",
+      "category": "AI/SERMS",
+      "price": 7,
+      "currency": "USD",
+      "inStock": true,
+      "shortDescription": "Pharmacy product. Check dosage and doctor guidance before use.",
+      "slug": "femistraarimidex-1mg10-tb"
+    },
+    {
+      "id": "med-0437",
+      "name": "Xmalon (Aromasin)-25mg/10 tb",
+      "category": "AI/SERMS",
+      "price": 10,
+      "currency": "USD",
+      "inStock": true,
+      "shortDescription": "Pharmacy product. Check dosage and doctor guidance before use.",
+      "slug": "xmalon-aromasin-25mg10-tb"
+    },
+    {
+      "id": "med-0438",
+      "name": "Xtane(Aromasin)-25mg/30 tb",
+      "category": "AI/SERMS",
+      "price": 45,
+      "currency": "USD",
+      "inStock": true,
+      "shortDescription": "Pharmacy product. Check dosage and doctor guidance before use.",
+      "slug": "xtanearomasin-25mg30-tb"
+    },
+    {
+      "id": "med-0439",
+      "name": "Clomisign (Clomiphene)-100mg/10 tb",
+      "category": "AI/SERMS",
+      "price": 3.5,
+      "currency": "USD",
+      "inStock": true,
+      "shortDescription": "Pharmacy product. Check dosage and doctor guidance before use.",
+      "slug": "clomisign-clomiphene-100mg10-tb"
+    },
+    {
+      "id": "med-0440",
+      "name": "Tamodex (Tamoxifen)-10mg/10 tablets",
+      "category": "AI/SERMS",
+      "price": 1,
+      "currency": "USD",
+      "inStock": true,
+      "shortDescription": "Pharmacy product. Check dosage and doctor guidance before use.",
+      "slug": "tamodex-tamoxifen-10mg10-tablets"
+    },
+    {
+      "id": "med-0441",
+      "name": "Tamodex (Tamoxifen)-20mg/10 pills",
+      "category": "AI/SERMS",
+      "price": 1.5,
+      "currency": "USD",
+      "inStock": true,
+      "shortDescription": "Pharmacy product. Check dosage and doctor guidance before use.",
+      "slug": "tamodex-tamoxifen-20mg10-pills"
+    },
+    {
+      "id": "med-0442",
+      "name": "Dostiheal (Cabergoline)-.25mg/4 tb",
+      "category": "AI/SERMS",
+      "price": 5,
+      "currency": "USD",
+      "inStock": true,
+      "shortDescription": "Pharmacy product. Check dosage and doctor guidance before use.",
+      "slug": "dostiheal-cabergoline-25mg4-tb"
+    },
+    {
+      "id": "med-0443",
+      "name": "Dostiheal (Cabergoline)-.5mg/4 tb",
+      "category": "AI/SERMS",
+      "price": 10.5,
+      "currency": "USD",
+      "inStock": true,
+      "shortDescription": "Pharmacy product. Check dosage and doctor guidance before use.",
+      "slug": "dostiheal-cabergoline-5mg4-tb"
+    },
+    {
+      "id": "med-0444",
+      "name": "Menodac (HMG)-75iu",
+      "category": "HCG/HMG",
+      "price": 25,
+      "currency": "USD",
+      "inStock": true,
+      "shortDescription": "Pharmacy product. Check dosage and doctor guidance before use.",
+      "slug": "menodac-hmg-75iu"
+    },
+    {
+      "id": "med-0445",
+      "name": "Menodac (HMG)-150iu",
+      "category": "HCG/HMG",
+      "price": 30,
+      "currency": "USD",
+      "inStock": true,
+      "shortDescription": "Pharmacy product. Check dosage and doctor guidance before use.",
+      "slug": "menodac-hmg-150iu"
+    },
+    {
+      "id": "med-0446",
+      "name": "Fertigyn (HCG)-2000iu/1 vial",
+      "category": "HCG/HMG",
+      "price": 7.2,
+      "currency": "USD",
+      "inStock": true,
+      "shortDescription": "Pharmacy product. Check dosage and doctor guidance before use.",
+      "slug": "fertigyn-hcg-2000iu1-vial"
+    },
+    {
+      "id": "med-0447",
+      "name": "Fertigyn (HCG)-10000iu/1 vial",
+      "category": "HCG/HMG",
+      "price": 20,
+      "currency": "USD",
+      "inStock": true,
+      "shortDescription": "Pharmacy product. Check dosage and doctor guidance before use.",
+      "slug": "fertigyn-hcg-10000iu1-vial"
+    },
+    {
+      "id": "med-0448",
+      "name": "Fertigyn (HCG)-5000iu/1 vial",
+      "category": "HCG/HMG",
+      "price": 10,
+      "currency": "USD",
+      "inStock": true,
+      "shortDescription": "Pharmacy product. Check dosage and doctor guidance before use.",
+      "slug": "fertigyn-hcg-5000iu1-vial"
+    },
+    {
+      "id": "med-0449",
+      "name": "Anaridex (Arimidex)-1mg/10 tablets",
+      "category": "AI/SERMS",
+      "price": 7,
+      "currency": "USD",
+      "inStock": true,
+      "shortDescription": "Pharmacy product. Check dosage and doctor guidance before use.",
+      "slug": "anaridex-arimidex-1mg10-tablets"
+    },
+    {
+      "id": "med-0450",
+      "name": "Vilitra(Vardenafil)-10mg/10 tablets",
+      "category": "Sexual Health",
+      "price": 2.15,
+      "currency": "USD",
+      "inStock": true,
+      "shortDescription": "Pharmacy product. Check dosage and doctor guidance before use.",
+      "slug": "vilitravardenafil-10mg10-tablets"
+    },
+    {
+      "id": "med-0451",
+      "name": "Hucog (HCG)-10000iu/1 vial",
+      "category": "HCG/HMG",
+      "price": 20,
+      "currency": "USD",
+      "inStock": true,
+      "shortDescription": "Pharmacy product. Check dosage and doctor guidance before use.",
+      "slug": "hucog-hcg-10000iu1-vial"
+    },
+    {
+      "id": "med-0452",
+      "name": "ZyHCG-10000iu/1 vial",
+      "category": "HCG/HMG",
+      "price": 20,
+      "currency": "USD",
+      "inStock": true,
+      "shortDescription": "Pharmacy product. Check dosage and doctor guidance before use.",
+      "slug": "zyhcg-10000iu1-vial"
+    }
+  ]
+}

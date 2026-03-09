@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>IndMedEx Account</title>
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <header class="utility-bar">
+    <div class="shell utility-inner">
+      <a href="./signup.html" data-auth="signup">Create account</a>
+      <a href="./login.html" data-auth="login">Login</a>
+      <a href="./forgot-password.html">Forgot Password</a>
+      <a href="./account.html" data-auth="account">My account</a>
+      <a href="#" data-auth="logout" hidden>Logout</a>
+    </div>
+  </header>
+
+  <header class="brand-bar">
+    <div class="shell brand-inner">
+      <div class="logo-wrap">
+        <h1 class="logo">Ind<span>Med</span>Ex</h1>
+      </div>
+      <p style="color:#d2d4e2; margin:0;">My account</p>
+    </div>
+  </header>
+
+  <nav class="main-nav">
+    <div class="shell nav-inner">
+      <div class="nav-left">
+        <a href="./index.html">Back to Store</a>
+      </div>
+      <div class="nav-right">
+        <a href="#" data-auth="logout">Logout</a>
+      </div>
+    </div>
+  </nav>
+
+  <main class="shell checkout-main">
+    <section class="checkout-card" style="max-width:680px; margin:0 auto;">
+      <h2>Account</h2>
+      <p id="accountStatus">Loading account...</p>
+
+      <div class="checkout-list" style="margin-top:12px;">
+        <article class="checkout-item">
+          <p style="margin:0; color:#6e7482;">Email</p>
+          <strong id="accountEmail">-</strong>
+        </article>
+        <article class="checkout-item">
+          <p style="margin:0; color:#6e7482;">User ID</p>
+          <strong id="accountId">-</strong>
+        </article>
+      </div>
+
+      <div class="checkout-actions">
+        <a class="secondary-btn" href="./index.html" style="display:inline-flex; align-items:center;">Continue shopping</a>
+        <a class="secondary-btn" href="./checkout.html" style="display:inline-flex; align-items:center;">Go to checkout</a>
+      </div>
+    </section>
+  </main>
+
+  <script type="module" src="./auth-nav.js"></script>
+  <script type="module" src="./account-page.js"></script>
+</body>
+</html>

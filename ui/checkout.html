@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>IndMedEx Checkout</title>
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <header class="utility-bar">
+    <div class="shell utility-inner">
+      <a href="./signup.html" data-auth="signup">Create account</a>
+      <a href="./login.html" data-auth="login">Login</a>
+      <a href="./forgot-password.html">Forgot Password</a>
+      <a href="./account.html" data-auth="account">My account</a>
+      <a href="#" data-auth="logout" hidden>Logout</a>
+    </div>
+  </header>
+
+  <header class="brand-bar">
+    <div class="shell brand-inner">
+      <div class="logo-wrap">
+        <h1 class="logo">Ind<span>Med</span>Ex</h1>
+      </div>
+      <p style="color:#d2d4e2; margin:0;">Checkout</p>
+    </div>
+  </header>
+
+  <nav class="main-nav">
+    <div class="shell nav-inner">
+      <div class="nav-left">
+        <a href="./index.html">Back to Store</a>
+      </div>
+      <div class="nav-right">
+        <a href="./signup.html" data-auth="signup">Create account</a>
+        <a href="./login.html" data-auth="login">Login</a>
+        <a href="./account.html" data-auth="account" hidden>My account</a>
+        <a href="#" data-auth="logout" hidden>Logout</a>
+      </div>
+    </div>
+  </nav>
+
+  <main class="shell checkout-main">
+    <div class="checkout-layout">
+      <section class="checkout-card">
+        <h2>Order Summary</h2>
+        <p id="checkoutItemCount">0 items</p>
+        <div id="checkoutItems" class="checkout-list"></div>
+      </section>
+
+      <section class="checkout-card">
+        <h2>Shipping & Contact</h2>
+        <p>Submit order to Supabase now. Payment integration can be added later.</p>
+
+        <form class="checkout-form" onsubmit="return false;">
+          <input id="fullNameInput" type="text" placeholder="Full name" />
+          <input id="emailInput" type="email" placeholder="Email" />
+          <input id="phoneInput" type="tel" placeholder="Phone" />
+          <textarea id="addressInput" rows="3" placeholder="Address"></textarea>
+        </form>
+
+        <div class="checkout-line">
+          <span>Subtotal</span>
+          <strong id="checkoutSubtotal">$0.00</strong>
+        </div>
+        <div class="checkout-line">
+          <span>Total</span>
+          <strong id="checkoutGrandTotal">$0.00</strong>
+        </div>
+
+        <div class="checkout-actions">
+          <button id="placeOrderBtn" class="primary-btn" type="button">Place order</button>
+          <button id="clearCartBtn" class="secondary-btn" type="button">Clear cart</button>
+          <a class="secondary-btn" href="./index.html" style="display:inline-flex; align-items:center;">Continue shopping</a>
+        </div>
+
+        <p id="checkoutStatus" style="margin-top:10px; color:#5f6674;"></p>
+      </section>
+    </div>
+  </main>
+
+  <script type="module" src="./auth-nav.js"></script>
+  <script type="module" src="./checkout.js"></script>
+</body>
+</html>
