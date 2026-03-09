@@ -7,65 +7,93 @@
   <link rel="stylesheet" href="./styles.css" />
 </head>
 <body>
-  <header class="utility-bar">
-    <div class="shell utility-inner">
-      <a href="./signup.html" data-auth="signup">Create account</a>
-      <a href="./login.html" data-auth="login">Login</a>
-      <a href="./forgot-password.html">Forgot Password</a>
-      <a href="./account.html" data-auth="account">My account</a>
-      <a href="#" data-auth="logout" hidden>Logout</a>
+  <header class="site-header shell">
+    <div class="header-row">
+      <a class="brand-link" href="./index.html">
+        <span class="brand-mark">IM</span>
+        <span class="brand-text">
+          <span class="brand-overline">Global pharmacy supply</span>
+          <span class="brand-name">IndMedEx</span>
+        </span>
+      </a>
+
+      <nav class="site-nav" aria-label="Primary">
+        <a class="nav-link" href="./index.html">Catalog</a>
+        <a class="nav-link" href="#" id="categoriesTabLink" aria-haspopup="true" aria-expanded="false">Categories</a>
+        <a class="nav-link" href="./account.html">Account</a>
+        <a class="nav-link" href="./checkout.html">Checkout</a>
+      </nav>
+
+      <div class="auth-links">
+        <a class="ghost-link" href="./signup.html" data-auth="signup">Create account</a>
+        <a class="ghost-link" href="./login.html" data-auth="login">Login</a>
+        <a class="ghost-link" href="./forgot-password.html">Forgot password</a>
+        <a class="ghost-link" href="./account.html" data-auth="account" hidden>My account</a>
+        <a class="ghost-link" href="#" data-auth="logout" hidden>Logout</a>
+      </div>
     </div>
   </header>
 
-  <header class="brand-bar">
-    <div class="shell brand-inner">
-      <div class="logo-wrap">
-        <h1 class="logo">Ind<span>Med</span>Ex</h1>
+  <section class="shell hero-panel reveal-1">
+    <div class="hero-copy">
+      <p class="hero-eyebrow">Verified procurement network</p>
+      <h1 class="hero-title">Modern sourcing for generic medicines and treatment packs.</h1>
+      <p class="hero-description">
+        Browse active SKUs, filter by dosage and pricing bands, and prepare wholesale orders in minutes.
+        Built for speed, transparent pricing, and repeat purchasing.
+      </p>
+      <div class="hero-stats">
+        <article class="hero-stat">
+          <strong>5k+</strong>
+          <span>Products synced in one catalog view</span>
+        </article>
+        <article class="hero-stat">
+          <strong>24h</strong>
+          <span>Average order confirmation turnaround</span>
+        </article>
+        <article class="hero-stat">
+          <strong>Multi-step</strong>
+          <span>Checkout flow linked with account auth</span>
+        </article>
       </div>
+    </div>
 
+    <div class="hero-tools">
       <label class="search-box" for="searchInput">
-        <input id="searchInput" type="search" placeholder="Keywords" autocomplete="off" />
-        <span class="search-icon" aria-hidden="true">&#128269;</span>
+        <span class="search-label">Search product or category</span>
+        <span class="search-input-wrap">
+          <input id="searchInput" type="search" placeholder="Try amoxicillin, metformin, etc." autocomplete="off" />
+          <span class="search-icon" aria-hidden="true">&#128269;</span>
+        </span>
       </label>
-    </div>
-  </header>
 
-  <nav class="main-nav">
-    <div class="shell nav-inner">
-      <div class="nav-left">
-        <a href="#">Home</a>
-        <a href="#" id="categoriesTabLink" aria-haspopup="true" aria-expanded="false">Categories</a>
-        <a href="#">About us</a>
-        <a href="#">Contact us</a>
-        <a href="#">FAQ</a>
-        <a href="#">TransferWise Info</a>
+      <div class="hero-tools-row">
+        <button id="cartToggleBtn" class="cart-btn" type="button">
+          Cart <span id="cartCount" class="cart-count">0</span>
+        </button>
+        <button class="secondary-btn" type="button" id="openCategoriesBtn">Browse by category</button>
       </div>
-      <div class="nav-right">
-        <a href="./signup.html" data-auth="signup">Create account</a>
-        <a href="./login.html" data-auth="login">Login</a>
-        <a href="./account.html" data-auth="account" hidden>My account</a>
-        <a href="#" data-auth="logout" hidden>Logout</a>
-      </div>
-    </div>
-  </nav>
 
-  <section id="categoriesDropdown" class="categories-dropdown" hidden>
-    <div class="shell">
-      <div class="categories-dropdown-card">
-        <h3>All Categories</h3>
-        <div id="navCategoriesList" class="nav-categories-list"></div>
-      </div>
+      <p class="hero-note">Use filters and category chips below to narrow down to procurement-ready products.</p>
+    </div>
+  </section>
+
+  <section id="categoriesDropdown" class="categories-dropdown shell" hidden>
+    <div class="categories-dropdown-card reveal-2">
+      <h3>Quick category jump</h3>
+      <div id="navCategoriesList" class="nav-categories-list"></div>
     </div>
   </section>
 
   <main class="shell storefront">
-    <aside class="category-panel">
+    <aside class="category-panel reveal-2">
       <div class="panel-header">
-        <h2>All category</h2>
+        <h2>Filters</h2>
+        <p>Refine by category, sorting, and pricing.</p>
       </div>
 
       <div class="panel-tools">
-        <label>
+        <label class="form-field" for="sortSelect">
           Sort
           <select id="sortSelect">
             <option value="name-asc">Name A-Z</option>
@@ -75,8 +103,8 @@
           </select>
         </label>
 
-        <label>
-          Price
+        <label class="form-field" for="priceBandSelect">
+          Price band
           <select id="priceBandSelect">
             <option value="all">All prices</option>
             <option value="under10">Under $10</option>
@@ -92,14 +120,16 @@
       <div id="categoryFilters" class="category-list"></div>
     </aside>
 
-    <section class="catalog-panel">
+    <section class="catalog-panel reveal-3">
       <div class="catalog-head">
-        <h2 id="resultsTitle">Products</h2>
-        <div class="catalog-actions">
+        <div>
+          <p class="catalog-kicker">Catalog results</p>
+          <h2 id="resultsTitle">Products</h2>
           <p id="resultMeta" class="result-meta"></p>
-          <button id="cartToggleBtn" class="cart-btn" type="button">
-            Cart <span id="cartCount" class="cart-count">0</span>
-          </button>
+        </div>
+
+        <div class="catalog-actions">
+          <button id="categoriesTabLinkMirror" class="secondary-btn" type="button">Show categories</button>
         </div>
       </div>
 
@@ -117,7 +147,7 @@
 
   <aside id="cartDrawer" class="cart-drawer" aria-hidden="true">
     <div class="drawer-head">
-      <h2>Cart</h2>
+      <h2>Order cart</h2>
       <button id="closeCartBtn" class="secondary-btn" type="button">Close</button>
     </div>
     <div id="cartItems" class="cart-items"></div>
@@ -129,7 +159,7 @@
 
   <dialog id="productDialog" class="product-dialog">
     <article id="dialogContent"></article>
-    <form method="dialog">
+    <form method="dialog" class="dialog-actions">
       <button class="secondary-btn" type="submit">Close</button>
     </form>
   </dialog>

@@ -7,50 +7,42 @@
   <link rel="stylesheet" href="./styles.css" />
 </head>
 <body>
-  <header class="utility-bar">
-    <div class="shell utility-inner">
-      <a href="./signup.html" data-auth="signup">Create account</a>
-      <a href="./login.html" data-auth="login">Login</a>
-      <a href="./forgot-password.html">Forgot Password</a>
-      <a href="./account.html" data-auth="account">My account</a>
-      <a href="#" data-auth="logout" hidden>Logout</a>
+  <header class="site-header shell">
+    <div class="header-row">
+      <a class="brand-link" href="./index.html">
+        <span class="brand-mark">IM</span>
+        <span class="brand-text">
+          <span class="brand-overline">Global pharmacy supply</span>
+          <span class="brand-name">IndMedEx</span>
+        </span>
+      </a>
+
+      <nav class="site-nav" aria-label="Primary">
+        <a class="nav-link" href="./index.html">Catalog</a>
+        <a class="nav-link" href="./account.html">Account</a>
+        <a class="nav-link" href="./login.html">Login</a>
+      </nav>
+
+      <div class="auth-links">
+        <a class="ghost-link" href="./signup.html" data-auth="signup">Create account</a>
+        <a class="ghost-link" href="./login.html" data-auth="login">Login</a>
+        <a class="ghost-link" href="./account.html" data-auth="account" hidden>My account</a>
+        <a class="ghost-link" href="#" data-auth="logout" hidden>Logout</a>
+      </div>
     </div>
   </header>
-
-  <header class="brand-bar">
-    <div class="shell brand-inner">
-      <div class="logo-wrap">
-        <h1 class="logo">Ind<span>Med</span>Ex</h1>
-      </div>
-      <p style="color:#d2d4e2; margin:0;">Checkout</p>
-    </div>
-  </header>
-
-  <nav class="main-nav">
-    <div class="shell nav-inner">
-      <div class="nav-left">
-        <a href="./index.html">Back to Store</a>
-      </div>
-      <div class="nav-right">
-        <a href="./signup.html" data-auth="signup">Create account</a>
-        <a href="./login.html" data-auth="login">Login</a>
-        <a href="./account.html" data-auth="account" hidden>My account</a>
-        <a href="#" data-auth="logout" hidden>Logout</a>
-      </div>
-    </div>
-  </nav>
 
   <main class="shell checkout-main">
     <div class="checkout-layout">
-      <section class="checkout-card">
-        <h2>Order Summary</h2>
+      <section class="checkout-card reveal-2">
+        <h2>Order summary</h2>
         <p id="checkoutItemCount">0 items</p>
         <div id="checkoutItems" class="checkout-list"></div>
       </section>
 
-      <section class="checkout-card">
-        <h2>Shipping & Contact</h2>
-        <p>Submit order to Supabase now. Payment integration can be added later.</p>
+      <section class="checkout-card reveal-3">
+        <h2>Shipping and contact</h2>
+        <p>Provide your delivery details and submit the order to Supabase.</p>
 
         <form class="checkout-form" onsubmit="return false;">
           <input id="fullNameInput" type="text" placeholder="Full name" />
@@ -70,11 +62,11 @@
 
         <div class="checkout-actions">
           <button id="placeOrderBtn" class="primary-btn" type="button">Place order</button>
-          <button id="clearCartBtn" class="secondary-btn" type="button">Clear cart</button>
-          <a class="secondary-btn" href="./index.html" style="display:inline-flex; align-items:center;">Continue shopping</a>
+          <button id="clearCartBtn" class="danger-btn" type="button">Clear cart</button>
+          <a class="secondary-btn" href="./index.html">Continue shopping</a>
         </div>
 
-        <p id="checkoutStatus" style="margin-top:10px; color:#5f6674;"></p>
+        <p id="checkoutStatus" class="status-text"></p>
       </section>
     </div>
   </main>

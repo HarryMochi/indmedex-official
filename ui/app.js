@@ -28,6 +28,8 @@ const refs = {
   pageStatus: document.getElementById("pageStatus"),
   clearFiltersBtn: document.getElementById("clearFiltersBtn"),
   categoriesTabLink: document.getElementById("categoriesTabLink"),
+  openCategoriesBtn: document.getElementById("openCategoriesBtn"),
+  categoriesTabLinkMirror: document.getElementById("categoriesTabLinkMirror"),
   categoriesDropdown: document.getElementById("categoriesDropdown"),
   navCategoriesList: document.getElementById("navCategoriesList"),
   cartCount: document.getElementById("cartCount"),
@@ -257,7 +259,7 @@ function renderProducts() {
   refs.productGrid.innerHTML = "";
 
   if (pageItems.length === 0) {
-    refs.productGrid.innerHTML = "<p>No products matched your filters.</p>";
+    refs.productGrid.innerHTML = "<p class='empty-note'>No products matched your filters.</p>";
     refs.resultsTitle.textContent = "Products";
     refs.resultMeta.textContent = "0 products";
     refs.pageStatus.textContent = "Page 1 of 1";
@@ -271,7 +273,7 @@ function renderProducts() {
 
     fragment.querySelector(".product-name").textContent = product.name;
     fragment.querySelector(".product-category").textContent = product.category;
-    fragment.querySelector(".product-price").textContent = `US$ ${typeof product.price === "number" ? product.price : "N/A"}`;
+    fragment.querySelector(".product-price").textContent = formatPrice(product.price);
     fragment.querySelector(".product-pack").textContent = extractPack(product.name);
 
     fragment.querySelector(".details-btn").addEventListener("click", () => openDetails(product));
@@ -307,7 +309,7 @@ function renderCart() {
 
   refs.cartItems.innerHTML = "";
   if (lines.length === 0) {
-    refs.cartItems.innerHTML = "<p style='color:#6c7380'>Your cart is empty.</p>";
+    refs.cartItems.innerHTML = "<p class='empty-note'>Your cart is empty.</p>";
     persistCart();
     return;
   }
@@ -316,10 +318,10 @@ function renderCart() {
     const card = document.createElement("article");
     card.className = "cart-item";
     card.innerHTML = `
-      <strong>${line.name}</strong>
-      <p style="margin:4px 0 0; color:#6c7380">${line.category}</p>
-      <p style="margin:6px 0 0">${formatPrice(line.price)} x ${line.quantity}</p>
-      <div style="display:flex; gap:6px; margin-top:8px;">
+      <h3 class="cart-item-name">${line.name}</h3>
+      <p class="cart-item-meta">${line.category}</p>
+      <p class="cart-item-price">${formatPrice(line.price)} x ${line.quantity}</p>
+      <div class="cart-item-controls">
         <button class="secondary-btn" type="button" data-action="decrease">-1</button>
         <button class="secondary-btn" type="button" data-action="remove">Remove</button>
         <button class="secondary-btn" type="button" data-action="increase">+1</button>
@@ -341,12 +343,12 @@ function renderCart() {
 
 function openDetails(product) {
   refs.dialogContent.innerHTML = `
-    <h3 style="margin:0;">${product.name}</h3>
-    <p style="margin-top:6px; color:#6c7380;">Category: ${product.category}</p>
-    <p style="margin-top:6px; color:#6c7380;">Product ID: ${product.id}</p>
-    <p style="margin-top:10px;"><strong>${formatPrice(product.price)}</strong></p>
-    <p style="margin-top:10px; color:#4f5563;">${product.shortDescription ?? "No description available."}</p>
-    <ul style="margin-top:10px; color:#5f6674;">
+    <h3 class="dialog-title">${product.name}</h3>
+    <p class="dialog-meta">Category: ${product.category}</p>
+    <p class="dialog-meta">Product ID: ${product.id}</p>
+    <p class="dialog-price"><strong>${formatPrice(product.price)}</strong></p>
+    <p class="dialog-description">${product.shortDescription ?? "No description available."}</p>
+    <ul class="dialog-notes">
       <li>Image intentionally omitted for this UI build</li>
       <li>Inventory and order processing backend pending</li>
       <li>Payment gateway integration pending</li>
@@ -470,6 +472,14 @@ function bindEvents() {
     } else {
       closeCategoriesDropdown();
     }
+  });
+
+  refs.openCategoriesBtn?.addEventListener("click", () => {
+    refs.categoriesTabLink.click();
+  });
+
+  refs.categoriesTabLinkMirror?.addEventListener("click", () => {
+    refs.categoriesTabLink.click();
   });
 
   document.addEventListener("click", (event) => {

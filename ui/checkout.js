@@ -105,7 +105,7 @@ function render() {
   refs.checkoutItems.innerHTML = "";
 
   if (state.cart.length === 0) {
-    refs.checkoutItems.innerHTML = "<p style='margin:0; color:#6e7482;'>Your cart is empty. Add products from the store first.</p>";
+    refs.checkoutItems.innerHTML = "<p class='empty-note'>Your cart is empty. Add products from the store first.</p>";
     syncActionState();
     return;
   }
@@ -115,8 +115,8 @@ function render() {
     el.className = "checkout-item";
     el.innerHTML = `
       <strong>${item.name}</strong>
-      <p style="margin:4px 0 0; color:#6e7482;">${item.category}</p>
-      <div class="checkout-line" style="margin-top:8px;">
+      <p class="checkout-meta">${item.category}</p>
+      <div class="checkout-line">
         <span>${item.quantity} x ${formatPrice(item.price)}</span>
         <strong>${formatPrice(typeof item.price === "number" ? item.price * item.quantity : null)}</strong>
       </div>
