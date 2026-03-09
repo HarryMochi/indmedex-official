@@ -10,6 +10,9 @@ coverage/
 # Vercel
 .vercel/
 
+# Prevent accidental nested-repo commits
+indmedex-official/
+
 # Logs
 npm-debug.log*
 yarn-debug.log*
